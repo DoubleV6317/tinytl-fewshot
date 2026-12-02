@@ -1,0 +1,2 @@
+block,dataset,k,arm,batch,lr,seed,epochs,val_every,tag,name,head_init
+smoke,aircraft,10,T4,8,0.0004,5,1,1,r43-smoke,depth-aircraft-k10-T4-b8-lr4e-4-s5-e1-v1-r43-smoke,random

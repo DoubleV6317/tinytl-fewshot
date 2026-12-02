@@ -1,0 +1,2 @@
+block,dataset,k,arm,batch,lr,seed,epochs,val_every,tag,name,head_init
+imprint,aircraft,10,S16-21,8,0.0004,0,1,1,r43-smoke,depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke,imprint

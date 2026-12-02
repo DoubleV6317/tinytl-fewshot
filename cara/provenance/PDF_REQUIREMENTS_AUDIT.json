@@ -1,0 +1,16 @@
+{
+  "purpose": "project.pdf section 6: Proposed Experiments and Expected Outcomes",
+  "completed": [
+    "C imprint/random paired study, aircraft k10 and flowers k5, 20 runs",
+    "Flowers k5 LB batch1/batch8 paired recipes, 10 runs"
+  ],
+  "pending": [
+    "Receive and validate classmate aircraft k10 LB/T3/T4 new-seed results",
+    "Newly initialized versus released pretrained lite residuals at batch 1 and 8; explicit PDF commitment"
+  ],
+  "conditional": [
+    "Aircraft k5 and Flowers k10 N7 C/T4 comparisons need matched environments for clean method-effect claims; existing C uses torch 2.7.1, T4 2.5.1"
+  ],
+  "interpretation": "Aircraft k10 T4 loss is a reproducible limitation, not evidence that a run failed. Do not rerun merely to remove the loss.",
+  "note": "This audit and project.pdf were added locally after verifying the server payload; they are not part of the server export checksum manifest."
+}

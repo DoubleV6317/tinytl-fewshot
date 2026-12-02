@@ -1,0 +1,77 @@
+2026-12-01T23:24:02.671671+00:00 failed {'error': 'Preparation stopped before completion; inspect logs/preparation.log'}
+Traceback (most recent call last):
+  File "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/server-prep/launch_two_gpu.py", line 109, in <module>
+    main()
+  File "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/server-prep/launch_two_gpu.py", line 47, in main
+    raise RuntimeError('Preparation stopped before completion; inspect logs/preparation.log')
+RuntimeError: Preparation stopped before completion; inspect logs/preparation.log
+2026-12-01T23:24:58.449691+00:00 waiting_for_preparation {}
+2026-12-01T23:34:43.679509+00:00 preparing_shared_cache_and_data {}
+Prepared quantization cache 100 87 0
+Prepared quantization cache 102 87 0
+2026-12-01T23:35:23.419477+00:00 smoke_tests {}
+2026-12-01T23:36:38.427747+00:00 training {'formal_runs': 30, 'smoke_runs': 2}
+{
+  "formal_results": 30,
+  "contrasts": [
+    {
+      "label": "aircraft k10: C imprint - C random",
+      "n": 5,
+      "mean_difference_pp": -0.06000600060005894,
+      "sd_difference_pp": 0.6861444120029592,
+      "paired_t_93pct_interval_pp": [
+        -0.8136040951838798,
+        0.693592093983762
+      ],
+      "per_seed_difference_pp": [
+        -0.27002700270026736,
+        0.5100510051005074,
+        -1.1401140114011454,
+        0.5100510051005145,
+        0.09000900090009623
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "label": "flowers102 k5: C imprint - C random",
+      "n": 5,
+      "mean_difference_pp": 0.3415189461701118,
+      "sd_difference_pp": 0.1614037505389405,
+      "paired_t_93pct_interval_pp": [
+        0.1642478692116022,
+        0.5187900231286214
+      ],
+      "per_seed_difference_pp": [
+        0.21141649048625766,
+        0.24394210440722475,
+        0.6179866644982894,
+        0.3089933322491589,
+        0.32525613920962826
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "label": "flowers102 k5: LB b1 (lr 3e-4) - LB b8 (lr 8e-4)",
+      "n": 5,
+      "mean_difference_pp": 0.4423483493250927,
+      "sd_difference_pp": 0.31353915784145625,
+      "paired_t_93pct_interval_pp": [
+        0.09798569360223552,
+        0.7867110050479499
+      ],
+      "per_seed_difference_pp": [
+        0.3740445600910789,
+        0.32525613920962826,
+        0.9757684176288706,
+        0.3903073670515482,
+        0.1463652626443377
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    }
+  ],
+  "note": "Final-epoch test accuracy. New server cohort only. Batch contrast compares the specified learning-rate recipes, not batch size alone."
+}
+2026-12-02T01:50:59.504776+00:00 complete {}

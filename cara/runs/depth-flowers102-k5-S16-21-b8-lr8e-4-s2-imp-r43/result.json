@@ -1,0 +1,159 @@
+{
+  "name": "depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43",
+  "dataset": "flowers102",
+  "k": 5,
+  "arm": "S16-21",
+  "batch": 8,
+  "lr": 0.0008,
+  "seed": 2,
+  "epochs": 50,
+  "val_every": 5,
+  "steps": 3200,
+  "n_train_images": 510,
+  "tag": "r43",
+  "head_init": "imprint",
+  "imprint": {
+    "tau": 85.11380382023764,
+    "tau_at_grid_edge": false,
+    "support_loss": 4.1505867500203,
+    "support_top1": 98.0392156862745,
+    "loo_top1": 69.41176470588235,
+    "loo_tau": 18.620871366628677,
+    "loo_tau_at_grid_edge": false,
+    "val_top1_random_head": 0.6862745098039216,
+    "val_top1_imprinted_head": 73.62745098039215,
+    "row_norm_random": 0.5764378521950299,
+    "row_norm_imprinted": 0.4509946241778219
+  },
+  "imprint_sha1": "8a7fe12cc04ddaa2ae38a28fc46d41cb4ee50a8b",
+  "test_top1": 85.55862741909253,
+  "test_top5": 95.59277931370954,
+  "test_loss": 2.380072163612712,
+  "final_val_top1": 87.843,
+  "final_train_top1": 99.804,
+  "val_curve": [
+    [
+      5,
+      81.275,
+      98.039
+    ],
+    [
+      10,
+      83.627,
+      99.412
+    ],
+    [
+      15,
+      86.373,
+      100.0
+    ],
+    [
+      20,
+      86.471,
+      99.412
+    ],
+    [
+      25,
+      86.275,
+      99.608
+    ],
+    [
+      30,
+      87.843,
+      99.804
+    ],
+    [
+      35,
+      87.353,
+      99.804
+    ],
+    [
+      40,
+      87.255,
+      100.0
+    ],
+    [
+      45,
+      87.745,
+      100.0
+    ],
+    [
+      50,
+      87.843,
+      99.804
+    ]
+  ],
+  "loss_curve": [
+    [
+      5,
+      2.306,
+      3.953
+    ],
+    [
+      10,
+      2.283,
+      3.916
+    ],
+    [
+      15,
+      2.328,
+      3.892
+    ],
+    [
+      20,
+      2.321,
+      3.89
+    ],
+    [
+      25,
+      2.341,
+      3.874
+    ],
+    [
+      30,
+      2.274,
+      3.865
+    ],
+    [
+      35,
+      2.269,
+      3.858
+    ],
+    [
+      40,
+      2.302,
+      3.853
+    ],
+    [
+      45,
+      2.289,
+      3.848
+    ],
+    [
+      50,
+      2.289,
+      3.852
+    ]
+  ],
+  "diverged": false,
+  "trainable_params": 1238502,
+  "profiler_MB": 34.955024,
+  "profiler_act_MB": 3.311616,
+  "run_peak_incl_eval_MiB": 430.40380859375,
+  "quantized_layers": 87,
+  "quantized_layers_computed": 0,
+  "subset_sha1": "a33fea6f1a65f9971706d44f2019e70922d8de2b",
+  "head_init_sha1": "6e84a3b9bbc02f9189f2a607d754c5843810fbc8",
+  "frozen_sha1": "b63561d0be9ab9b277c35f19c6f83942d5b4dbb1",
+  "code_sha1": "06fbf6eeea5d5a804db72036103851f645d0b5b0",
+  "setup_seconds": 12.521042585372925,
+  "train_seconds": 210.47129774093628,
+  "test_seconds": 29.384262323379517,
+  "gpu_util_at_start": "80 %, 16745 MiB\n0 %, 264 MiB\n5 %, 11 MiB\n25 %, 1135 MiB",
+  "cudnn_benchmark": true,
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "sklearn": "1.5.2"
+  }
+}

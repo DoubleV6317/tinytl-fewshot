@@ -1,0 +1,10 @@
+{
+  "verified_utc": "2026-12-02T02:42:35.819023+00:00",
+  "archive_sha256": "47fd12ec769155482c9d15dc63ce1b32c1f88aeef9077b0032a891ad52724bec",
+  "verified_payload_files": 888,
+  "formal_runs": 30,
+  "smoke_runs": 2,
+  "formal_parameter_files": 30,
+  "purpose_pdf": "project.pdf",
+  "purpose_pdf_sha256": "4f5ab2590925f68b26c1907b5f76e60f110e9d0a35ac8e72edf54c098a11e5fa"
+}

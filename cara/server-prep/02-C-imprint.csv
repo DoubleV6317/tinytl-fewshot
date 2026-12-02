@@ -1,0 +1,11 @@
+block,dataset,k,arm,batch,lr,seed,epochs,val_every,tag,name,head_init
+imprint,aircraft,10,S16-21,8,0.0004,0,50,5,r43,depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43,imprint
+imprint,aircraft,10,S16-21,8,0.0004,1,50,5,r43,depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43,imprint
+imprint,aircraft,10,S16-21,8,0.0004,2,50,5,r43,depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43,imprint
+imprint,aircraft,10,S16-21,8,0.0004,3,50,5,r43,depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43,imprint
+imprint,aircraft,10,S16-21,8,0.0004,4,50,5,r43,depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43,imprint
+imprint,flowers102,5,S16-21,8,0.0008,0,50,5,r43,depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43,imprint
+imprint,flowers102,5,S16-21,8,0.0008,1,50,5,r43,depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43,imprint
+imprint,flowers102,5,S16-21,8,0.0008,2,50,5,r43,depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43,imprint
+imprint,flowers102,5,S16-21,8,0.0008,3,50,5,r43,depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43,imprint
+imprint,flowers102,5,S16-21,8,0.0008,4,50,5,r43,depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43,imprint

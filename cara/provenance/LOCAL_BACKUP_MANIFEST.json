@@ -1,0 +1,4486 @@
+{
+  "exported_utc": "2026-12-02T02:41:10.385189+00:00",
+  "formal_run_count": 30,
+  "smoke_run_count": 2,
+  "formal_run_names": [
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43",
+    "depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43",
+    "depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43",
+    "depth-flowers102-k5-LB-b8-lr8e-4-s0-r43",
+    "depth-flowers102-k5-LB-b1-lr3e-4-s0-r43",
+    "depth-flowers102-k5-LB-b8-lr8e-4-s1-r43",
+    "depth-flowers102-k5-LB-b1-lr3e-4-s1-r43",
+    "depth-flowers102-k5-LB-b8-lr8e-4-s2-r43",
+    "depth-flowers102-k5-LB-b1-lr3e-4-s2-r43",
+    "depth-flowers102-k5-LB-b8-lr8e-4-s3-r43",
+    "depth-flowers102-k5-LB-b1-lr3e-4-s3-r43",
+    "depth-flowers102-k5-LB-b8-lr8e-4-s4-r43",
+    "depth-flowers102-k5-LB-b1-lr3e-4-s4-r43"
+  ],
+  "files": [
+    {
+      "path": "analyze_depth.py",
+      "bytes": 17922,
+      "sha256": "ce324b7dfec3b79d29f5f115796e80f9cc85715bf30518c5b072f86a2d80dc72"
+    },
+    {
+      "path": "analyze_flowers_h1.py",
+      "bytes": 3762,
+      "sha256": "08c65d8a3793853b842b86f9ebebec226e198fbdb1e21a3257f555f976189eb4"
+    },
+    {
+      "path": "analyze_supp.py",
+      "bytes": 27329,
+      "sha256": "d8e504689cc94cc0a0e5798b1e33f94703779b11d27e35e6d8e0e01ce1530423"
+    },
+    {
+      "path": "assets.json",
+      "bytes": 575,
+      "sha256": "1ee0b099479168fb237c0dbe533997223390b27ab3d41d7daa75f88d8bb4e60e"
+    },
+    {
+      "path": "blockselect.json",
+      "bytes": 44972,
+      "sha256": "f7d274a31ce52cfcdb52d919e71eef2547e249e67a71793a51fb39faff6d79e9"
+    },
+    {
+      "path": "blockselect.py",
+      "bytes": 9823,
+      "sha256": "3ca374eac4b52060763673889d2fbe3c6114c8a139fc7f56607c1199da4a06d3"
+    },
+    {
+      "path": "bridge_result.json",
+      "bytes": 1214,
+      "sha256": "510abe0aef1b18d3e8df9ba37b5da7bf5bfc89771e87aa09d633c7993df4626d"
+    },
+    {
+      "path": "cache/LICENSE.tinyml",
+      "bytes": 1085,
+      "sha256": "e204672eb23a724e626a929a8041081ccb68d86c852abcdde250865e650e42be"
+    },
+    {
+      "path": "cache/proxyless_mobile.config",
+      "bytes": 13011,
+      "sha256": "eacb4259c46d97e8d47cd7920efe95b99e3004f3e97902c9b3ba80b2a414d8a6"
+    },
+    {
+      "path": "cache/proxylessnas_mobile+lite_residual@imagenet@ws+gn",
+      "bytes": 23665690,
+      "sha256": "9d4244aeb0a47b9b7ff64692bd287b785c732ce39c53da243ade1694d1584fb0"
+    },
+    {
+      "path": "cache/quant8_rs0.pth",
+      "bytes": 18334434,
+      "sha256": "7dd74953a9aa4b05775ef1651ce2186ad682dae6e2ad5ed8574baea64de34ebf"
+    },
+    {
+      "path": "depth_common.py",
+      "bytes": 10207,
+      "sha256": "002f8aa7eea2f641b768d0cefe890354dd5c1a39e3e2e43b8aaf209ebd7d2d52"
+    },
+    {
+      "path": "direct-200.json",
+      "bytes": 114,
+      "sha256": "99dee931cd4c869b4a017d6f511ede9f5123010e74252dd532a2882b449f1c02"
+    },
+    {
+      "path": "eval_final_ckpt.py",
+      "bytes": 4644,
+      "sha256": "6a743d51cb39815d4bebd5f9d05a8a952f2da4430154370128d9a2fd78411065"
+    },
+    {
+      "path": "fewshot_depth.py",
+      "bytes": 16253,
+      "sha256": "390fa7aa86ba09431d2e7a2585ba73d6780a01eef769f3df7c72ccf5d9d217a1"
+    },
+    {
+      "path": "fewshot_resolution.py",
+      "bytes": 9279,
+      "sha256": "e2839f52a9ce62f30563f391e41e92dde08989a0ebfde9cafd7f5be3ae0e88fe"
+    },
+    {
+      "path": "fisher_stage.py",
+      "bytes": 14677,
+      "sha256": "7eeca9b48b87bc41f6f7f2273c4ca2bf615ead099b51dcac2fa5f5ef9d4a016b"
+    },
+    {
+      "path": "fisher_table.json",
+      "bytes": 20207,
+      "sha256": "d075b32879c9fb0328c7afd8e281448c6d1a4ec73d33ec8e783fdfd609dcb80e"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b1-lr3e-4-s0/result.json",
+      "bytes": 2189,
+      "sha256": "3f0f0a18c7dbc9f03b97067cba39070c8681d61bb0a7c726f60a810858b6e55a"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b1-lr3e-4-s1/result.json",
+      "bytes": 2184,
+      "sha256": "3bb3f0f1a74b98d93a2440a098d5a9c04395547658b4e36eabc33dced3cca0fc"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b1-lr3e-4-s2/result.json",
+      "bytes": 2183,
+      "sha256": "b84dd15e70276515210be899723687dbb60b41326faeaca677775bb98eb3dd46"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b1-lr3e-4-s3/result.json",
+      "bytes": 2187,
+      "sha256": "d7e843bf0dc9934f779101f7f6b0128095adcef3519a3d2d3ca24a2c5c9ae89c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b1-lr3e-4-s4/result.json",
+      "bytes": 2183,
+      "sha256": "b04bcc30b5aa37098976299849cfdb39ae1179c85a2d48872054bb1806a96a3c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b8-lr4e-4-s0/result.json",
+      "bytes": 2187,
+      "sha256": "abb6e99c83b11a82f90c52e9d06426c80e5a2ac7bbab787017d068662a163167"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b8-lr4e-4-s1/result.json",
+      "bytes": 2179,
+      "sha256": "7ae4d5a21689f710444873c77221431fa5b8140270dd2f7e4a80354d60feca21"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b8-lr4e-4-s2/result.json",
+      "bytes": 2189,
+      "sha256": "96ba4afd16228a10256319f97dc8d3ddc51c8341b9e125ac55c51d15f62b1a4c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b8-lr4e-4-s3/result.json",
+      "bytes": 2186,
+      "sha256": "72da72636f2187eea7addd092162983ecda3d32c7d5c28a62c49d75c071c8212"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-LB-b8-lr4e-4-s4/result.json",
+      "bytes": 2182,
+      "sha256": "fae27071e10138acea47e3da33b229d7338e51912a7fefba534a5288d1c3c7a3"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s0-imp/result.json",
+      "bytes": 2649,
+      "sha256": "a3d7f64efe7a727cffa7adbd7c80e25c3acaad7ccd05a9de1fd28f3bc8534097"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s0/result.json",
+      "bytes": 2195,
+      "sha256": "8783d320acd42941b1567cac6f99c50f0d400b2d25612bdedbd38f5397e79142"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s1-imp/result.json",
+      "bytes": 2617,
+      "sha256": "de20d5d42dff0dcf9c1ef4d7acdf5a8342ef8fdf9d80e451d1599a701848de8b"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s1/result.json",
+      "bytes": 2197,
+      "sha256": "adf28467f6b1bb2914fe63637857bb4e14ea590ebbe575a1a25dc7fe42a6fe2d"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s2-imp/result.json",
+      "bytes": 2619,
+      "sha256": "321c84d14fa1bb23d74766c35f9eeb2d1d005a94007acb3fff89ab5c406228bc"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s2/result.json",
+      "bytes": 2196,
+      "sha256": "b40fdbcb4ff4554288a2700cf16af1b215f34e7c12cf2cc0876ac2a2544c6e35"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s3-imp/result.json",
+      "bytes": 2631,
+      "sha256": "2d46649ba7b9696d3c06ae77fb14327a0fb754ad297e53bf141c3190c8cf4cd2"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s3/result.json",
+      "bytes": 2200,
+      "sha256": "913d9acfec0b83bbb182c5e535063f1d764b20edb2fe32bfde07d9417e2f9e18"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s4-imp/result.json",
+      "bytes": 2665,
+      "sha256": "ec5dc45e9f9ea62024b583b71125aa65b214560210fe295f8b752c9e63c79da8"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S15-17_19-b8-lr4e-4-s4/result.json",
+      "bytes": 2197,
+      "sha256": "027ac86c23c8861d65ca1a51b11bf7d234f7d441d61e3cc1eaddf3bfc9871660"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S16-21-b8-lr4e-4-s0/result.json",
+      "bytes": 2193,
+      "sha256": "ce51e1fb30cf42a7840d325e833ed8331cc9f365bdea3320ff0d884316902713"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S16-21-b8-lr4e-4-s1/result.json",
+      "bytes": 2193,
+      "sha256": "4993ff392e7b5ca73eea0e87f30be61f92f8cfe77625388afa4aac83859a54a8"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S16-21-b8-lr4e-4-s2/result.json",
+      "bytes": 2190,
+      "sha256": "98732facce2301db763cb6c9c74ad4c17364c5f2231465c0ce67d774f031c455"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S16-21-b8-lr4e-4-s3/result.json",
+      "bytes": 2191,
+      "sha256": "c1fee5ef086575647ad815a33a716558d8a70584cb6d351d53d53861dec6854e"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-S16-21-b8-lr4e-4-s4/result.json",
+      "bytes": 2195,
+      "sha256": "f61f242591f5fa764ec33cdc100d626dad25c37d22c62ed687c920a6a4d4d12c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T2-b8-lr4e-4-s0/result.json",
+      "bytes": 2186,
+      "sha256": "304180543a793b01388b5a1a761694d2c3074bdcc05b992abbe9c62d4f98cb4c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T2-b8-lr4e-4-s1/result.json",
+      "bytes": 2186,
+      "sha256": "aeeef3b1ed6654b1a169945308d9b640dd2db759fb287584cd14ac33e2cb6814"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T2-b8-lr4e-4-s2/result.json",
+      "bytes": 2187,
+      "sha256": "ce7bd620d9f3342cab35143a11afb5e63883dc793af9910290b8b3a5266323f7"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T2-b8-lr4e-4-s3/result.json",
+      "bytes": 2189,
+      "sha256": "78dd6ae19c00161aca145ea25d9fd1096304978041b73d5d5d73452d4780513d"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T2-b8-lr4e-4-s4/result.json",
+      "bytes": 2184,
+      "sha256": "b1e3ec2b7f08a9f0479989f00b541a541643f0e627c8c8f9e39143a87bc585fd"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T3-b8-lr4e-4-s0/result.json",
+      "bytes": 2187,
+      "sha256": "460456e9e2a6e6c1bfc1260d158511bbd250cd48e4aa91c101dc575038f3f95a"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T3-b8-lr4e-4-s1/result.json",
+      "bytes": 2184,
+      "sha256": "852ac158fdb46321797e669d03a1dc0eab257144f7b668b74682deaf633c7bb9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T3-b8-lr4e-4-s2/result.json",
+      "bytes": 2186,
+      "sha256": "2e2c726fe4fd755db065d95faeaa315781b850ca31a4613c2efeac4d03e254c9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T3-b8-lr4e-4-s3/result.json",
+      "bytes": 2184,
+      "sha256": "4472c2a7377d88c0ab29a1ca628fda32602807a68b76cede7b6ab3f3788b37e3"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T3-b8-lr4e-4-s4/result.json",
+      "bytes": 2185,
+      "sha256": "1e451f02d1c131def6b160dd9bac3cf848359a2e196c52a8bae75387f5a37c95"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s0-imp/result.json",
+      "bytes": 2620,
+      "sha256": "c40069c827232a55c6d1ed4ac74982c419d909745e80b671d30028d3193741c9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s0/result.json",
+      "bytes": 2185,
+      "sha256": "faecf8472e1c4aa7c1db58047cc8407e2f19a5ba420e4ba5bf83b69cc53283d7"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s1-imp/result.json",
+      "bytes": 2606,
+      "sha256": "5fe8323b77d2b75dfb17effac302f05eac0dca3fd072af617d0744c0bc9e41ee"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s1/result.json",
+      "bytes": 2183,
+      "sha256": "b08c4e12e5ae61bcf706d50bcfc89b7353f26205354655b7a828bdb028f18b0d"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s2-imp/result.json",
+      "bytes": 2633,
+      "sha256": "ddb1c2456ae113e28e200ee089b21f92eb00317e215d1481ea274528eab14226"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s2/result.json",
+      "bytes": 2185,
+      "sha256": "32c3e7fbe0ff98f7e796d14dcb5937559ac293748edfb89dc1f65194e563f8c4"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s3-imp/result.json",
+      "bytes": 2618,
+      "sha256": "ba66ccb0dda702395c51e27ffecec461df8bbd8118f4940a83c9456d843573f3"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s3/result.json",
+      "bytes": 2185,
+      "sha256": "d2f3336857671221ccb307a0a6e0829ec6a5bed706889491b35a03064d75a790"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s4-imp/result.json",
+      "bytes": 2648,
+      "sha256": "ab0da32d95e9bbd6658b9ed2b215e6f86f9a5c72f2edf50fcb43fe4cdeaf6e90"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-T4-b8-lr4e-4-s4/result.json",
+      "bytes": 2181,
+      "sha256": "1fe8f3b3bbbc664d12b845e1c84435a41778a09640d2ad14c7594c67aa872da6"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-last-b8-lr1.6e-3-s0/result.json",
+      "bytes": 2191,
+      "sha256": "1078e2883b4c0a66d3b23e0e07ac3a701e0b61e65f641bd1f7436d0e7f87182a"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-last-b8-lr1.6e-3-s1/result.json",
+      "bytes": 2190,
+      "sha256": "886786e62236604c331b2a6357eb4cb5a116970ae3cac3e90a2f594d164a598f"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-last-b8-lr1.6e-3-s2/result.json",
+      "bytes": 2188,
+      "sha256": "b26f81734421425ae82225109deb409445ba33ac34563d542fc7920183134309"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-last-b8-lr1.6e-3-s3/result.json",
+      "bytes": 2185,
+      "sha256": "52656dadcb0564826f355a00b9667dd7b74d60cc768c9e417eaa6d38c318fca3"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k10-last-b8-lr1.6e-3-s4/result.json",
+      "bytes": 2192,
+      "sha256": "16e8b0f66911dba51918bb14bbe82e6bfd33e06c520cd844b6d444f1d689136d"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s0-e125-v25/result.json",
+      "bytes": 1733,
+      "sha256": "7d5bcdb0d0cfe14428c085959b77fcab6badf0e17a933a2adc20516d56453d98"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s0-imp/result.json",
+      "bytes": 2613,
+      "sha256": "69c7d91a62fa28c62cfc9f30a3cf60905c1174d098c4db84aacb245c60b46eb8"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s0/result.json",
+      "bytes": 2189,
+      "sha256": "f942127999b5c6d33b6ae1126850c18b473bffdb01d95df4acfba5928efad38b"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s1-imp/result.json",
+      "bytes": 2595,
+      "sha256": "c071b352317177b0fe2a95075e7fca2d97b9c544b88b087c4fcbe59099ec4bef"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s1/result.json",
+      "bytes": 2184,
+      "sha256": "cccc3330abf9f45ad747bc5e5ee07e5521fa336f5b283cd9e0a37113fb07b7c9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s2-imp/result.json",
+      "bytes": 2615,
+      "sha256": "79d9802e05a24a346ae5546ba9f62ed269630dfa524ba49656b55e4f17f9a36e"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s2/result.json",
+      "bytes": 2187,
+      "sha256": "4d91c257789d2fb0d27873818b8781811274041f6e91fe7f72a3cd3e0de7109c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s3-imp/result.json",
+      "bytes": 2609,
+      "sha256": "059de7939db0c04d3c258d624a1b1bf613d12bd77b6aac888b0141488b897da9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s3/result.json",
+      "bytes": 2190,
+      "sha256": "1d06d1aacec5b627aea143bcccbf10a2c8c14aa686e9cdf4bfb916bf6d02d306"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s4-imp/result.json",
+      "bytes": 2619,
+      "sha256": "fb361d669b46860ac6f8ff07775206e05410db64b2ce2a8c713f1afc195e24d4"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-LB-b8-lr4e-4-s4/result.json",
+      "bytes": 2187,
+      "sha256": "34777bf8eda17daad2b608d9546d65dd395390a15def0c425e0baf7b96914816"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T3-b8-lr4e-4-s0/result.json",
+      "bytes": 2183,
+      "sha256": "5f0a29f171ba3f8e76bba98825dddd69659058eda80f9f7bdb303cbb834290ed"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T3-b8-lr4e-4-s1/result.json",
+      "bytes": 2184,
+      "sha256": "efc971b895f71e00543d0cc5460a19c01bd7a21fc51a76724f76e994839340a4"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T3-b8-lr4e-4-s2/result.json",
+      "bytes": 2187,
+      "sha256": "3a0fb4408014c7e2698c939f159c557ec0a78eb2f74253e75b039e2cb602d3ae"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T3-b8-lr4e-4-s3/result.json",
+      "bytes": 2190,
+      "sha256": "b354f2e9d6c8d82b775360997cd3c9c0a170f902678c9915eaf6f5d26d394b78"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T3-b8-lr4e-4-s4/result.json",
+      "bytes": 2187,
+      "sha256": "72510055bfcad2e1d23a7b1763f2a1a4a3ea049efe03b874888498a7bac219c2"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s0-e125-v25/result.json",
+      "bytes": 1732,
+      "sha256": "92a7858f1b1428c00c211a4b931c72fc90be7706370c918d32c42da86c786798"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s0-imp/result.json",
+      "bytes": 2621,
+      "sha256": "e4969bbebc72eb57b2ba85debd2c4e481c45b8d9b3ae544480cbf7ab5cfe7ca9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s0/result.json",
+      "bytes": 2184,
+      "sha256": "8f87095d06a8f81ed6d1f9128d2ee2f1adeaf5eeba8fbcdcc1ab5b9c0662d9de"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s1-imp/result.json",
+      "bytes": 2594,
+      "sha256": "12433f7a0d81ecf9c282ef09426ff5f7ddc703627dc66de564db837fbf35e04c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s1/result.json",
+      "bytes": 2182,
+      "sha256": "a4d1c5eda7e61e02e8e3ea27c609278aa62f6d2dac261b37c8d481ff988cb86f"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s2-imp/result.json",
+      "bytes": 2595,
+      "sha256": "7dfaa1b95ae22e12a10df4331675c47d35ee75fd17a7f45063c4d225d0e74cd3"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s2/result.json",
+      "bytes": 2185,
+      "sha256": "0203e4c21d7a377bf16b1f32f52684ba8b7d2fa48974cdbff45d83f0fa476d6a"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s3-imp/result.json",
+      "bytes": 2605,
+      "sha256": "29cd1da7ce53236b5033b25f4679f9a0fc9f0defb8d096d9d600fbf2d2f85b5b"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s3/result.json",
+      "bytes": 2187,
+      "sha256": "5f3849595827af54e9ead4858b678d556c965f94dc45ba5881bea14977d796c2"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s4-imp/result.json",
+      "bytes": 2618,
+      "sha256": "115fa5f0359d28d3a65083ba770ba67bb72315e935be400d3a2fcbb5a725348f"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-T4-b8-lr4e-4-s4/result.json",
+      "bytes": 2188,
+      "sha256": "fc6dcef0b748e05f81c102bdba241738a6766d72f18b964d1b675a0f31965b24"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s0-e125-v25/result.json",
+      "bytes": 1735,
+      "sha256": "107d8fcc9e9c6f9e4da31347f2f27f5bb7ec2d6f983d9f9dc614129b88562c7c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s0-imp/result.json",
+      "bytes": 2620,
+      "sha256": "f48bedc12788e70b531d5957f244fac6bc5c9e9ca39402aa6074cf41782db124"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s0/result.json",
+      "bytes": 2187,
+      "sha256": "eff83fb7fda8b0809ea4c3b2fb2fa662f7ce6ad95b0db7ea71b42baf8eee7bd5"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s1-imp/result.json",
+      "bytes": 2610,
+      "sha256": "d0b29433e2f76bd8981bcebf971b13f713864019786682d1f3942eb58174b8dd"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s1/result.json",
+      "bytes": 2186,
+      "sha256": "7137e08df22c5e8e507c3038f60d0918ad43dee8014a15112f73f90ea78421d6"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s2-imp/result.json",
+      "bytes": 2594,
+      "sha256": "ef03b619542285f55c76af22a886bb0de6d86a42418ce2b2b41f91cd1c113a3c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s2/result.json",
+      "bytes": 2191,
+      "sha256": "9730fd72c24466c7cf812cb59b1987c19b8564c614a243f26c86b9132517a1cd"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s3-imp/result.json",
+      "bytes": 2608,
+      "sha256": "42b5b66c606488d4afbea8d4de08808c9c8c416936b8b2bbf97469c01f1b6004"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s3/result.json",
+      "bytes": 2186,
+      "sha256": "d9ad4aa472f903e5e97c163720c9df30bed4410cadf155ee0a920a0d66002a6f"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s4-imp/result.json",
+      "bytes": 2619,
+      "sha256": "34dd25d3af8706813d66ddce7baa55b600482c8cf9b22127eb8e23c92297a806"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k2-last-b8-lr1.6e-3-s4/result.json",
+      "bytes": 2187,
+      "sha256": "d7b1eafe02248e006080a77e94a6343acd4bde69063e2336d5a3f75e4219483f"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b1-lr3e-4-s0/result.json",
+      "bytes": 2118,
+      "sha256": "301656129b48fa567d1a28562d6cf2a76a8546796c6e2797e8cbd0042078b70a"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b1-lr3e-4-s1/result.json",
+      "bytes": 2119,
+      "sha256": "b47fc95593a2ba4aaa6dfbb4cb6b68df67ce19fdb52f3ef91a663342b2130ce4"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b1-lr3e-4-s2/result.json",
+      "bytes": 2115,
+      "sha256": "0ad8d1e41c43b33e69b439d97937e241995e9d45d91eb5856f391e6918a63383"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b1-lr3e-4-s3/result.json",
+      "bytes": 2120,
+      "sha256": "6e037145556cc6c3584f8221b77fdbe80410f2c4f4cd3f6ca220b37ecef6a1e0"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b1-lr3e-4-s4/result.json",
+      "bytes": 2119,
+      "sha256": "1a1ca4d08b86c9500a410d3eae84c8686ae5891277b1836e3b6e731016542283"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr1.6e-3-s100/result.json",
+      "bytes": 2116,
+      "sha256": "8f1cb5b98ff299d649ce1298d83f8c49d3e6a58ae4d2b75cc423e2ddf12a780a"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr1e-4-s100/result.json",
+      "bytes": 2187,
+      "sha256": "2534a258341d05316774eeebad3f37d8e8a9d0c0c5c4fb6183365f6e340832d5"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr2e-4-s100/result.json",
+      "bytes": 2189,
+      "sha256": "508d3ca2e54fc2d3f2fb44aeecda19ce35d229b28505116e4d5cf09c4ecddc65"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s0-imp/result.json",
+      "bytes": 2622,
+      "sha256": "ba7422fa3f271c3d6ce86d90b0715e5287c1ec8689f7fa50e5c2bd34272a9ade"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s0/result.json",
+      "bytes": 2115,
+      "sha256": "7b99e98dc1f52adb11e3c4ad00eb12eb91745220b50e944252e8fdb2b712ffa5"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s1-imp/result.json",
+      "bytes": 2614,
+      "sha256": "4c357ffaca38a8f537d0950a3a4e701e126da6aad444f6fb9cdd85803c52db40"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s1/result.json",
+      "bytes": 2113,
+      "sha256": "61a8438c4ec03767f0e2be51fe93df58ef0d4fbdce7fbae997ea592c3f7f2361"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s100/result.json",
+      "bytes": 2119,
+      "sha256": "d31f566d15f0e73269d3de0db9e943650634e2219ea65191b135012c030856f9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s2-imp/result.json",
+      "bytes": 2630,
+      "sha256": "a0faeefe7c778ffb6248f1acb5fa23c5c26dc16b2a0cf89ff36eb6c12443ab81"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s2/result.json",
+      "bytes": 2119,
+      "sha256": "c5247587b3ec0076f726c3ea1e19b50838f7c2d4849ea3007c326440750a5c58"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s3-imp/result.json",
+      "bytes": 2617,
+      "sha256": "a480269545297a50f9a49ed176569647a0c1e80e20a3a4bd897afe950e9ed361"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s3/result.json",
+      "bytes": 2112,
+      "sha256": "6b7f1f3f71b3c9e1f55a0707f71507888183c6a2a84f9b18566597f001b84601"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s4-imp/result.json",
+      "bytes": 2622,
+      "sha256": "6c94fe51583769a5a1e92fd15b3df1fd8d31c9781351d9e5da025a7e33e72c66"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s4/result.json",
+      "bytes": 2118,
+      "sha256": "a9cbf1f09cdd67b6be760dc7d006a729971e3555b42e5c3c1533c9afdaea9a14"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr4e-4-s5/result.json",
+      "bytes": 2113,
+      "sha256": "f51f7e702a2433c101c009081410d12011422816dcf0e6734a74a5405843c1ed"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-LB-b8-lr6.4e-3-s100/result.json",
+      "bytes": 2103,
+      "sha256": "953b0b29fb41aefe9ff6d6565389d4ef77a9bbd6694b265d47b7d76ecf4b77d3"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-S16-21-b8-lr4e-4-s0/result.json",
+      "bytes": 2339,
+      "sha256": "16646c1772b25d59a28c76e4085bd080ab432612817293fd4609d0a67d5e9a12"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-S16-21-b8-lr4e-4-s1/result.json",
+      "bytes": 2338,
+      "sha256": "ed418fabf74c70797455a51ba5d6ae6d3a7a1b301c1daab70ee637c8a7c83fea"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-S16-21-b8-lr4e-4-s2/result.json",
+      "bytes": 2332,
+      "sha256": "8e9c2c28e86f10a46f6ce19bd524635133e6fc2e4979dfdf661c6ac717a43564"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-S16-21-b8-lr4e-4-s3/result.json",
+      "bytes": 2338,
+      "sha256": "7bddc90ed943bfad2c0d944f6d46a52684ec9f7ce56354953e24ccfb480abbd0"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-S16-21-b8-lr4e-4-s4/result.json",
+      "bytes": 2338,
+      "sha256": "e055d939508cb835b6d47bab216e393a45825c41bd1467bf59952a0cfc488549"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T2-b8-lr4e-4-s0/result.json",
+      "bytes": 2121,
+      "sha256": "afe6ea0e9fd0e31b5b85dcb3ca01908fb969eab53742f6e7658d793dad3b7ca7"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T2-b8-lr4e-4-s1/result.json",
+      "bytes": 2114,
+      "sha256": "77b26a43376e514b2a5220779f7d1f88b035a5c1a02d29b3355ad7913e56cbb6"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T2-b8-lr4e-4-s2/result.json",
+      "bytes": 2112,
+      "sha256": "a761f65642a9608b6c0e25495d372f1e7ecfd1f5ff1766f46c984170048ff603"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T2-b8-lr4e-4-s3/result.json",
+      "bytes": 2116,
+      "sha256": "df0786bf3d4fa0ce86f340c86ea2d4ad3861552ed121834ade756d1b48d3083d"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T2-b8-lr4e-4-s4/result.json",
+      "bytes": 2115,
+      "sha256": "39a7e04b04a19c4f32a68256ab0e4571f2b30a78d411369c1f43142ebeed3dd9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T2-b8-lr4e-4-s5/result.json",
+      "bytes": 2118,
+      "sha256": "39fd2e52def2ea8723b918810296170e5118f75b31b58510f8394f3cadd75e1e"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr1.6e-3-s100/result.json",
+      "bytes": 2125,
+      "sha256": "5d74bd9bc2160bb362ade5336483051eaa0c7aae1f79312eb2b40828dd4e62e1"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr1e-4-s100/result.json",
+      "bytes": 2188,
+      "sha256": "29e319a7822db8bd70ea9d749fdc9681fc478b3ad85458991e27493a46529b53"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr2e-4-s100/result.json",
+      "bytes": 2189,
+      "sha256": "99de8c3afdaf18126e603af2bfaa02653ca0f3f96cbc0a8b0da0576f1e9f7376"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr4e-4-s0/result.json",
+      "bytes": 2114,
+      "sha256": "d2056483d79d51306d5c388a2807be7da61fa3a7e5063cec6780c74257be263e"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr4e-4-s1/result.json",
+      "bytes": 2118,
+      "sha256": "3bb1a1b81e2e9a7fefbdd3af8fd8060d6b6d95b9267670581771fe310274767b"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr4e-4-s100/result.json",
+      "bytes": 2123,
+      "sha256": "3e8b9905f941e0cbff7f63d71ac345ad645c50527635ab29b70641b99c8949ae"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr4e-4-s2/result.json",
+      "bytes": 2120,
+      "sha256": "502b4af86d00d4f7f8cfb56d61465cd50916634f65265f3341116b6d9e4ec741"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr4e-4-s3/result.json",
+      "bytes": 2116,
+      "sha256": "9e3729015756e36612d1a765435d8db37865d16be7777f05058c3c7046f73b92"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr4e-4-s4/result.json",
+      "bytes": 2119,
+      "sha256": "e49169eed43d91ea9aa3569eff0dc9c544f8be3c18786817a7d56923b6cb08da"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr4e-4-s5/result.json",
+      "bytes": 2117,
+      "sha256": "5c894c1a35e8655fa319ddcc9ae50933d3b38cecc7d114d26d74ffa3b33288fc"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T3-b8-lr6.4e-3-s100/result.json",
+      "bytes": 2120,
+      "sha256": "9ecc73bf6e41f246917208323fb86fe6a4a009f81e1420fb0d4e87940a6a9121"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s0-e10-imp/result.json",
+      "bytes": 1872,
+      "sha256": "5c56e9ebf3a72213d8095bb47b97af61c859272e12800d558d83a5e73c4fc418"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s0-e10/result.json",
+      "bytes": 1435,
+      "sha256": "39c4267a905ffde639d52b0bd04239e54eac518de8b419146c07f509ccdfff8d"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s0-imp/result.json",
+      "bytes": 2617,
+      "sha256": "44048605a9caceeae591f3141f3bddbff594ce0312ddd0265eb159d82ee56594"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s0/result.json",
+      "bytes": 2116,
+      "sha256": "a52022ff4a52338c22475499f64fc68293f3174f7e93ae47475e2dc19fe5cb80"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s1-e10-imp/result.json",
+      "bytes": 1869,
+      "sha256": "44944a0f7997cc6602769d59b09ca3496ec3ed33ac26c11733be57e888ce772b"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s1-e10/result.json",
+      "bytes": 1435,
+      "sha256": "62a30730b615807adbd88b5d4f19bc01b41a9476e5f5faaf9f607eec7ce91e3c"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s1-imp/result.json",
+      "bytes": 2618,
+      "sha256": "c9f8b3e11c34790140a9806433f7b731f049f8d8a7f49e35557705d1d6c6a970"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s1/result.json",
+      "bytes": 2113,
+      "sha256": "143b1369a32a08438996767acc5ffa60e1de6e1019ee06795540b5cb9cd55221"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s2-e10-imp/result.json",
+      "bytes": 1854,
+      "sha256": "8d0b41cb4b0bfc6d8576bace0d72222dc62ab6be1620a3f32234a91672691824"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s2-e10/result.json",
+      "bytes": 1436,
+      "sha256": "c58155bff459d5834df910a7682a450a6cb74b6d1338b804158877719bf5183f"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s2-imp/result.json",
+      "bytes": 2601,
+      "sha256": "13f3c459ad6801bb60ec744c06c49ac2c419873c5584414ea75afaee9b776498"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s2/result.json",
+      "bytes": 2115,
+      "sha256": "9fd2bc8aff5a34e0b62d59f2d5fdc197c7570efce73449245c3cb024dc036441"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s3-e10-imp/result.json",
+      "bytes": 1885,
+      "sha256": "8909efe4baca3e4ec2e070b11afd83e933bc588f84713dd4da4d4c50990269c1"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s3-e10/result.json",
+      "bytes": 1433,
+      "sha256": "223100f58e2ab99ddfa3a7e7d82afaba90fc25a2018875623fb932fa956e162a"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s3-imp/result.json",
+      "bytes": 2629,
+      "sha256": "e88a4bec9ee13161204208d30a750ca096046ca6220f9b54d92c2268e93bdc52"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s3/result.json",
+      "bytes": 2116,
+      "sha256": "7f1c863a261264612a1726450b696ca24e8db9d3365f9996f73ba532357fd2fd"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s4-e10-imp/result.json",
+      "bytes": 1871,
+      "sha256": "4dbe962f16d3f4305c5a811a4dfaeaeacb330fbf7daeeee938a34d7ebf9b8bb9"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s4-e10/result.json",
+      "bytes": 1437,
+      "sha256": "d00984c7c78ee06a4ba6f237373cdc9f3d2ce2ecb231596e280df4018dc485d2"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s4-imp/result.json",
+      "bytes": 2620,
+      "sha256": "d41b27a6a179a143ec7b45af0d524b98977c353fd88d21563b8a09332c09ce63"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s4/result.json",
+      "bytes": 2114,
+      "sha256": "bee159367946c2e584c358999eedf64e27775420c515151ea97e921027ed3bed"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-T4-b8-lr4e-4-s5/result.json",
+      "bytes": 2115,
+      "sha256": "a6bc617aedcbc7989da34b6e7a356bd18d40f4fdd9ea94145c6a6e7f77e29b82"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s0-imp/result.json",
+      "bytes": 2621,
+      "sha256": "0c038fa19dbe508283dcec8ffb544b82a6ff101ebd4c7947b1d1b209c4e26732"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s0/result.json",
+      "bytes": 2114,
+      "sha256": "e990567da89d34dad3ea677a3dae1adaa8c63a3a67f06298dfe946ae9ce1a401"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s1-imp/result.json",
+      "bytes": 2621,
+      "sha256": "7ea66cfce11ad2c3746a0af183707f6472a32ed4215d0c79e0670686583c3ba5"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s1/result.json",
+      "bytes": 2114,
+      "sha256": "ee4d36b8355d8e72af02a43076a5949b19c3193b0c4fbf5e9abaf48d697d088f"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s100-e100/result.json",
+      "bytes": 3069,
+      "sha256": "10cd68bc3a90b169c9a967ef5881a11d91aaa7b10f5d7a66745e904675e58dbc"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s100/result.json",
+      "bytes": 2125,
+      "sha256": "f934026ee539429590088c6d8810413a66c39a71d314212e0ff60796906d0987"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s2-imp/result.json",
+      "bytes": 2631,
+      "sha256": "3adb7d90bfed67e7114c140fdb1703742fcfe815486df7b8904082f80a8455be"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s2/result.json",
+      "bytes": 2121,
+      "sha256": "3856ac46ce1d5b4cbb6e2d1aa9ffec19f285e031b06d8b9dd270099941f5ddb4"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s3-imp/result.json",
+      "bytes": 2620,
+      "sha256": "7ca2ddee109bbe4a4044840731f22280763d4aa567a9bff15595d17eadac116e"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s3/result.json",
+      "bytes": 2121,
+      "sha256": "0688deebf6eb28d8f461e65c00b8a52e0a1454898d3c5a2022fcaf2564f71911"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s4-imp/result.json",
+      "bytes": 2616,
+      "sha256": "275b6070382a01d6b6d41a53d2c98b03a8bb0add855f25df8174041aabe79123"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr1.6e-3-s4/result.json",
+      "bytes": 2122,
+      "sha256": "0de8459c44ce0108e2a883f0b91f843fa53d9cacb49b2757707b79219e51c3dc"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr4e-4-s100/result.json",
+      "bytes": 2119,
+      "sha256": "a47d22bf42c2a15a9d0ce6881fdbb29eba3d96c10f1393da2087622cc849986b"
+    },
+    {
+      "path": "historical_results/depth-aircraft-k5-last-b8-lr6.4e-3-s100/result.json",
+      "bytes": 2127,
+      "sha256": "d02e42d1b5f5874d7dbf2aef7dcc0a26f4348a0f4b375025bdacb736e55f2aab"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-LB-b8-lr8e-4-s0/result.json",
+      "bytes": 2228,
+      "sha256": "4713a130fb16aa8bad8bbcfe338e0f875d76cbc2ce51689299366681d9c62568"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-LB-b8-lr8e-4-s1/result.json",
+      "bytes": 2231,
+      "sha256": "4136369acd5073516f2a9b99322a01cbd2c07dbc65fc4b36ea8c3168d8519359"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-LB-b8-lr8e-4-s2/result.json",
+      "bytes": 2229,
+      "sha256": "08374ca616a708fcd161b5d579c82f41185d8c7d4d02f2449f99be72b5856722"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-LB-b8-lr8e-4-s3/result.json",
+      "bytes": 2233,
+      "sha256": "19dd6148685ba0f4f247c122dbf8a2bc6aa1a48126ff6ce6c8a08520acfa038c"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-LB-b8-lr8e-4-s4/result.json",
+      "bytes": 2235,
+      "sha256": "38467d146afd6a3b952b3003ea2d2bf30df0d6dba999be7955fc02c07c478f5a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-S16-21-b8-lr8e-4-s0/result.json",
+      "bytes": 2387,
+      "sha256": "1a5b5ac95d9787488483fee95ac89e2fcc8d041f4716b191c8efa628c81b14cc"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-S16-21-b8-lr8e-4-s1/result.json",
+      "bytes": 2390,
+      "sha256": "994bbdef416ce4bed6476d0fdfa83f1d698e3247d5b04f0261058bb649c01f94"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-S16-21-b8-lr8e-4-s2/result.json",
+      "bytes": 2389,
+      "sha256": "ca5f7223032ca035ee24599a5d6962f631150777cdf9c918611040f51625fc78"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-S16-21-b8-lr8e-4-s3/result.json",
+      "bytes": 2387,
+      "sha256": "ae3c6d0219a6c8127b7fda875d97f7e9f571a4cf128bb3a9ade4aee09f6c36d9"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-S16-21-b8-lr8e-4-s4/result.json",
+      "bytes": 2384,
+      "sha256": "91c63275c3ba1f4a446cd455ec57cc758a1059018f9a738ff9ae15309e3c9683"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s0-imp/result.json",
+      "bytes": 2711,
+      "sha256": "ef30fdebaa77fa9a041baa95a6059c0e31a0bb6659a0bc3a641168a388aa7cb1"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s0/result.json",
+      "bytes": 2233,
+      "sha256": "6442e14d9b9cfeed1fec117fc889bf0b5bbba6c4001c9712584aafa198393391"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s1-imp/result.json",
+      "bytes": 2707,
+      "sha256": "fa7ba862d15a564f5502db2687dd65f28308112b31ddf1e7be0a1feaaa927b14"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s1/result.json",
+      "bytes": 2230,
+      "sha256": "38611e2fe51c15f9afdd2c2a46dd34ebeb285aec5f297858ab774855231d3a3a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s2-imp/result.json",
+      "bytes": 2705,
+      "sha256": "348e47872fbc83925b697f1e9a1b05e75cf333af348fc523cab86d894204c238"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s2/result.json",
+      "bytes": 2227,
+      "sha256": "d65283dae0b33eb53ba7f141b5897ae462d0034b1dc9534a80eeaa7c609e3ecf"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s3-imp/result.json",
+      "bytes": 2706,
+      "sha256": "d81f4a643755d7c5651490bf190be6e7553cd2c2ae4acf14af5cabcc0ac26e66"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s3/result.json",
+      "bytes": 2232,
+      "sha256": "b4d4811946fb184700b9f976b8c51c5bd0a0dd274cf1f64622891c831c80839a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s4-imp/result.json",
+      "bytes": 2701,
+      "sha256": "1251098fab329d496324ae1645803869eda54e52b757368fbd1b3b05073df84d"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-T4-b8-lr8e-4-s4/result.json",
+      "bytes": 2228,
+      "sha256": "f21909dfed35b2c9fea5985528ed7746ad9396c97ba96e0629576f67fa6ee51d"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-last-b8-lr8e-4-s0/result.json",
+      "bytes": 2237,
+      "sha256": "bf0f8b2842ae61fddffd2eb78db3f12e6415f11e016723fbce87b0ab4b1fcbb6"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-last-b8-lr8e-4-s1/result.json",
+      "bytes": 2235,
+      "sha256": "8f9f79c05920e970dd7777762c443434842055be36643c749201204d31f6b476"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-last-b8-lr8e-4-s2/result.json",
+      "bytes": 2231,
+      "sha256": "d44d2663e93206076ca2a810b2456c7012cc65d646a9b0444e7d5fa35b04971b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-last-b8-lr8e-4-s3/result.json",
+      "bytes": 2232,
+      "sha256": "d97dc696d8391f08cecb351a7f2f1a9bfc333c95272f9a1ad91b6a7d5b16af66"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k10-last-b8-lr8e-4-s4/result.json",
+      "bytes": 2233,
+      "sha256": "28e69c8331fe2dd32ec41aecd0813875505310417c97f0a24dceb286d2a7d746"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s0-e125-v25/result.json",
+      "bytes": 1750,
+      "sha256": "5d8f1864a68615efbdb7cb5b6e8e1174458341b6bfb45f23e4f72b3d4e439ab8"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s0-imp/result.json",
+      "bytes": 2679,
+      "sha256": "d9e12e6588312e95d271674b30780b61178699bee12b2c5a84e2cdd01be9da30"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s0/result.json",
+      "bytes": 2216,
+      "sha256": "6a041b8f9ee316a80486394102bfe1795c4a54df223adf68db45080b66196896"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s1-imp/result.json",
+      "bytes": 2686,
+      "sha256": "75c920ed159476b6e8ccf720cf7e9293d7760442a7801e04c431c727f0cf24d4"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s1/result.json",
+      "bytes": 2221,
+      "sha256": "535c7504e722c6e39265284127cc3aa62e9ffb39e79ca0e50fecbec4af20fad3"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s2-imp/result.json",
+      "bytes": 2686,
+      "sha256": "b2deb22c8a1825615cdc04d463f59f724250db8d475ab2a599d81c702fe6d574"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s2/result.json",
+      "bytes": 2224,
+      "sha256": "f4618962a8d7a6988e54360277acb1b8b754a3b596580677b4c4cfe35d8ad6e0"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s3-imp/result.json",
+      "bytes": 2688,
+      "sha256": "e0b38dab8d6fd2c1c1c8fa933b0194a3469b97a0d5ac5bb67a47d7562b40b0cd"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s3/result.json",
+      "bytes": 2217,
+      "sha256": "d788e3bfd5fa74f79b9136984a85150377e1c6bcbc35b27decccebda43814f1a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s4-imp/result.json",
+      "bytes": 2688,
+      "sha256": "f334c2ebfa780984e86f9c358d9b7239131d053967ebfa93e7309e7fec47a2e2"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-LB-b8-lr8e-4-s4/result.json",
+      "bytes": 2219,
+      "sha256": "a091a8548a4afe87d7730f31c5a86568ebc14c4d4d1736f3fdf64f0289b0273e"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T3-b8-lr8e-4-s0/result.json",
+      "bytes": 2223,
+      "sha256": "4a4a03664605a4dbfacb3c06cd1cb4b5dd259f4acb9fdf9c8d201cadfd3dc982"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T3-b8-lr8e-4-s1/result.json",
+      "bytes": 2221,
+      "sha256": "2605e155c853cfc9efbc0da83a9bb1b0c7d897fdfdef686f815387289d5c9a9c"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T3-b8-lr8e-4-s2/result.json",
+      "bytes": 2221,
+      "sha256": "40ea3d81fe3c24009182dc3b78dd4310b724732b34780c99fbe85a290be4b930"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T3-b8-lr8e-4-s3/result.json",
+      "bytes": 2218,
+      "sha256": "da5c1631e0373c95d9f96d934aab2bb71847c6df332d25da770636744a8b2b83"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T3-b8-lr8e-4-s4/result.json",
+      "bytes": 2223,
+      "sha256": "567f287d8c34ea8373cf019d831142a3924fc5e63181ba573f385eb6bd868360"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s0-e125-v25/result.json",
+      "bytes": 1753,
+      "sha256": "9217f266e31086008bbfab51faaccd411956623d703f026e4bac9f047450a8a9"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s0-imp/result.json",
+      "bytes": 2668,
+      "sha256": "e990b0e400a43afb02e7a40acea9545d9ab055e2f856d89acd57fb5dcc607176"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s0/result.json",
+      "bytes": 2220,
+      "sha256": "bcf8203f8186134e9545e3952b3ad9c6dd682a5e1e08548021e42ced2d33d827"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s1-imp/result.json",
+      "bytes": 2672,
+      "sha256": "680a55fb0042fc19f1253ccefdead9bfd343244baa2c91a61ad0c1fc368f2f05"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s1/result.json",
+      "bytes": 2218,
+      "sha256": "7bb787bda3b94e57c619f9dfac73e376f782b2868ff72bf0bc876ab22147f3b8"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s2-imp/result.json",
+      "bytes": 2684,
+      "sha256": "c4472c82ac7b982da73e17c99b368adeaffc4cf153d60a2317da4e3d797b99e6"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s2/result.json",
+      "bytes": 2218,
+      "sha256": "c3e1ade61f81b1d9927396ad66a8b20378dcb4dc7b4ba150decfed31013ec4bb"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s3-imp/result.json",
+      "bytes": 2683,
+      "sha256": "c68de9c88627ad9775e46db4747fd28d114aba8420a864982becd562a5b953c4"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s3/result.json",
+      "bytes": 2219,
+      "sha256": "2d8d28da55ef335a78f49a3c2179d66b0bf42fc28698efb05c40de58bf24fcde"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s4-imp/result.json",
+      "bytes": 2686,
+      "sha256": "63f9bbd7992b0b128919743066a99f4c0335f2fad2d60dcb0142d26ea16105be"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-T4-b8-lr8e-4-s4/result.json",
+      "bytes": 2220,
+      "sha256": "bfb56e1093fb8a115caefc33fb5cf91f5501ab8485b688c3cc2fb1031d99cc84"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s0-e125-v25/result.json",
+      "bytes": 1759,
+      "sha256": "fb74f1947dfde6130d7a4575aff5571a7442e7e55cda4435c8f28c503e859bbc"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s0-imp/result.json",
+      "bytes": 2682,
+      "sha256": "a984dcc36360914ec8fc4ca279b0f94ee1c1ba0bdd90349966c7caeb6a7279c2"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s0/result.json",
+      "bytes": 2220,
+      "sha256": "937ccd1bc8491afb370f815ce6e333d8f978fe9d0e5fab0b4bc64614c26f208b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s1-imp/result.json",
+      "bytes": 2671,
+      "sha256": "6941d1f880778aa8ed10a551e44c2458409856c54f1d8302bdebc7c0c5fd83fc"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s1/result.json",
+      "bytes": 2219,
+      "sha256": "defd9d604963d2967906e9ee599337633cf6a11f4f4862da05900ee8d6b1a8c5"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s2-imp/result.json",
+      "bytes": 2689,
+      "sha256": "c3b5d1ff8765c9b2add7894dca23976a39fad9f9921e22d94011b4077b24c792"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s2/result.json",
+      "bytes": 2220,
+      "sha256": "2d0a170c4b6cfb97f1d00b30746c8fdb42062e076527c53daf0ee8aa2241423f"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s3-imp/result.json",
+      "bytes": 2687,
+      "sha256": "2de0c7610ce116f266774c8f2e6ba06b16e8dd81bdd7a7abbc601653411e52eb"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s3/result.json",
+      "bytes": 2220,
+      "sha256": "953f06bc75ca94f72fc81bcc3b20224a17fc23add00f1a17976d4f58377be5d9"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s4-imp/result.json",
+      "bytes": 2683,
+      "sha256": "d463480baf9bc5f8a3a971d37669431c78944cad50916adeb4f2bdaf931da1c3"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k2-last-b8-lr8e-4-s4/result.json",
+      "bytes": 2220,
+      "sha256": "08470d092b8ae454c7975dd7b8c78984548619605ea52e3dcf983471e1a28946"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr2e-4-s100/result.json",
+      "bytes": 2163,
+      "sha256": "81cc9e86aacae928f1dc859554562e8a8991471e89471fb1c90a824a586c6a59"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr2e-4-s101/result.json",
+      "bytes": 2160,
+      "sha256": "6caed4f6d1994e9e2272d73da7556c657a17b66fc7a133c3328474cfd5299e79"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr3.2e-3-s100/result.json",
+      "bytes": 2160,
+      "sha256": "0dad8ddfaa1061812149f6f7e2096f3337decf714adcd4b79376bc272acb4fd4"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr3.2e-3-s101/result.json",
+      "bytes": 2164,
+      "sha256": "ace09972dc5a781cf1677ef501233e3757d0f66759d5b0d42e9d3a540c195bda"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s0-imp/result.json",
+      "bytes": 2706,
+      "sha256": "3b14fa682a106196e1367b1ee9d8cc2164b718bc0955c308b4f3369e16d3b1f4"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s0/result.json",
+      "bytes": 2158,
+      "sha256": "7d4c16544d2d369295f59696a13ca8b868ba0dfbb848ee1bc5c0b4e40c6d8bf6"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s1-imp/result.json",
+      "bytes": 2699,
+      "sha256": "e53dfd00a61df241299a3013e574fb89944c9281f58fd51ef37f0fdac4b304b3"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s1/result.json",
+      "bytes": 2162,
+      "sha256": "6793bc50a2a21164c9c9bec47b97097dc9e69009ccd671776ad88a8fd874b704"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s100/result.json",
+      "bytes": 2164,
+      "sha256": "4f7dd0e66e0dbed6e5f03fd87711a587f604553706e32e8582196f9478b92cff"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s101/result.json",
+      "bytes": 2162,
+      "sha256": "94ce1942591a249e98bd254fa05e1915f3f9f68e1e7a8f710ecd34d015db4e41"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s2-imp/result.json",
+      "bytes": 2698,
+      "sha256": "fa883c2a164669bc6fbbf406203c901bab5241c5df64bdb22647670b98e70f80"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s2/result.json",
+      "bytes": 2156,
+      "sha256": "904ea69e8ad5b8d0ecaf9644c6dd26beda70e6d9105339a9ec703b09b9387de3"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s3-imp/result.json",
+      "bytes": 2703,
+      "sha256": "2a76a3e50bdf7c9006ca0f35ed284271c9e48421c0a7b5bcb2170e8494deb914"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s3/result.json",
+      "bytes": 2153,
+      "sha256": "3f70dd6a3d4663af320156b99036e2d5f98b573973af778ddadb0f22ea56212a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s4-imp/result.json",
+      "bytes": 2700,
+      "sha256": "2c2cf324764481c91cb36ff1f430142a8f58dedec8324f1254f0382eb8f07d8b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s4/result.json",
+      "bytes": 2161,
+      "sha256": "b3584a4c499ca1ee2ae8c9675c58ed5825161d825dec1cd587d6ca43c2e29fca"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s5/result.json",
+      "bytes": 2162,
+      "sha256": "739f0f9d3f56a49330e1e0af955a2922c726b304bb05f40e5e6acd418241a600"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s6/result.json",
+      "bytes": 2154,
+      "sha256": "97c51266b619bf5fcbd4053e956637f30cd42d57c3e471517bb254c675c88d3b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s7/result.json",
+      "bytes": 2159,
+      "sha256": "17d9e1c9d68cbef38d4a3804a6b1ca831609f55a3d31fa8df3cbd34cc130ecec"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s8/result.json",
+      "bytes": 2155,
+      "sha256": "6c5125af71bfd27d2694cfdf65b6f6392a0a0ec18b41dd5e33dd5a66d2e4270e"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-LB-b8-lr8e-4-s9/result.json",
+      "bytes": 2160,
+      "sha256": "9f373bc92b048007846b55484fb67f5adf351c24a51822db9915ee67a0430314"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s0-imp/result.json",
+      "bytes": 2718,
+      "sha256": "0bc837f721c6dbba0cba4b91f00a1986c11f803ef5eeed73333b9134e6cbb77d"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s0/result.json",
+      "bytes": 2236,
+      "sha256": "f3bf4d5fb21e83f9e0246a0cdab78043d16fdaaad4eed341a502c7f92c2ef576"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s1-imp/result.json",
+      "bytes": 2713,
+      "sha256": "434c0cd0a2ed0e76f0850598391257e42111567f02e8428afe775af85e77d89a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s1/result.json",
+      "bytes": 2237,
+      "sha256": "2e1b35bdba4d86de30dc750287332eebd85c1e4ea4f59b65a1707c3440b5ee4f"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s2-imp/result.json",
+      "bytes": 2712,
+      "sha256": "bed5fde71b58c814c201c748b14d73480510da9817c30e13066ca6a02677beb6"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s2/result.json",
+      "bytes": 2235,
+      "sha256": "9386113f4073cb914c2296eda7a5d8ed213bbae6b3af919a3bf1c1f432d96990"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s3-imp/result.json",
+      "bytes": 2712,
+      "sha256": "82a713376e881b3d09ffc24b34c40b098962b7191a45c723e68f8da3e280e8dc"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s3/result.json",
+      "bytes": 2235,
+      "sha256": "16e537fb1c8c62b3d73b138c09afeb009a1f1b8a8b3d8513828d351754dbc98a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s4-imp/result.json",
+      "bytes": 2710,
+      "sha256": "fe5393a8f137510f32d48ee75447b4de983bb6abb58ca69c71ff78ceb91cb04c"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S15-17_19-b8-lr8e-4-s4/result.json",
+      "bytes": 2237,
+      "sha256": "4f152ea6e49c9dd66cd6fe619062e2afc11bda6c05fba804ba65f485f6a1daf0"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S16-21-b8-lr8e-4-s0/result.json",
+      "bytes": 2234,
+      "sha256": "739a3cdccb28d7e9258c53f259089eb06caa79506543a4a2d38de3abc700566b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S16-21-b8-lr8e-4-s1/result.json",
+      "bytes": 2236,
+      "sha256": "ce35130b4a1893dff8a82f284269e6dd1eb4913f2eb219b53638ca1e20fb969b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S16-21-b8-lr8e-4-s2/result.json",
+      "bytes": 2233,
+      "sha256": "c55b6b01f338f245cd066bd46528b060ce4ad73ad77b28d26000302105935455"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S16-21-b8-lr8e-4-s3/result.json",
+      "bytes": 2231,
+      "sha256": "f9de4f76b00243119dd14a3b9a6647b5d7bbe962a1bceb26eb5a2b44031c5c12"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-S16-21-b8-lr8e-4-s4/result.json",
+      "bytes": 2229,
+      "sha256": "576dd35b52b61942566b4467148fb80ea89b87fbc0e16463c17fe52fc5c1284a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T2-b8-lr8e-4-s0/result.json",
+      "bytes": 2155,
+      "sha256": "4c9d0e3c9d24eb217e025aae14073740c973978cd3669340e2eeac5a67f18478"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T2-b8-lr8e-4-s1/result.json",
+      "bytes": 2157,
+      "sha256": "529567deff06b82a48487a97c6cbd7f562a367e58bbd576ae1b87c24ab379fa4"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T2-b8-lr8e-4-s2/result.json",
+      "bytes": 2160,
+      "sha256": "55e184104c5c811d46405d352e56124c89692fbe9e36fd4248f993e416c6ff50"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T2-b8-lr8e-4-s3/result.json",
+      "bytes": 2154,
+      "sha256": "1139483c2e736157fd167f220512a6d5590729871591cc12da21822990b1ec07"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T2-b8-lr8e-4-s4/result.json",
+      "bytes": 2153,
+      "sha256": "9fefafb8cd7f5fd0c1ff7065b8ca29472d05dffcd6eef38336c837bf7cdc9c77"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr2e-4-s100/result.json",
+      "bytes": 2159,
+      "sha256": "2a4cbc95bd416a7ef0292317db9bea47d653b476ed51cfca2b3f046539a95c49"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr2e-4-s101/result.json",
+      "bytes": 2162,
+      "sha256": "c5fd6210f128929d3223e2c754a43849694ef0399df1cb5d471e80c1da59548a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr3.2e-3-s100/result.json",
+      "bytes": 2170,
+      "sha256": "109001db77deba5a70296f75dbafedcbda0cf01ab1e7affcec2c065a24660cff"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr3.2e-3-s101/result.json",
+      "bytes": 2166,
+      "sha256": "a83a3cb59680179ca293b89b38148191d755193553608978e3e6036f2480bd95"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s0/result.json",
+      "bytes": 2155,
+      "sha256": "a82f0cbe91df49847795e5d933fd621b15d1fe53d52ebefbd87ba156960af1be"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s1/result.json",
+      "bytes": 2159,
+      "sha256": "92d147d9770a83d17e5440e7b65afc69d83d6f509eeabf07b01c4d15bb4478e7"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s100/result.json",
+      "bytes": 2163,
+      "sha256": "5ac9fb286c0984d68e169cfd01c29d5637d3a0e06f3c73620c845d4aa6bb5137"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s101/result.json",
+      "bytes": 2160,
+      "sha256": "e1a13216732a3391028821237aaefac3e74f505fdafe089f33c5f622df4c7d99"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s2/result.json",
+      "bytes": 2154,
+      "sha256": "c6b3d31a1eb2cb16bd2c896a3cd54659acd7679b846bd4c1dc6310817c0519bb"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s3/result.json",
+      "bytes": 2158,
+      "sha256": "1bd2c1c79ba452f83894f081c7774326974e34e4f7cd7552d5803cc06fad3c4f"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s4/result.json",
+      "bytes": 2157,
+      "sha256": "2e544d324256e18ea2b217a482c7f85912c77dff6f64b6d03028ffa24e634dd4"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s5/result.json",
+      "bytes": 2164,
+      "sha256": "9f7159dbe9db258b3aa695d6e2699e48f61acabb9c3f9b323ea520d792e7b2c8"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s6/result.json",
+      "bytes": 2158,
+      "sha256": "aa9bdbebd124c6eef8925da13f76bb81a135ff53cc04b7742c1464492744f296"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s7/result.json",
+      "bytes": 2162,
+      "sha256": "e093957e2e9f7c2ae69019c03e189716016bf6e2e1e9b018c050e26ec1e689cf"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s8/result.json",
+      "bytes": 2153,
+      "sha256": "d2e45f7414c790c715c898f8505529f19b39053fc38fabe5b99ebb6c168f3c9e"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T3-b8-lr8e-4-s9/result.json",
+      "bytes": 2161,
+      "sha256": "8502495f56cab103a670aa03bbedf7eda6e0a439eb0add279d0dddb9872e0ea3"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s0-e10-imp/result.json",
+      "bytes": 1923,
+      "sha256": "da71282fd05c62a4665dbf7223af018c3cfdd7adbab5d3ee08579f1c53439917"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s0-e10/result.json",
+      "bytes": 1448,
+      "sha256": "e0f09a0292e4da98a7546b381b7b3dfb43067466f3ebda9631a4733693f98908"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s0-imp/result.json",
+      "bytes": 2702,
+      "sha256": "ac78437922f921e4eb88820aff8047dd8c330067842e73b415cc7c8eb28b19ce"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s0/result.json",
+      "bytes": 2152,
+      "sha256": "2cc3a85889db7c7d85dd7c1e88fdc21e4f73cdf58c16c1a80482becaa67415e7"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s1-e10-imp/result.json",
+      "bytes": 1922,
+      "sha256": "706c5ae846b8b2bd2ee06217c680d9f467f91582f6a310f5db6eaaf77df21caf"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s1-e10/result.json",
+      "bytes": 1450,
+      "sha256": "8206a5f2d5c41990118781cf3ed2a34fb89b77382b576e1304adbdf5966b2204"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s1-imp/result.json",
+      "bytes": 2699,
+      "sha256": "825209710a9cf4593ce91e3d19e1e5643b82500284942e9bf34621e2ec3bf7e1"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s1/result.json",
+      "bytes": 2157,
+      "sha256": "cb9d139f86d989fb1c752b96b212c19ea067cd2f471fb28bc72f79f2d42298ab"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s2-e10-imp/result.json",
+      "bytes": 1923,
+      "sha256": "3b866347e09237ef07f383873b34eaaf9b52f4c5dfe242af5b045f66f1f96d21"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s2-e10/result.json",
+      "bytes": 1449,
+      "sha256": "722cbbf12259f1d4756ba583428ded777334bcc9517fc4f27ebd1d7bba7235b0"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s2-imp/result.json",
+      "bytes": 2703,
+      "sha256": "26a40d7531fb565cac0d96130846767ce0cb6761b53ff4fc4a2ba1d54d979353"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s2/result.json",
+      "bytes": 2152,
+      "sha256": "e89cefd058ad01c14d52439289fce95b4347e7117e18a5a016d0123b5a2999a3"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s3-e10-imp/result.json",
+      "bytes": 1922,
+      "sha256": "ae61230d986a3bb305388aa7cef7eaca75ca7781110518df3eb9c34739cc34c8"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s3-e10/result.json",
+      "bytes": 1448,
+      "sha256": "75abc2b1b7dd11a772993f4ae83bfaa79d0e90341705e89cf918e4dbb8143594"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s3-imp/result.json",
+      "bytes": 2700,
+      "sha256": "7877608dc17901e37348781a99f20db751d22dd6721bf1cf2cb7875f217e8bb0"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s3/result.json",
+      "bytes": 2153,
+      "sha256": "f84790bb20d650490a5d9553ba0bfd3305327530a6cfb3f03c983c4fe8d55019"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s4-e10-imp/result.json",
+      "bytes": 1925,
+      "sha256": "2d0ec48d62b0e141ad0f9a40b4b4c995cab833b740ca7b7b36baffc882ccd89a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s4-e10/result.json",
+      "bytes": 1447,
+      "sha256": "1226de2ad25a4f07f6314589b0d1f54c2ea107f1e87254f3943953defff00491"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s4-imp/result.json",
+      "bytes": 2700,
+      "sha256": "7e86a556328ccd8069a3b92fcd4f34f317de7fbee35b5c7642a3a6cc7517a684"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s4/result.json",
+      "bytes": 2154,
+      "sha256": "fb6e862d3409b967bfd880b44161823a2df0ae9e4f4803149101e592c731e291"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s5/result.json",
+      "bytes": 2156,
+      "sha256": "75c60e36aa8a6fd851bf308658dd1dad22b8cfe5c4f78190a8ac390acda77b6a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s6/result.json",
+      "bytes": 2154,
+      "sha256": "7ab06175c04bf990885d5f20f1702da657ae341503c5352ec7c908975453d3f9"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s7/result.json",
+      "bytes": 2153,
+      "sha256": "a10abdc7384930d27b0e0bd316f8c1c68e5ed7fcd1569ebec47d451285c515b5"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s8/result.json",
+      "bytes": 2158,
+      "sha256": "f2be8daad730e113fa826ec9e0455bfdbe321692fbd3b95ef0b75a1acc733b3a"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-T4-b8-lr8e-4-s9/result.json",
+      "bytes": 2152,
+      "sha256": "e285ae2a1f05fe2d72a44847cb1b729f91673fd2629d24272adfcc13abc003b5"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr2e-4-s100/result.json",
+      "bytes": 2162,
+      "sha256": "5d90b6afe817cb6868910ac1d3d91a7ba93ca5ead7fd74737d4e9565d8ddd34e"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr2e-4-s101/result.json",
+      "bytes": 2167,
+      "sha256": "8373c71c9fac6bedab067a9d024c6b7e4f44eed3dbe66e042d30db50791a606b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr3.2e-3-s100/result.json",
+      "bytes": 2166,
+      "sha256": "70541e350f4d783ded4774e1d8abe0809637c012a67ab4e51dbf8ca37d4c6f1b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr3.2e-3-s101/result.json",
+      "bytes": 2169,
+      "sha256": "725bce26dcaed368aca5cf243f31b283f61f94e4576015825272624d9789a720"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s0-imp/result.json",
+      "bytes": 2705,
+      "sha256": "920d63c2aea325bcbfcac0efa2975da7dbf760347533a2bcd237144fdbd8c819"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s0/result.json",
+      "bytes": 2159,
+      "sha256": "5bdfc9a95c1400bf799549b27e919ed530e1f5c49b5807a4483483423bfd509b"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s1-imp/result.json",
+      "bytes": 2705,
+      "sha256": "fbb32695336d629dbbbc2b6dcbcaf7096bc999d8353e0650d84735b846b65853"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s1/result.json",
+      "bytes": 2161,
+      "sha256": "369d64e1422f159a2a386168ba2e7767185f035be6f8536774ea29f86b6a85e6"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s100/result.json",
+      "bytes": 2168,
+      "sha256": "e75749793fb612d3a81831223586e155bedae20330672fdce518639da4c23b31"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s101/result.json",
+      "bytes": 2171,
+      "sha256": "bb15e3060e4bdfadaa62577b233925a494db43dfd4f9c5de79c71aaf28798c0d"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s2-imp/result.json",
+      "bytes": 2702,
+      "sha256": "7e84e34822fe697c3d686fc25b181ff39ecfda5e717b901ca4696db2ce3705ba"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s2/result.json",
+      "bytes": 2163,
+      "sha256": "4916aaa987c6fe84afeb243d311b92f1d963015f7067fbb82949e2f1879185c7"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s3-imp/result.json",
+      "bytes": 2705,
+      "sha256": "924290c0dd1ad48d87516043f006d6c2bd1f1831620dd52d6da873843acf9b43"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s3/result.json",
+      "bytes": 2162,
+      "sha256": "56c809499df3604e95a5996161e141ff9964cff45fff16d5ffc0516c9b3e41e7"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s4-imp/result.json",
+      "bytes": 2709,
+      "sha256": "c311fcb573a79c1bcc8671f43e501e34f644606432237ddafc056ed6431b50b6"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s4/result.json",
+      "bytes": 2163,
+      "sha256": "bb8a5b0639f484d591fb6da9391d6d5134b917f41a9e6b34ef3c7554424b0540"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s5/result.json",
+      "bytes": 2165,
+      "sha256": "cc89b4d459b78d78df945e1a9d85e8e8fec5dc5e669be6c3aee0f8822c0dc700"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s6/result.json",
+      "bytes": 2162,
+      "sha256": "0f2effa5179206f71f88047b6ecd157aa184c2f4d199129a8f021ee657500756"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s7/result.json",
+      "bytes": 2165,
+      "sha256": "82c5bf4e3f374d9b1f76f3c9992391070f04fcd152010cec5ae457b85a67fe72"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s8/result.json",
+      "bytes": 2160,
+      "sha256": "95315851656a2b8fa3b6cecc58e86ce194ae4ee59d7c64d327cbeee8e1a073b4"
+    },
+    {
+      "path": "historical_results/depth-flowers102-k5-last-b8-lr8e-4-s9/result.json",
+      "bytes": 2162,
+      "sha256": "df587d0fa568392d3b157dec7640580fa319bd7c4b06da5f355fc11d0892897a"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r1-seed0/result.json",
+      "bytes": 460,
+      "sha256": "5c0b2cb7919a0fbb0be2ce8384ea94f81409815974ea9619d9f211e3b39ef194"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r1-seed1/result.json",
+      "bytes": 461,
+      "sha256": "65bd0b3ed056c24738689303fead3801ad3d69cdc01a001396d7e03ab3fa2545"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r1-seed2/result.json",
+      "bytes": 463,
+      "sha256": "a0c4f67183047ca2432c5b277e7ecabc2416960761254819ee6b6cab60b41c5b"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r2-seed0/result.json",
+      "bytes": 461,
+      "sha256": "1c2a224eaff17a38cd5279b5172017d45e781f84e974a1f2affcd617aae704b6"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r2-seed1/result.json",
+      "bytes": 463,
+      "sha256": "ffadf4e767f1a50889403cc171d079376079bf8d033a12f449cdc60b1e338d9a"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r2-seed2/result.json",
+      "bytes": 463,
+      "sha256": "c8359f2dae74bcacc84cce36543084e62c3eeb2b5957d1c411261bd0e1515d9d"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r4-seed0/result.json",
+      "bytes": 459,
+      "sha256": "68df6704af204a92b87a93826e24620dc7b2e25a23c544da6e5aba466eadc174"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r4-seed1/result.json",
+      "bytes": 460,
+      "sha256": "aa60eb35d4a7e584439abbc2a088a5f83ef7509e141d7599c98e08ff3c5a51ef"
+    },
+    {
+      "path": "historical_results/fewshot-k5-r4-seed2/result.json",
+      "bytes": 461,
+      "sha256": "c2ab7b9bed16420940486148f7f82894f25d97240ec0a1e2d9e986c1bbdec3a5"
+    },
+    {
+      "path": "logs/asset-download.log",
+      "bytes": 6261,
+      "sha256": "82c7106847a7e009416a6c46648a109e37f5319ba78cbbd5a894e06420d4bc18"
+    },
+    {
+      "path": "logs/bootstrap-console.log",
+      "bytes": 46499,
+      "sha256": "b032f54b1ccaa05178a600e3db8291330950e5c2f55cb57ef31fca4c8f5eb7f2"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke.err.log",
+      "bytes": 51019,
+      "sha256": "93c5dcd7a931ecf1fe0581f7e19621fd2def3e521777bdcba17453a2ade7250d"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke.launch.json",
+      "bytes": 665,
+      "sha256": "e22b97203c6a1aa3532b65eb420d43bdf5f40d8c93a54fb2858228ef5033c21f"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke.out.log",
+      "bytes": 20843,
+      "sha256": "8bb4cebab39d50c8cbcf8992faa576885b01610c6770d510e5abdb48c277ccd3"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43.err.log",
+      "bytes": 1719082,
+      "sha256": "012032ab11a88a0d8aea469e7bf7cbed42414e3c78b89e9ea9c676812bb3b8d9"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43.launch.json",
+      "bytes": 660,
+      "sha256": "335cc1f3fc40aa11c3b39e5095be85b3c7134b0a37ac2e1e03c11ad72466cfdd"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43.out.log",
+      "bytes": 20983,
+      "sha256": "98e4c2e678e53d8642432fcaae8e55d8a8143259e94724ef750cd96e04838732"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43.err.log",
+      "bytes": 1721245,
+      "sha256": "dda0bd5760e841389c7a03cd6bfa725ff5a00963e8a1623689d29fc6eef2ce0d"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43.launch.json",
+      "bytes": 659,
+      "sha256": "63b5a6f5b14dbc1167c6ebaefa94116ba826cb802f7e39e5c465ff60d793e8a4"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43.out.log",
+      "bytes": 20190,
+      "sha256": "40bd41573dd2c75b5501a8dbb54f8b75bae01e9a0bc7c1f8e66d226feb94cee5"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43.err.log",
+      "bytes": 1720267,
+      "sha256": "8b4088780d273c8c12daf627fa637d1d81bb18e996c2ea763495efed3542ca2c"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43.launch.json",
+      "bytes": 660,
+      "sha256": "161ebc9a4688888761ba8023a0ab94ae221b7c7de2591292d6fec3b46e269f03"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43.out.log",
+      "bytes": 20928,
+      "sha256": "be1314502511826199e111b311105e619b88e70f3512121726c422b3cf5c1b68"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43.err.log",
+      "bytes": 1719158,
+      "sha256": "53ed497d15299926e3dcc0c67b8135e4f8626a5108f7f958268e5a53cc7b6523"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43.launch.json",
+      "bytes": 659,
+      "sha256": "f3eecafc0d4432eb80a412d565d9e9d8e8b5168a5c2df0d4b6a931eb2130afae"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43.out.log",
+      "bytes": 20194,
+      "sha256": "ddb957279d9106f7cd48fd5844da577d09e22c796e9f30b10e97efbbc0bae401"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43.err.log",
+      "bytes": 1719289,
+      "sha256": "4f34266247b7049988162a51cc52bb13efef0cae15cccbb7c6448906806085ec"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43.launch.json",
+      "bytes": 660,
+      "sha256": "1f088a0818fcbb6f188d29156015688e037dca662fccdc5a2de18181c93364ba"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43.out.log",
+      "bytes": 20980,
+      "sha256": "0ce0aef839543cc1f687d6e3f82c562d0115678b20a825fec125ba497ea5dc35"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43.err.log",
+      "bytes": 1720902,
+      "sha256": "4d157d7ec28d45744bddee8e4e1aa545cfbb87318dac447020b945f0bc03338a"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43.launch.json",
+      "bytes": 659,
+      "sha256": "d2bd2908e334effffd90b018e42d80691f72965abc02ff16a9f91136fc1e09ab"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43.out.log",
+      "bytes": 20196,
+      "sha256": "22a9ddefbabb32c5263b52ddd616736d540c918c8e869714edfa8282cb73520b"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43.err.log",
+      "bytes": 1719925,
+      "sha256": "30de6faee562b905dbf55e18bfacaf6f1000fb8335e24bc06a92cfd0feabd810"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43.launch.json",
+      "bytes": 660,
+      "sha256": "9861a67b57e7f9affa9fda84ebbbc494fefed05ec22e3ec2ca080f05178b0bec"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43.out.log",
+      "bytes": 20953,
+      "sha256": "2311576ad977ea7e9811e910482cf91f90e0a65c57027afa5ecdd099248bb55d"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43.err.log",
+      "bytes": 1719868,
+      "sha256": "2a692ce0306c93c7a13df096702ea6357fa75f11dac6ff6e8d52aebbb084fe49"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43.launch.json",
+      "bytes": 659,
+      "sha256": "da56d56bbb101958a8a662dfd97f7e574cfe9a728ce0073e2f8347a5924b6611"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43.out.log",
+      "bytes": 20195,
+      "sha256": "38ec05296f41d036d71fb474985ca9336b8feb4f9490947362f1179a264f3882"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43.err.log",
+      "bytes": 1720213,
+      "sha256": "cf18efcc370b6488f1161739c0780e5f867665c45d3a971cbb8dc9ef6d6d323b"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43.launch.json",
+      "bytes": 660,
+      "sha256": "ef8feab6c28144fc9b8f210a248269319f03482728410d7d3e7a0560f55bc28d"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43.out.log",
+      "bytes": 21014,
+      "sha256": "87903601323dc301e23a123d6a328121d3e481d02d43197d239fe8fcdec8d24c"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43.err.log",
+      "bytes": 1719655,
+      "sha256": "b7937c676ec0f2eede0408e8d7fef5c5d822366651d202a36a78fdcfdacb5fab"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43.launch.json",
+      "bytes": 659,
+      "sha256": "f10c59677223cc7d8ae8b1328afad0d753d792c0d62d0e40e9f6273643977195"
+    },
+    {
+      "path": "logs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43.out.log",
+      "bytes": 20196,
+      "sha256": "7e5cbcc6d724562008b1382306710b7ede6e8398ce23080314ef666d0bfa3464"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke.err.log",
+      "bytes": 151404,
+      "sha256": "14845c380d3e61c6bc557cea492790ea617cac307f9e33e61d60e6700dce1169"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke.launch.json",
+      "bytes": 662,
+      "sha256": "43ac51b146e37e97e850630812aae7e503e5485800cd69ffd41d4bf89423d62c"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke.out.log",
+      "bytes": 20042,
+      "sha256": "b2bb129348076167b1dfeaf3964d9c3f0bb11cca86d880a971581c8d799cd593"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43.err.log",
+      "bytes": 6176511,
+      "sha256": "28aa76c8de5cfcac82d4a3532f6125604ac5e06850be49b13aa5aa1d2da2a023"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43.launch.json",
+      "bytes": 660,
+      "sha256": "6ded3e9a14604a177194f2a93b522bc8bd898c467105dc0ae867d9e710c66cea"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43.out.log",
+      "bytes": 20182,
+      "sha256": "728251f822d6d97c6023bc38be488f68baa0ce39df992d9b6aa38ffc19c561a9"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43.err.log",
+      "bytes": 6176130,
+      "sha256": "bf5cb6f0f975471606598fefde10cb741150ed901fb34adb9cd655105efb6eba"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43.launch.json",
+      "bytes": 660,
+      "sha256": "46563b0f8e40324f88de12115a39043703857228e447c27daa5e6dbe9a6e5a01"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43.out.log",
+      "bytes": 20185,
+      "sha256": "a7c4f1841ae0f3a36db3b1c375682347f3e373f94391fea2f6eae9f906d47b49"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43.err.log",
+      "bytes": 6176752,
+      "sha256": "964a673e0badadbbdab170b80a474978573c81e19d318d21def37d841eb2744d"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43.launch.json",
+      "bytes": 660,
+      "sha256": "d1d95d5cb7e9999389983aba909f98b7b74dd641ab26b95652aad01f38d040a6"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43.out.log",
+      "bytes": 20184,
+      "sha256": "df98b1c5b7997cb4c7f45734d6ecf93338981665deaaff1be0ecf7dedcc0fb00"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43.err.log",
+      "bytes": 6180051,
+      "sha256": "59fe20f4a6af3e5f9e9a2794976e3865b9fcb6179877511b0ad04f377cf61991"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43.launch.json",
+      "bytes": 660,
+      "sha256": "29c2cb1f233b4386a1f3248d64d1ed26fc4391aaf7a8e006ee811b3768c8383a"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43.out.log",
+      "bytes": 20185,
+      "sha256": "7760e17f1f7028627ad378a679ba1cb59f7f2ad5cede0ca5013a1d7fbdaa69df"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43.err.log",
+      "bytes": 6176750,
+      "sha256": "98747d897be6404463ef5b8301c9b2857d9419454bf267ab467f7ba356849c17"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43.launch.json",
+      "bytes": 660,
+      "sha256": "9664ed34805807aafb8c5777b170ced7a62109e5d3ae7b55bd9b1688318ac885"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43.out.log",
+      "bytes": 20182,
+      "sha256": "12bf7b2d14975b176deefbdf647ba73f47cef0988b1abeba987a9ff8957bbd23"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43.err.log",
+      "bytes": 927922,
+      "sha256": "d57786a3d83c50b36c484f6052c4ad3d3296b53ce0c710e700dfc4e1bc1241d5"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43.launch.json",
+      "bytes": 660,
+      "sha256": "36c20698c27f3e1d980bc048d6a84cf0c061e6b463da1843c444860d1ab5a14d"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43.out.log",
+      "bytes": 20180,
+      "sha256": "64b07b19ce3c79dbec5c2d656a08e925817158e5f130dde718fac42089f56179"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43.err.log",
+      "bytes": 927433,
+      "sha256": "6f9b8c90fd3e37ba307fa79fd122d28e4c809108aa02e66ee99c6c4edbe299c5"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43.launch.json",
+      "bytes": 660,
+      "sha256": "91b988dd1b888b8a18bcd87cb9d8e2d99cb42f35d3c514cbf84a0d7120a4dd09"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43.out.log",
+      "bytes": 20184,
+      "sha256": "2a401ba0b5f398ba65b2a1651a7d07e420f0b6f5fe3382eac321b823580fcc20"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43.err.log",
+      "bytes": 926509,
+      "sha256": "ef91b98e1bf49210c362ac33f1eef7069ff66112ee64da599f2057cfee7fb806"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43.launch.json",
+      "bytes": 660,
+      "sha256": "712f59cb033074846a264f3ad4b15b237696ecc876a20b87d65a62ed9e2b4e97"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43.out.log",
+      "bytes": 20189,
+      "sha256": "a1f16d4a97059f9c1413048a8763f0c9f2a9338d7da7ea16fd5725a0386cabcc"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43.err.log",
+      "bytes": 926827,
+      "sha256": "de17977b4d676e711aa21d6150ce85d375bf04f0cb696e6bb9ad0ad7d3a75bd9"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43.launch.json",
+      "bytes": 660,
+      "sha256": "ad86a90abf442394fec13fa02b7a6f8602b60b1c92018192f0dd49645bff9427"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43.out.log",
+      "bytes": 20182,
+      "sha256": "0b6c8addc498b2c6cbaf05414b5ece8446d710e45e2169f82e0c5d0685abe75c"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43.err.log",
+      "bytes": 926834,
+      "sha256": "9586c4d9bc2f9c0c971946d340bff0a237d1d21b3fd7fd5c7f1a598d541b77a5"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43.launch.json",
+      "bytes": 660,
+      "sha256": "3232a16ed256f97ad52984eb986d8819d4dcb4792ba8c0d20959ea692770af32"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43.out.log",
+      "bytes": 20185,
+      "sha256": "aed2adcc59321292cd95bcd6a815d8ba3452095cecf6dccfbe13e0ede5225f1d"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43.err.log",
+      "bytes": 888391,
+      "sha256": "276ca31898c74b4c5b18ec5a1692aa198fc8ab879375dc855e81eb9568ef88ff"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43.launch.json",
+      "bytes": 661,
+      "sha256": "1c42d186fe7c7e451acde7bf0bc3bec128944e3f36409ae95a040d1a9213dd09"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43.out.log",
+      "bytes": 21042,
+      "sha256": "b89f6f9d5b345a804f19336a8cc40cfa37832403e01f93a9d7a733d5a1d09c21"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43.err.log",
+      "bytes": 881693,
+      "sha256": "c3290b910f753b08e54aa4db3faed8baa39b3ebf8e6141fbd391f5d41f5109f7"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43.launch.json",
+      "bytes": 660,
+      "sha256": "2e4cc303e49b56f925145774d9905197955bca80206d9c67a2f4eba2cdf932fe"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43.out.log",
+      "bytes": 20200,
+      "sha256": "3d51f927ca2dd8b1491a33984665c53548189ecd03b9cca274553e7aa45e060b"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43.err.log",
+      "bytes": 862903,
+      "sha256": "5a18dcb3517d64828a74f61c6a0cf637bb84934ebde250cfc13e5615ca0a3082"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43.launch.json",
+      "bytes": 661,
+      "sha256": "8c478d2fb5fa7889499f5d3f325b6b70ba24a31fd5bbd79d7b8ded34370630d0"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43.out.log",
+      "bytes": 21040,
+      "sha256": "d567f67671d045f1383ffe8d22e787cad8c9f8e140fe63b7e28a1299cc5f5dc1"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43.err.log",
+      "bytes": 869732,
+      "sha256": "a594d3b594371e7614f27309a4d95dcdb0acad14bb6624e770ed41f0d61e1019"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43.launch.json",
+      "bytes": 660,
+      "sha256": "303f86f570434047ebfd83ee6a546a4a2beee366619cbeeb470d5cd60c84749a"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43.out.log",
+      "bytes": 20203,
+      "sha256": "80e3b38da8e3eab09324c2a7ef490ce47788c6979c54fe117871d11c08e6de82"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43.err.log",
+      "bytes": 897198,
+      "sha256": "72cbfa5547dc1f637e783b7685660546969d13cb681db69b1220e3004ff362c8"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43.launch.json",
+      "bytes": 661,
+      "sha256": "32516c1f686ef2b452538a7d0d73e839ec84a17164205a0d9ad4ad714aeb60dc"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43.out.log",
+      "bytes": 21036,
+      "sha256": "40ab2c85332bd2fafa7c8fe72338fd4c8ffc62bd313063d0c88e43299948f8bb"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43.err.log",
+      "bytes": 882682,
+      "sha256": "0d37a1961af491345edc08fe853d10bd219a49bcecfefd6df44589634051304f"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43.launch.json",
+      "bytes": 660,
+      "sha256": "00c1ebe0ebad61d7a13451da5ec29b5387a09266d35b23aaf2b5ee85b41dc7cd"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43.out.log",
+      "bytes": 20198,
+      "sha256": "95805edbe41f29ebaef378327e88719d924526e660355e1a2a2242e1e3157506"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43.err.log",
+      "bytes": 886398,
+      "sha256": "588a20374f9ee5bf9a10809d68e27751750bfbe627e6f80d2febab7315c38379"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43.launch.json",
+      "bytes": 661,
+      "sha256": "d6aeb81d6b27cb09c45b93577a5bef39aef5eeaa513783da2655d97a9ee3b067"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43.out.log",
+      "bytes": 21038,
+      "sha256": "218142bf46f856eecd0b7eaeef502f429d2cf8ff87544ab2bf1c0aaa95fec293"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43.err.log",
+      "bytes": 892135,
+      "sha256": "4a481377b1dcf519e8593ed16a29f90ba9067eaa85302ee4e20d28504e0e6950"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43.launch.json",
+      "bytes": 660,
+      "sha256": "b2fed59fa605d149214e0897652e097cb25d09a0ac3d76a4be81dad4ae6d55da"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43.out.log",
+      "bytes": 20201,
+      "sha256": "21bd6debc74895f4ae45d5d4078137670407cf74c116637acb662f3c695ecde3"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43.err.log",
+      "bytes": 874551,
+      "sha256": "5d86b93d227c3d72b74bcb1a765aea588ec74edfbc0e486c2009dc942158c413"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43.launch.json",
+      "bytes": 661,
+      "sha256": "101a5c35dacdeda15ffd21287d4c5115f74526c6056419fedb5c9233d1b0410f"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43.out.log",
+      "bytes": 21033,
+      "sha256": "b9c511041888d8ab353f78366ef834a26b038e51f66b5e0c9dbb12c8f97822c0"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43.err.log",
+      "bytes": 878154,
+      "sha256": "a33dec7a2eec77f3c3f3a7ba35edf75e989fe1f89cdd490fee66fb21ad5a2fab"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43.launch.json",
+      "bytes": 660,
+      "sha256": "1d3151753a7232da551012770ef95e580f6aa92f9cb22a4e71057f5b232a8afb"
+    },
+    {
+      "path": "logs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43.out.log",
+      "bytes": 20196,
+      "sha256": "16ceca3ae64efc2f13168f8020467809bdd3429eba1e960bc5540c74bc2e1b80"
+    },
+    {
+      "path": "logs/preparation.log",
+      "bytes": 46499,
+      "sha256": "b032f54b1ccaa05178a600e3db8291330950e5c2f55cb57ef31fca4c8f5eb7f2"
+    },
+    {
+      "path": "logs/smoke-lane-1.log",
+      "bytes": 316,
+      "sha256": "4d522fb331e6e2e7eaa799ca3b1541373605d4829d1a842ab82458424b2e1d14"
+    },
+    {
+      "path": "logs/smoke-lane-2.log",
+      "bytes": 305,
+      "sha256": "c95c672d11b1c43dc9e2ca05b49f4d1ae5586aa390061fc194f4869ea4d9478d"
+    },
+    {
+      "path": "logs/training-lane-1.log",
+      "bytes": 5952,
+      "sha256": "bb14f9a8a24b51d54a76b4d50440cbe01c859b7253eb43f93183803447b56665"
+    },
+    {
+      "path": "logs/training-lane-2.log",
+      "bytes": 2879,
+      "sha256": "71478b0c6fc859d5bddfbed9c7cee5472d9e08d7c2210dde582a635c4b3d498d"
+    },
+    {
+      "path": "logs/two-gpu-controller.log",
+      "bytes": 2756,
+      "sha256": "695158a1c2032a04a3ca129d7cc05bee5212b27ab86af1ea277fd106e6404e67"
+    },
+    {
+      "path": "lr_choice_aircraft.json",
+      "bytes": 1217,
+      "sha256": "8e8d3ca3d8071cf6484d251270fccc029a66c9e449e62bcb0e1b507c5758109b"
+    },
+    {
+      "path": "lr_choice_aircraft_supp.json",
+      "bytes": 968,
+      "sha256": "26f1146b33cf0b65c201080048996206c33f40232dcc42055010a199c10f0d40"
+    },
+    {
+      "path": "lr_choice_flowers102.json",
+      "bytes": 1225,
+      "sha256": "7526faba1f072c9d21e04a9d9b3145613137069dbd4b3481de6725897e84bf8e"
+    },
+    {
+      "path": "macs_table.json",
+      "bytes": 3130,
+      "sha256": "3bc80c32790455a8fc29dea506c3ba1dbaf5a2263bab6b30b57dbc6891a5b4b5"
+    },
+    {
+      "path": "make_runlist.py",
+      "bytes": 17933,
+      "sha256": "405d45fb5f8059ab661b9c91b19907f99b8b28d1914ba4ce6ef87fc16df33ad7"
+    },
+    {
+      "path": "measure_macs.py",
+      "bytes": 3456,
+      "sha256": "b8627db39c6706c6701b8e0298d0e6c9d96732c6991aa2c0d70568fda95b4b08"
+    },
+    {
+      "path": "measure_memory.py",
+      "bytes": 13739,
+      "sha256": "29fea032e38d0e7e6fc58ff51e11cce1c9c7aae9ebcb7eb932be1d0a54c2ec69"
+    },
+    {
+      "path": "measure_time.py",
+      "bytes": 4783,
+      "sha256": "fa8969b6fc67ad49c39f069979657477cc8b8974f7b5c49d2d2a47c9a3aa94e4"
+    },
+    {
+      "path": "memory_table.json",
+      "bytes": 24201,
+      "sha256": "6c2c113ff0e9ec59db853e19334bcabe56e0aee41fbbe8930f9cf7703abdbf68"
+    },
+    {
+      "path": "monitor-state.json",
+      "bytes": 1221,
+      "sha256": "aef986bf134787b72e4c28ccf3643f71e701e153acddaec42ffe26f0ba554484"
+    },
+    {
+      "path": "ofa-compat.patch",
+      "bytes": 1461,
+      "sha256": "e6101ab82cd429631f1a4ad11bac3828051d47d560902482ef33e9a826aac5b1"
+    },
+    {
+      "path": "paper-50.json",
+      "bytes": 296,
+      "sha256": "7b307a7008d08f799a9e852dc0948eafd4a4b40ca4cb69b243307289c50a959d"
+    },
+    {
+      "path": "prepare.py",
+      "bytes": 2630,
+      "sha256": "ac36451bbe5129d9e683e8b0b09abeea3c447ee933da9428aeb90e51675998c5"
+    },
+    {
+      "path": "prepare_aircraft.py",
+      "bytes": 5999,
+      "sha256": "2cb03e40bbdb85b6f5d3e849449928b0331f5e88636caf0fbf65aa3bfbd095c1"
+    },
+    {
+      "path": "probe_methods.py",
+      "bytes": 3867,
+      "sha256": "ad3ac27ea91c9d7ae83d2cf21eef8c975cc8bd2b388ada54809351887469e519"
+    },
+    {
+      "path": "provenance/ASSET_DOWNLOADS_COMPLETE",
+      "bytes": 49,
+      "sha256": "339ce47e73de1fb0856a96001a771d5eda2ee6652c2b14019f2b7effcdb0d699"
+    },
+    {
+      "path": "provenance/PREPARATION_COMPLETE",
+      "bytes": 91,
+      "sha256": "e2643e3635bec6aba3eab4e8b148b23c0bb60c86e316fe53da14f27f8ba1fae9"
+    },
+    {
+      "path": "provenance/SHA256SUMS.txt",
+      "bytes": 361,
+      "sha256": "29e5c50c0c0c099824a964bfde5d0a0c92f99f4b1d04b421ffb548002e0c370e"
+    },
+    {
+      "path": "provenance/environment.json",
+      "bytes": 301,
+      "sha256": "9d2efb4de9d1e506548ad2ccb1d671c363d9276cc9fc35e45272d260ca0f93bc"
+    },
+    {
+      "path": "provenance/ofa-commit.txt",
+      "bytes": 41,
+      "sha256": "3d81116ddb8e4560ecbea51b5ed51654233c259ca31b770aec00d77c395ae4b8"
+    },
+    {
+      "path": "provenance/paired-results.json",
+      "bytes": 1787,
+      "sha256": "416cb14cb42df2632603b8e07c72324af8c827f4170c57da2292da1947104321"
+    },
+    {
+      "path": "provenance/pip-freeze.txt",
+      "bytes": 846,
+      "sha256": "356b58f9fd9444e626d9693adcc4c08f0468bc156ba80407ccf3ad62adc3eb20"
+    },
+    {
+      "path": "provenance/two-gpu-status.json",
+      "bytes": 378,
+      "sha256": "ceb132b377501bb3343d59570000069ea1f68d8e63299cc1157ca30215348efa"
+    },
+    {
+      "path": "provenance/upstream-commit.txt",
+      "bytes": 41,
+      "sha256": "40af4ee62bbc4fb703b03cfbf53491fdf015e6c8966a419bd7b19bdbf6720015"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "bytes": 502,
+      "sha256": "769a7249d1f031329a2c9d50a641d2cec91396e84a8c183ea80998d3f188a9a2"
+    },
+    {
+      "path": "restart-50.json",
+      "bytes": 112,
+      "sha256": "0aa394ecdf6e371fae199f9f87ffbeb4316fabab0feb2d299c5d0207eb0f4760"
+    },
+    {
+      "path": "run.py",
+      "bytes": 4370,
+      "sha256": "506847694443ebc18cbbc24a2ef090b48f25150410da454dbe50fa9609554826"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "036dbbedf6e721529e02faad6baea92f491a7c9936f8b0904d3b49600e76a513"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke/logs/train_console.txt",
+      "bytes": 111,
+      "sha256": "7309332f25fefbe5d30801c5cc52a160440ebfc288084473369a7e83d09121a5"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke/logs/valid_console.txt",
+      "bytes": 101,
+      "sha256": "d41c4d758b85617ce225240c462ac074316cb329b930dc23896c0e020561791b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke/result.json",
+      "bytes": 1864,
+      "sha256": "b9a08bd286eda7e515677890cdd01c22ac7d17e95f01769866d4f4cc22c2b26f"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke/run.config",
+      "bytes": 637,
+      "sha256": "18cbc41c1d6d986f9b6a48039d2b0359107a9a8ca7ad793b26a7f753f316f852"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "6deeeb9698e2e45ceab0175a3f3eec46c42ddef69e4a4f7aec2afda8aa6f3040"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "1eb385245709c293bbe7935d99b61bd8536bfdc3ca15b256a562efcaf42e2cf1"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "02df3b981d91ec5c64688abdc2af497dc3a4583b7f49afef11dace51501c31c4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43/result.json",
+      "bytes": 2695,
+      "sha256": "f4cc8a8b90a4d411852e397d533d3d21e7bfff126797aead09518966928dc342"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "25d897352c83f2fa033a5708e1c088120da6b8266ae8692b5cf9dd75ab37b2f8"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "f9c78aa061db76f87fa720568c93f2e4e9c9d927faa3e68af7e94b359d64a727"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "c620ae51e87d040ce7b12da76b9cfa4a1eec39d99de8399e89ff4678cb8134f6"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43/result.json",
+      "bytes": 2240,
+      "sha256": "958ce75281e7db992310125ef28d593fac8e34d2f61a027f126b4e8f0b987915"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "8ee4ae1c4e701aa92fcfa66f276dcc36d0f436a7d6039079ebe5fb66e64f2320"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "900b029f85e8ed2d6c3f2b184c5833b6d2848a046868be59f29ef2fdc51a34f8"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "65de2f9ed20889911ca90966e4e1cbcebed763f1e08a6cf87c7c4ecc5b405f89"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43/result.json",
+      "bytes": 2668,
+      "sha256": "a472e13e2b539306acfc1c076d6284136a3426a78bd823fdc5465810941defb9"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "7bcaa5fce96ee51049cdc5444377795e94069a6e323b16ea1f1a81da25e48814"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "ee24c4a4a1081a145404a109341ca59b4cd8b24a5593f344d6e26e99053c12a7"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "1dad1e4533aeb04fdadf4396791edb553bc4eda9319a02f78d37acc5f9a2d8d2"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43/result.json",
+      "bytes": 2244,
+      "sha256": "a28dd8f87e6b9aebd0e6c5cc8dbd2d141ca3a1ee9732da4ba986fda92af8ba9b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "ff8b61349a96e2a737502c38df3aa385d3744691f390cd71d82e4ffaa008829a"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "7ae6ed2c0c991873fde43812037adac10638b597af084026e32e1a554be47661"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "c72e2d83bcba0fb46cc481a3a0b615d44c875f5e7c8c5699c1ace1aed21ba669"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43/result.json",
+      "bytes": 2693,
+      "sha256": "e15151d1421c03036d872d4999ebe177df4bff8ece9cb75965c5eebcc1c20bd0"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "a6ad74e28078f9ccef20bec44ceddf2822d6ebd5b575128b7f86cfc14e80066f"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "f0ef186e67f46a11648e55d6a566e7e61ca5ca784459099d70fdc73caa47e983"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "e611fc3387726f75920b19d378475290ba33090ab157eb09a5966c68e4b8f987"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43/result.json",
+      "bytes": 2246,
+      "sha256": "833b0b8f0ba2557372b9a07afe29d6a74fc43389ce0d77960f3f9126ba3eb160"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "b8f37d8d3a444b8fe3747697c2360f38599ed46ea9fdef7e55b5fcab7e1e61fb"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "962d5b642c02bfee47a3e67f72a24fc372a4c7de236cbf38eec24b43a9540e3b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "6c016bfba999686d5251993b15fafe71866541b6a7f90c9f7ee55e8d22f3ca45"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43/result.json",
+      "bytes": 2679,
+      "sha256": "48818b567ee6a0f7635f578ef0ea2bf735cb1b37744a9da727da340e90f85804"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "bd7f76b296cfa18b1c35a0716755148ea27efeae70bc0fe3dc2326d849a58fd7"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "ee566684897361025a6232f7927a50bf9d67ad224073fcee6659cedc0127d8b1"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "342882afa1033d643b86a6f432676aa00a8e74f488a9734c3cf6034cfe8de3be"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43/result.json",
+      "bytes": 2245,
+      "sha256": "cc6d91c9645668acca1fabbc9f3f043a6a84911066cebc9daec27ee733f9edf3"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "1ba7dab2d8c1bee8d3e20c5cb97bf49e9f811cb436eb2b4ba2c3fa9a911f4496"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "79a7abaa2b9ed1c1251a35c15912701480dc1371c0d149b80e565d5da6ad1c17"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "6a580981193e71f167c058104ac070d4687b07a81f35d0c9a781e60a0516d499"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43/result.json",
+      "bytes": 2710,
+      "sha256": "e399adf544c83461418dc83734d6ac109086e3a38f1428b1bf2d923b13660127"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43/final_trainable.pth",
+      "bytes": 4960501,
+      "sha256": "cef72ec13e712cec944307cbb7c67722695598f34608e3f7ed4aa05059e19d4d"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "0a03b50603a6fbae1609aa5bd6c8ca4c2127a624261d44ac83b824e643b187fc"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "fd42cb9ce18feddcbaa0e635ac4db162487a73cc39ff2c1e19b8a94a6422b5ed"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43/net_info.txt",
+      "bytes": 20871,
+      "sha256": "52fb35da8575c40df70e63ea5056c5eb4bf4519fb7d1982253efe1dfc97e4254"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43/result.json",
+      "bytes": 2246,
+      "sha256": "8801449f0b3e21f86a0fdfdf009896c7d7955298fc4c7e5b8d1b3feb420ed249"
+    },
+    {
+      "path": "runs/depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43/run.config",
+      "bytes": 638,
+      "sha256": "c977586025e679b785c109045d6d9b1e58bd1b402aeb8e6ad9dc54284f1f526b"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "06551a0ccfc792f258eac8a78849594b77c794b35b117ce556365937d8dd0a7f"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke/logs/train_console.txt",
+      "bytes": 111,
+      "sha256": "118c287781e9f27116d44206b3e40cae171b8b85f892161e8f2f9d1e5057b49b"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke/logs/valid_console.txt",
+      "bytes": 101,
+      "sha256": "a93a0fe06c1cbf2cd75ec705b1869e79c54c7687648577b86495dcde4d372326"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke/result.json",
+      "bytes": 1413,
+      "sha256": "aa55e6e89d231772ef21e43f89d3d22a2ac5e373b2ba13b7d4f45d016e0699fe"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke/run.config",
+      "bytes": 638,
+      "sha256": "0d6db00393a99527464e28dd18e2d995de180a7fdf32b173fb43c0a3ce91d162"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "2edf0cebfceb0c5ea4dbd3ca0250eb54d33a71ca46f0fe926f7ce0487a7fbfad"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43/logs/train_console.txt",
+      "bytes": 1132,
+      "sha256": "8749e0c6655e3769154680c043110275f94d382524cea0203ff11291ad7774fa"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43/logs/valid_console.txt",
+      "bytes": 1032,
+      "sha256": "249f574cc3f6413d5184bb8c85c3cc4b4e147a376795f7bcb65edc60d9c70c7e"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43/result.json",
+      "bytes": 2276,
+      "sha256": "cc9cb84e33ff38773d8a387316feb2cbc50205b6007562f848023c9d7ad2756c"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s0-r43/run.config",
+      "bytes": 639,
+      "sha256": "bda7a404ae242b700fe8e08738a452c38139982053569f2761ccc2f3e18e0f03"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "c32ed69096570e6330c9b1fc6aa79ee8089946e5013c1f149c55bac9c7414a89"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43/logs/train_console.txt",
+      "bytes": 1131,
+      "sha256": "fe20e74cb4892376db337d5e4f0482099527037c5e610537e241613264ca3557"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43/logs/valid_console.txt",
+      "bytes": 1031,
+      "sha256": "8f3c22096f7ca545b904cc6911c13155e142cd632ef0f1b2e2943ff86a48f19e"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43/result.json",
+      "bytes": 2279,
+      "sha256": "a413460a8eccf84e633eef862145e2b51af3861e7e7b5867da45f0df27111120"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s1-r43/run.config",
+      "bytes": 639,
+      "sha256": "bda7a404ae242b700fe8e08738a452c38139982053569f2761ccc2f3e18e0f03"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "a11dcad39777e9ca9daadb1d644e5cd6fe023eeaf7eccb44fed6c90e13ffac9b"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43/logs/train_console.txt",
+      "bytes": 1130,
+      "sha256": "5ddff0d2470c86a14a5d6950ed8a909077d179e98e5a6a1b60a44ba34a222bf5"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43/logs/valid_console.txt",
+      "bytes": 1030,
+      "sha256": "b184ca069f4c1a1e7a9dd273bf83f2fdfcbd89a42b9440732dec966653ded237"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43/result.json",
+      "bytes": 2279,
+      "sha256": "23758b606b8e41c501c50fb52ea6c966d11c20d857c461e68048b2f4a81cfa04"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s2-r43/run.config",
+      "bytes": 639,
+      "sha256": "bda7a404ae242b700fe8e08738a452c38139982053569f2761ccc2f3e18e0f03"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "b86e7971e1940389dfca30ce84b9bcd4a46bb8e8b02563594e2de22dc0ed3800"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43/logs/train_console.txt",
+      "bytes": 1131,
+      "sha256": "c1f899e8cdc1ba105356fef2ddf7049dd86cde19259421a2ac77d80a41783698"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43/logs/valid_console.txt",
+      "bytes": 1031,
+      "sha256": "1197f262cac06ce82a2c9fa8b4f1bc03898869ccf258db1f3dae5acd9e3f8dc4"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43/result.json",
+      "bytes": 2280,
+      "sha256": "ef93d3c819e429c5edc50063e2e5a416c0625ac2e6e8db1da53fe639e5048a30"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s3-r43/run.config",
+      "bytes": 639,
+      "sha256": "bda7a404ae242b700fe8e08738a452c38139982053569f2761ccc2f3e18e0f03"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "346d5cbd8db769b1a5dd10c338df029b08aab4ead2c5ba2e316d7b008a56e4df"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43/logs/train_console.txt",
+      "bytes": 1134,
+      "sha256": "bc55d7b72e78c0f1d8aa06c7669be5067f4a0985dbbdc6a6ffe4f54c43eb4917"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43/logs/valid_console.txt",
+      "bytes": 1034,
+      "sha256": "f0eb5b01400e64d25e7dbfa01c28203cf75e45343309a5a0d52702c5f44f866d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43/result.json",
+      "bytes": 2274,
+      "sha256": "690531ec9b85a3cc689d20951832c4523c9cf538d57b1a78eb50717f092a9468"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b1-lr3e-4-s4-r43/run.config",
+      "bytes": 639,
+      "sha256": "bda7a404ae242b700fe8e08738a452c38139982053569f2761ccc2f3e18e0f03"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "a7d72f9fb4d1a6c63bd919371ea6cb40c191cfea2fc64c72295b68f2c20627e6"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43/logs/train_console.txt",
+      "bytes": 1132,
+      "sha256": "38cc32b36a1d4d9529ea7f210b32b5c4ee421a9b8e77283f481d64baf9fbc86c"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43/logs/valid_console.txt",
+      "bytes": 1032,
+      "sha256": "714d5d1e44f88e10e75749a95a04b1b9e24d94ed391f0c8b62a4b6809442c6fc"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43/result.json",
+      "bytes": 2273,
+      "sha256": "279ef70b76a5d40e29854e34ecf56c096f0677d635e140cc8ef4513397ea9da5"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s0-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "d1601d32c2890d9b05cd56c87f13cdc3b51450f6555178452071eb94451a9168"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43/logs/train_console.txt",
+      "bytes": 1130,
+      "sha256": "90baa77c5e4ee592e854776ebf30ef0a92bc0c360cea58ec0f68132c8dcbe202"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43/logs/valid_console.txt",
+      "bytes": 1030,
+      "sha256": "73d696ad866764bd34743d439a59201f9a6a03fb47861a8884961cfa6fb8c28c"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43/result.json",
+      "bytes": 2279,
+      "sha256": "799b50ea7922ef3cc27441c7f942ce5fee7f3a75847ae10f44ab50ba7b97d9ef"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s1-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "84d042f1968dfad4fd2f4b5e81b12e019e1b61a59870cbff4cd47919820d9128"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43/logs/train_console.txt",
+      "bytes": 1133,
+      "sha256": "b85736d1b7acf3c17f512a943f607c2041298677516bcdd634918f1d9c6be1df"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43/logs/valid_console.txt",
+      "bytes": 1033,
+      "sha256": "4704a9a89fd381dda5e4fd424f8f28e76ce61cd6203814eb8b9332675b6354f5"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43/result.json",
+      "bytes": 2279,
+      "sha256": "337764e350b0d9a16c6d1ce8e224f2da61712a334f9e9a74a0eca3e3c9c8237d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s2-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "42912dee3170ce84692daa01e72e0f3f6431507368644aa6377d04d07d38d8c4"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43/logs/train_console.txt",
+      "bytes": 1134,
+      "sha256": "a913caa9fcc95a853d55287e6d305c9f9443fe712980d2bb657a26f2aa5631a9"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43/logs/valid_console.txt",
+      "bytes": 1034,
+      "sha256": "d60fd17b7eef698d846f14e8cadebc41375ca13b9cd1b4e882579ee8e7684a84"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43/result.json",
+      "bytes": 2271,
+      "sha256": "3848c93dde7aee0a67e53927cfe92b78968e65d485b71f3af12c207b026f99e8"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s3-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43/final_trainable.pth",
+      "bytes": 7900166,
+      "sha256": "00c7d0342fcbd20e17e7c3cb429253d8a18cc131d374717ad57cb0db05f42073"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43/logs/train_console.txt",
+      "bytes": 1133,
+      "sha256": "bd7b2c856ea8fc8a8f9728b278e8e77d020014048d5558670d94f8e867d01641"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43/logs/valid_console.txt",
+      "bytes": 1033,
+      "sha256": "bdfa15265d3fa7d9d35385eb8f957d1589402495d21ca58375e860d8db915ad9"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43/net_info.txt",
+      "bytes": 20771,
+      "sha256": "e859b6aad67700bfda529e112cdc588f666a4248166506bc2062e2c62ccab695"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43/result.json",
+      "bytes": 2275,
+      "sha256": "e240eb7ad75cbfa9821dbdf459658340ce715ed5c35d96a957a053ff92f8aaa8"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-LB-b8-lr8e-4-s4-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "035859fe444620bb5b8da6d76bdc1642d2b8169d7de6e86e08738aa5e7ecba1c"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43/logs/train_console.txt",
+      "bytes": 1134,
+      "sha256": "6f9ef1108c9c2aa9ac8071537fa31ca862597ad6cd8416d804591f55871ddd84"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43/logs/valid_console.txt",
+      "bytes": 1034,
+      "sha256": "5969808d0b4de47f8a8949c9523838b97743c5f008e6018c3aaa63f67e4dec0a"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43/result.json",
+      "bytes": 2763,
+      "sha256": "dc6ca713b92bbd17ebe9f47526aa91b213c95d49076bf3a0e758be5911ebe1fd"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "d469f89d34d4b99f100a9c07e0bff76f2477a8860416f11d0cff25dcd9c5ce23"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43/logs/train_console.txt",
+      "bytes": 1134,
+      "sha256": "1f767219fcc28f4f58625f6b8f9f1ec8d30c841d27df77215d300c1f84e93e87"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43/logs/valid_console.txt",
+      "bytes": 1034,
+      "sha256": "1120946552237638a0a4e34449408aab4a42819311b8de043cb9ee5d5c632555"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43/result.json",
+      "bytes": 2282,
+      "sha256": "3f3db4aacfbcbcb55d1a9d4984f37ad486eec2469033bc0d1ab819e95319ce67"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "1d6ad0af8f7d96960d6770efbac46eddb3eae519311df4e4131a7f0829d65cba"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43/logs/train_console.txt",
+      "bytes": 1134,
+      "sha256": "f26f1436c54209bb83c31606d1fbae108729ceaea6b746d292a2749fb6b71380"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43/logs/valid_console.txt",
+      "bytes": 1034,
+      "sha256": "6990ef6ecf855f8a832c0f072a9762fc120499885ae6907b7c087e02bf228da9"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43/result.json",
+      "bytes": 2760,
+      "sha256": "628f605a8edbc727fa8d69b1a9f90f6721200bfc0592a5bfdc0b534254e03269"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "f1beb118ab1fe50370ea13b4559e891fd1ac5863f0bd590f8002f05a6c1885f0"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43/logs/train_console.txt",
+      "bytes": 1133,
+      "sha256": "a0d4f46ba067c92202abc241e5f00700a7e39ef2353317ee2fde95c833f7d27a"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43/logs/valid_console.txt",
+      "bytes": 1033,
+      "sha256": "f78968d7575eb81d08c333671bb1a5a9aa7ffcb41f31bc3f80a668ba652e2ca2"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43/result.json",
+      "bytes": 2284,
+      "sha256": "a6af51eef7ced89ac581eed319849eb662e0ce1f18c4704544d9e43c007df5d7"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "791c7ca1e9bbd2fd62e022e2cee299aecda91b378ff44b37417550bc51678ae3"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43/logs/train_console.txt",
+      "bytes": 1132,
+      "sha256": "4413531771bd15fb3d653cec8ac723fe60d01003d795d8b65e7f14e0c70191a0"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43/logs/valid_console.txt",
+      "bytes": 1032,
+      "sha256": "a5a3e18b4a3d5bfd8420fbda8d4f25ad021e241cd8b947249c8f58e183ed5a72"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43/result.json",
+      "bytes": 2762,
+      "sha256": "30e3a21ca202f9b0b861373648c103384b4f0e4fc033b8bc1307976c63fccd91"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "70476a651b0907e5de6a49164b9416850c4ac67e1fa678b42a7b0872eeb5aabf"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43/logs/train_console.txt",
+      "bytes": 1132,
+      "sha256": "e2afb8ed432ae7e1b146ed418dd9a45a60b42f68526416268f496cfd60d2937e"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43/logs/valid_console.txt",
+      "bytes": 1032,
+      "sha256": "6222e246c6f3bb01c07ccbe3864ac619c19f12f0dc54264596a9c7839f54ad40"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43/result.json",
+      "bytes": 2284,
+      "sha256": "9465d592571c2b6ccaddf6fc02bfe64fa35c983a5c5561b35b9626f59970c066"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "759abac563d3e14d74ca2af7183c939e2cc29be790e5f400a7bb1d6c43810874"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43/logs/train_console.txt",
+      "bytes": 1133,
+      "sha256": "588a11f270412ef3edc1d4ac60652db3d93f6227b021192e878df27083d06f3a"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43/logs/valid_console.txt",
+      "bytes": 1033,
+      "sha256": "7f2ff72d89e001cc814fc032c4cf0a6e5329e9bb4f0f9c93358aa0d6d2f3bd3f"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43/result.json",
+      "bytes": 2759,
+      "sha256": "ddf8b8fba22ced6c564445deefe8b3d3d83f0bb177d7591119d45ff44005b0cb"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "63560ced7fd2e5ad7b92e2d922786cf73837f01f023519ad069ff1e78f629135"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43/logs/train_console.txt",
+      "bytes": 1134,
+      "sha256": "a3684ad322bf19796c5b200120bd1e82b7cbcba1344e2fc33f8ac6f754cee59e"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43/logs/valid_console.txt",
+      "bytes": 1034,
+      "sha256": "8a26146355baffd50dec484563d4b5fa537c996dd20d43c1a804036728ecd88d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43/result.json",
+      "bytes": 2286,
+      "sha256": "8e9cff2222a0e51052535c723dbf5c5e6947a67a12d808912687e1686338b5ff"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "3387e41d74a2c370f1ae2a5d9d8080e39d6755005c548771c1dc52ef89f33f61"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43/logs/train_console.txt",
+      "bytes": 1135,
+      "sha256": "bb49d36f64122273da8f02dabf8cec589dd6d9b1d99f8cad4713a021c66f598f"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43/logs/valid_console.txt",
+      "bytes": 1035,
+      "sha256": "207bae302ab729abf385b02170eca3fd336478f3d27dbaa83fab0467b374da00"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43/result.json",
+      "bytes": 2752,
+      "sha256": "15f23ca88d9d0783869e9eca3375d5f6c16315e0f81cac0eea0d676ec3dc4f8e"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43/final_trainable.pth",
+      "bytes": 4970741,
+      "sha256": "c59ea6d872f011b3590f08818d8ea2fbd1b2cd0c935041aba36f28249859ef9b"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43/logs/train_console.txt",
+      "bytes": 1134,
+      "sha256": "1674b4253ea35a25152e178c54de927cecc8efc12bc18573ad63fe4a06fcbdd7"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43/logs/valid_console.txt",
+      "bytes": 1034,
+      "sha256": "2fa9cfea2883b2d1ef381f8592cd7f5c3b205354b12ab00797005c15fdcd40ed"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43/net.config",
+      "bytes": 25219,
+      "sha256": "b78d4462dc777be829278eb579a69bc0d8da8630f56158c870ae5e9de04e270d"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43/net_info.txt",
+      "bytes": 20772,
+      "sha256": "242a93ba0004ae6045578497e32284fbed8881808ff0eb88160819881efd4732"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43/result.json",
+      "bytes": 2281,
+      "sha256": "993418fc9d879552bef00ea1a2603964a2c4179fa097adfe76c6e8166bfa2a72"
+    },
+    {
+      "path": "runs/depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43/run.config",
+      "bytes": 639,
+      "sha256": "6a99d54d2e51e7c8b9873a25c51ed2a77982dac93e3875a03a3625a983106f97"
+    },
+    {
+      "path": "server-prep/01-aircraft-k10.csv",
+      "bytes": 1376,
+      "sha256": "f2b395b6d19beee4dae48fde67a93c032b3c96b790e8628b4f17a431b49b4ae9"
+    },
+    {
+      "path": "server-prep/02-C-imprint.csv",
+      "bytes": 1111,
+      "sha256": "890eab65fc4873952ef3ebb91d751da5bd84de4cb97c2d7331aadb1879e33b58"
+    },
+    {
+      "path": "server-prep/03-flowers-b1.csv",
+      "bytes": 521,
+      "sha256": "554512331f5dc7f478d1a3f7f9a5e21a203e3c39c922879aad5d94dfdba2ee3b"
+    },
+    {
+      "path": "server-prep/analyze_new_runs.py",
+      "bytes": 2556,
+      "sha256": "e945477837d3aed549839a80e0169acd16c2c83406a24f4e4b735287f92e753c"
+    },
+    {
+      "path": "server-prep/bootstrap.sh",
+      "bytes": 2457,
+      "sha256": "f251e6843306e30ab08644e8dc08c9c8afa248f1dfb421edbd5bb75cd238f769"
+    },
+    {
+      "path": "server-prep/controls-C-random.csv",
+      "bytes": 1061,
+      "sha256": "d44e48ec42060366f051a326272aaecab7bf3cccd2d90c27bf7632eb7f98c866"
+    },
+    {
+      "path": "server-prep/controls-flowers-b8.csv",
+      "bytes": 531,
+      "sha256": "ad90c4a3e416357dc34fea2d20f04ab1f04f55984a366bca671290f1146b36e9"
+    },
+    {
+      "path": "server-prep/lane-A-C-paired.csv",
+      "bytes": 2101,
+      "sha256": "25eb6acccd047955652f082858ece20f2deadcbea9cc90b779239045a1f81793"
+    },
+    {
+      "path": "server-prep/lane-B-batch-paired.csv",
+      "bytes": 981,
+      "sha256": "969a3be300f7f9d6de40539f364668d532e74cc7ac27161277a96fbbb333b2d9"
+    },
+    {
+      "path": "server-prep/launch_two_gpu.py",
+      "bytes": 4951,
+      "sha256": "03ae19d09fc2c41df8851bd57e568793a56055d135de50ce08ef77f0872c8512"
+    },
+    {
+      "path": "server-prep/prepare_assets.py",
+      "bytes": 2720,
+      "sha256": "5be4f5d59c23c9720ced10db02cc21c2b990b88f98e3ba36f7f93ae92f9cfe4d"
+    },
+    {
+      "path": "server-prep/run_manifest.py",
+      "bytes": 2994,
+      "sha256": "843c2dded6be22c4b7130dc1646214567484a7da07144d115251bebbe5038a48"
+    },
+    {
+      "path": "server-prep/smoke-C-imprint.csv",
+      "bytes": 191,
+      "sha256": "dc1d3cb736ae32b23a8eeaed505d3d2ea6713c68c31f94ced3c53baa30784d29"
+    },
+    {
+      "path": "server-prep/smoke-flowers-b1.csv",
+      "bytes": 178,
+      "sha256": "23dd4a93af13e1595bc7336b5095522c2a812694f64ba0bd9633c1fe97fca452"
+    },
+    {
+      "path": "server-prep/smoke.csv",
+      "bytes": 176,
+      "sha256": "a300cf7e0b3ebb06efd0bf4b2813f70595572a5d101494d26231afca260aa437"
+    },
+    {
+      "path": "server-prep/source-provenance.json",
+      "bytes": 637,
+      "sha256": "c0031bc05df11a4d352dda77c33fe960ee1b1c2ab803b91c47dec33f727838fd"
+    },
+    {
+      "path": "summarize.py",
+      "bytes": 3679,
+      "sha256": "53df6c44e4d6cb29558fa68d6128f4290a2ea091f358599f86b9264b670e9431"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 1601,
+      "sha256": "708a819560bce1a98c80848795c70ab88afb0de5dee17ba2f790b9ab3deb8fb7"
+    },
+    {
+      "path": "time_table.json",
+      "bytes": 5942,
+      "sha256": "fdbdb9d895c629f6f9814f12c27c264ea4cb21f0dc35a9df48e06673f89e95ca"
+    },
+    {
+      "path": "tinytl-compat.patch",
+      "bytes": 2772,
+      "sha256": "0c697157b6b9cdd9553d77573612e7159eb901cd51455502aae39c7bb8246e90"
+    },
+    {
+      "path": "upstream/.gitignore",
+      "bytes": 1350,
+      "sha256": "bbf7f510b8a46fab210c982ad291aba6882546d92852e1b85b4e1f86a3d8e9d4"
+    },
+    {
+      "path": "upstream/.gitmodules",
+      "bytes": 180,
+      "sha256": "0bf0ea1aa690a5f8cc79b296d621a4d42edd98f2c689c2f84c833ed261ba5271"
+    },
+    {
+      "path": "upstream/LICENSE",
+      "bytes": 1064,
+      "sha256": "e73005d6dd38a89599e4f7b611af8a46c1061670f8393a59cf862cfce3987334"
+    },
+    {
+      "path": "upstream/README.md",
+      "bytes": 3533,
+      "sha256": "c341331a2229ee67bb052df2efc22300455dbadcf8b409c1bbd9f5590eadc6f2"
+    },
+    {
+      "path": "upstream/netaug/.gitignore",
+      "bytes": 29,
+      "sha256": "18a7730e66cc81ad75280b1dc3029774e9ad419fc5da8b0dfd7b7ccbacf63362"
+    },
+    {
+      "path": "upstream/netaug/README.md",
+      "bytes": 4506,
+      "sha256": "d5339955b6e9db1b9689bfe2af77eb45613c2e24b57a694e30d57fb79b473ac0"
+    },
+    {
+      "path": "upstream/netaug/bash/eval.sh",
+      "bytes": 893,
+      "sha256": "7050857a06ae685349264bbf4d3ecd80b3c9f378a0f92f5d8568cbf61ab8a569"
+    },
+    {
+      "path": "upstream/netaug/bash/imagenet/mbv2-0.35.sh",
+      "bytes": 245,
+      "sha256": "f1cf1686ee3341c07ec1eb25560edeb6bdb91524f4c67ff9da4ab77228bd8017"
+    },
+    {
+      "path": "upstream/netaug/bash/imagenet/mbv3-0.35.sh",
+      "bytes": 327,
+      "sha256": "90791ec3b2a402a3b69ffd57326246937a7cd28d8612adc61aa491659554b9ee"
+    },
+    {
+      "path": "upstream/netaug/bash/imagenet/mcunet.sh",
+      "bytes": 363,
+      "sha256": "5937ee2f9b2a51a7b6a71945a53b2999c11231ae279fe7a03ea2d319ae59bbd1"
+    },
+    {
+      "path": "upstream/netaug/bash/imagenet/proxylessnas-0.35.sh",
+      "bytes": 283,
+      "sha256": "455b6681e45bfd368811e744b26c860890c2c6b5729e6c53b5f2e19c2c3fa9d9"
+    },
+    {
+      "path": "upstream/netaug/bash/imagenet/tinymbv2.sh",
+      "bytes": 289,
+      "sha256": "b0e1871b47c7bd7d0e53350bba3c7475b447611de0e0afdc334f9ae9b946a108"
+    },
+    {
+      "path": "upstream/netaug/bash/transfer/car.sh",
+      "bytes": 1467,
+      "sha256": "3b29d6c6035da960084d6c33981699fc1b42fa0d4f3cde1c1ee1dd97b32abbe5"
+    },
+    {
+      "path": "upstream/netaug/bash/transfer/cub200.sh",
+      "bytes": 1482,
+      "sha256": "3d4a8fbb29f5a4bdef8b92b75f063560ca1ed02451f5015d40a44b10a95e5e68"
+    },
+    {
+      "path": "upstream/netaug/bash/transfer/flowers.sh",
+      "bytes": 1500,
+      "sha256": "fd4b41a95100874c3b2eef94222ca30b29dd9c32195c498a52a92c9bc6f7a0fb"
+    },
+    {
+      "path": "upstream/netaug/bash/transfer/food.sh",
+      "bytes": 1487,
+      "sha256": "8c3ce964f8111946c1d4d31533f4bb8ebf3716d16cb6eefe9f5e99056768d032"
+    },
+    {
+      "path": "upstream/netaug/bash/transfer/pets.sh",
+      "bytes": 1472,
+      "sha256": "104c209546f7cd59e1f8e0468cf63ca238a0619f60b7f2b96c5a37ede25c3790"
+    },
+    {
+      "path": "upstream/netaug/configs/default.yaml",
+      "bytes": 284,
+      "sha256": "7c33b2ecbcd1b7f87d9c0b5c2d3ebc861bcd5e1dedf82ba7b13677228ae8d284"
+    },
+    {
+      "path": "upstream/netaug/configs/netaug.yaml",
+      "bytes": 458,
+      "sha256": "65c17d4757f93af94acb29c686e9298fb0245868a076da39bc8a31b67d181795"
+    },
+    {
+      "path": "upstream/netaug/eval.py",
+      "bytes": 2343,
+      "sha256": "4f359df6f7817d8ef47451f97c08ea565b92624a442dcd953ed21904676b9541"
+    },
+    {
+      "path": "upstream/netaug/figures/fig1.png",
+      "bytes": 175052,
+      "sha256": "2b7c05be35cd271a878aca0e35aa758114160a73d2421246a7282ed6997eccb1"
+    },
+    {
+      "path": "upstream/netaug/figures/fig2.png",
+      "bytes": 588211,
+      "sha256": "0bf930fe422dea9af0aa8f481bf216eb71c25b6995207f167a9d586753359381"
+    },
+    {
+      "path": "upstream/netaug/figures/fig3.png",
+      "bytes": 213773,
+      "sha256": "8eedba3670847c6e50e51443d208b4f159586fba3ef771eb69fa89dbe7a61b96"
+    },
+    {
+      "path": "upstream/netaug/figures/fig4.png",
+      "bytes": 86944,
+      "sha256": "90ae716bfeb2aee4ad6c47c576e4726c36a0b520ae5a01a1a9c6444d52210d50"
+    },
+    {
+      "path": "upstream/netaug/figures/fig5.png",
+      "bytes": 66812,
+      "sha256": "4b560d49eac3979c6b61312ccbeeb1857f48c9f6ffcc3165f52b8e8acae7d450"
+    },
+    {
+      "path": "upstream/netaug/figures/fig6.png",
+      "bytes": 61007,
+      "sha256": "719050fe7b4bb67dfb3b155d67f786e4c784108523ed1954873eb67b5fd4fd72"
+    },
+    {
+      "path": "upstream/netaug/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upstream/netaug/models/base/__init__.py",
+      "bytes": 137,
+      "sha256": "b9fd24946a81d406a8bcf80bca80c623b3aa15d373dbb84d2454442bd36b5e0f"
+    },
+    {
+      "path": "upstream/netaug/models/base/layers.py",
+      "bytes": 8910,
+      "sha256": "e6b89e3149cfe5f6c614b8997002a81dc481f5f1951b6a110e4e64406b5bf622"
+    },
+    {
+      "path": "upstream/netaug/models/base/mbv2.py",
+      "bytes": 3519,
+      "sha256": "86fc136585088198b6ccded77e753fbc0c9857e60d93c007bd4ce8879a06d605"
+    },
+    {
+      "path": "upstream/netaug/models/base/mbv3.py",
+      "bytes": 4314,
+      "sha256": "dd93637f9a5673a4ab9300543ff1dd2480f3da3781a06f1e3fec93ca818f8175"
+    },
+    {
+      "path": "upstream/netaug/models/base/mcunet.py",
+      "bytes": 3207,
+      "sha256": "73cbb7b588c4550b40488b18cc2a88bb7b86352e82f745f4c401bca379bafc5f"
+    },
+    {
+      "path": "upstream/netaug/models/base/proxylessnas.py",
+      "bytes": 3700,
+      "sha256": "6f8c94ae70a166c30fa5ead6513799bba716db5cea481d98a73f17e0586232ba"
+    },
+    {
+      "path": "upstream/netaug/models/base/tiny_mbv2.py",
+      "bytes": 986,
+      "sha256": "1475af96b8284dd980e7c27470a5376e35b72218946e8aa9d209f0636e0808f0"
+    },
+    {
+      "path": "upstream/netaug/models/netaug/__init__.py",
+      "bytes": 158,
+      "sha256": "8725100d53812b82342266acf532f53ca55bcea802900c396a2bde574072a009"
+    },
+    {
+      "path": "upstream/netaug/models/netaug/layers.py",
+      "bytes": 19957,
+      "sha256": "2a7c3017ed82b39ee1fc71399d0944c5a2e7448d2cd7ffcb4a0e4c91a120a022"
+    },
+    {
+      "path": "upstream/netaug/models/netaug/mbv2.py",
+      "bytes": 10110,
+      "sha256": "055d8a441ef1e9b204cc150dff3291aa78fedd08fac123de2bcf18435442064b"
+    },
+    {
+      "path": "upstream/netaug/models/netaug/mbv3.py",
+      "bytes": 10915,
+      "sha256": "59137198372f863e9f538acca4d867948dc60360c593739262e1378439db0b06"
+    },
+    {
+      "path": "upstream/netaug/models/netaug/mcunet.py",
+      "bytes": 8670,
+      "sha256": "1f92ab975d435001feaf5a85940c40f829907a9a6eec2c551bf2963d2c21795d"
+    },
+    {
+      "path": "upstream/netaug/models/netaug/proxylessnas.py",
+      "bytes": 617,
+      "sha256": "d396d890bf616ec182f8f6d36c001c6b9a55048423dcfc03098873673c2be405"
+    },
+    {
+      "path": "upstream/netaug/models/netaug/tiny_mbv2.py",
+      "bytes": 599,
+      "sha256": "38d3d92cb1b248029baaf267ffa32878bebde5bb510b4fc873cae1758e8c09ae"
+    },
+    {
+      "path": "upstream/netaug/models/netaug/utils.py",
+      "bytes": 6882,
+      "sha256": "efc814e988656653c84628498d39a8755048600860c486141e010dd099fcbc6d"
+    },
+    {
+      "path": "upstream/netaug/setup.py",
+      "bytes": 6261,
+      "sha256": "76ddc83d2f4b92c8d33ba712c27ee1a8d8fa95c41dad635f9599ae00a0c906c1"
+    },
+    {
+      "path": "upstream/netaug/train.py",
+      "bytes": 13805,
+      "sha256": "14d4b5cfad1f6ee8058e9ca9b2c8eb21dd3057333f19d1000a5d7c5883585294"
+    },
+    {
+      "path": "upstream/netaug/utils/__init__.py",
+      "bytes": 165,
+      "sha256": "a285cd4d51b794e1f168638cf5a18dd737b0e8bbeec558c4bc7c5be3821b9880"
+    },
+    {
+      "path": "upstream/netaug/utils/criterion.py",
+      "bytes": 1398,
+      "sha256": "9c9bf58dfb4903edbbc08154a3143e2c9e72950a63dd0690f0287c6e92c1e182"
+    },
+    {
+      "path": "upstream/netaug/utils/distributed.py",
+      "bytes": 1662,
+      "sha256": "3f9b0597849e253fff06c361c0d7328c3bc17dec85aa152119996aa2b6c0a70a"
+    },
+    {
+      "path": "upstream/netaug/utils/init.py",
+      "bytes": 2811,
+      "sha256": "8d1ed7644e5069e195f074bec4efa4ade1b8d7e7ac682ab136566a45c1b09342"
+    },
+    {
+      "path": "upstream/netaug/utils/lr_scheduler.py",
+      "bytes": 1095,
+      "sha256": "843ebf4da363a4caa95282c8cd08f3716755ef65707862121bd108966da2ac9a"
+    },
+    {
+      "path": "upstream/netaug/utils/metric.py",
+      "bytes": 1220,
+      "sha256": "e9e98005cdfb3ca290eca25589111bb294f3be6c9277b86eb533d78e2f3cecb7"
+    },
+    {
+      "path": "upstream/netaug/utils/misc.py",
+      "bytes": 3613,
+      "sha256": "89d1a77b6cd30ed6926c23da0b9d9e9be5f0891edf69aaf3d4701934fbe84ce5"
+    },
+    {
+      "path": "upstream/netaug/utils/profile.py",
+      "bytes": 1179,
+      "sha256": "fe16bab45fcd754f3fb3a92e08563ffaa3832f9faf9a7ad8fa6ab7ea5155e096"
+    },
+    {
+      "path": "upstream/once-for-all/.github/workflows/publish-on-main-commit.yaml",
+      "bytes": 902,
+      "sha256": "be8276ff6bc3a9fb89d29b1bd58533031cd5be7a8fe669b5fa7870eb83e51b85"
+    },
+    {
+      "path": "upstream/once-for-all/.gitignore",
+      "bytes": 1352,
+      "sha256": "6e9339839bcdfff88bf9172d947c68fc148d38a261fda785189aae4fa9c97f58"
+    },
+    {
+      "path": "upstream/once-for-all/LICENSE",
+      "bytes": 1064,
+      "sha256": "e73005d6dd38a89599e4f7b611af8a46c1061670f8393a59cf862cfce3987334"
+    },
+    {
+      "path": "upstream/once-for-all/README.md",
+      "bytes": 14904,
+      "sha256": "0f244a6b6fb14ceb519d826a4d94939bf623e4951c537cf9e87784f2b2fc67e1"
+    },
+    {
+      "path": "upstream/once-for-all/build.sh",
+      "bytes": 106,
+      "sha256": "2a4740b313e9a182a665c13d65171e5d674e7773322d27bf86e7c6847683b05e"
+    },
+    {
+      "path": "upstream/once-for-all/eval_ofa_net.py",
+      "bytes": 2409,
+      "sha256": "00fd5a908053a801d5410cd5375f30dd05f91af921b6c5d472ea525f28bcd243"
+    },
+    {
+      "path": "upstream/once-for-all/eval_specialized_net.py",
+      "bytes": 6905,
+      "sha256": "0d5d74a09b750efa60c96ebd942c2d642ab158382018c8518685dc5b9baf38f0"
+    },
+    {
+      "path": "upstream/once-for-all/figures/cnn_imagenet_new.png",
+      "bytes": 807351,
+      "sha256": "7a7bf3f7a1c750263964efb16cfa98f939af515c0da131dfaaac3a7f7358d70b"
+    },
+    {
+      "path": "upstream/once-for-all/figures/diverse_hardware.png",
+      "bytes": 805688,
+      "sha256": "6ac97637e1e56b5e48bc8f47e32155bc2d75c4044eb585d713e8f11a37a9f6da"
+    },
+    {
+      "path": "upstream/once-for-all/figures/imagenet_80_acc.png",
+      "bytes": 550009,
+      "sha256": "4b1474cadabae9414652324f02c13f38c3444ad9e7ab9cbd9ce27ea272e910e8"
+    },
+    {
+      "path": "upstream/once-for-all/figures/ofa-tutorial.jpg",
+      "bytes": 131312,
+      "sha256": "613be784272503249ea3142fd65b38631cb44f9ae766576bd918e599a7ff0abf"
+    },
+    {
+      "path": "upstream/once-for-all/figures/overview.png",
+      "bytes": 594591,
+      "sha256": "ccdffb2f08738c5515f150297faf47c51f68e6616a3b80188309cfb319e7735a"
+    },
+    {
+      "path": "upstream/once-for-all/figures/video_figure.png",
+      "bytes": 294316,
+      "sha256": "6eceff0e69043cbcf46852e4eaf772ccaa749af92dfa9d4ecee020f259a2cc2b"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/data_providers/__init__.py",
+      "bytes": 231,
+      "sha256": "221c22d33b5c4b9ec338d024a88aa3f528b17737adf9eb9891b606e5fdde9cee"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/data_providers/base_provider.py",
+      "bytes": 1551,
+      "sha256": "6ba1af33fcaa1266f2587d54bd6350b383b9401044fc42bca19321c3a5d199ba"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/data_providers/imagenet.py",
+      "bytes": 8459,
+      "sha256": "8e4ac3652b355ffc49569f6f228c7068f53470553d47ed4318ac0152d16be250"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/modules/__init__.py",
+      "bytes": 263,
+      "sha256": "9b727a90c1590bd95ee0aa9292df232ce0e275e0bef060528f0eb6ee1d9bc8b2"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/modules/dynamic_layers.py",
+      "bytes": 25934,
+      "sha256": "6c08e9cac37912fc81d96682cf5f91395d30edf29c82ca038ea31072b648b8ea"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/modules/dynamic_op.py",
+      "bytes": 11139,
+      "sha256": "c3d488adacaca4559c0ccf83381bc9e99e68691a6346e3cfa462b0c60e03cba3"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/networks/__init__.py",
+      "bytes": 327,
+      "sha256": "bf6efe8721813710759108b200187943016f8270fc419a226a238916b196a584"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/networks/ofa_mbv3.py",
+      "bytes": 11652,
+      "sha256": "fc91d312a0a95a82a592e1a88508dcdab92fe24824122163f72c691737baf5a3"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/networks/ofa_proxyless.py",
+      "bytes": 11236,
+      "sha256": "25744412bf5d230f1b2a457d6806a98991962542537b241ccba0b66d3c1ea3e3"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/networks/ofa_resnets.py",
+      "bytes": 9575,
+      "sha256": "6c9b52275abdfe5808b89b7627f6f8804a800466dd30154506f2fd80e07ccebb"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/training/__init__.py",
+      "bytes": 244,
+      "sha256": "54378510e94677596acfeb57bc13aaa4f025e4860368feada1ef38a44c7e05c1"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/training/progressive_shrinking.py",
+      "bytes": 11716,
+      "sha256": "96979ae2b3cd39f8939966174678d2fa04d8d4443abe218c03905b51d2304a20"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/elastic_nn/utils.py",
+      "bytes": 2362,
+      "sha256": "9927eb13fe850b112cae85227518396050e00d319ffcf980d1d782a1bba142b1"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/networks/__init__.py",
+      "bytes": 557,
+      "sha256": "9ca42fa57a1ae09ccd85dbf6d4b1db1e408faa83bd458f545a66ef407f2819a8"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/networks/mobilenet_v3.py",
+      "bytes": 7741,
+      "sha256": "a563297ff18c3a38da5380ad21c3b79d47d166c9acc6bef61ec79fc7b71337bd"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/networks/proxyless_nets.py",
+      "bytes": 6608,
+      "sha256": "292cf4644fe291c3baa83bff41273446f477d16fc98592220a5c4da47582ce29"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/networks/resnets.py",
+      "bytes": 5978,
+      "sha256": "fc8d5e82cac74bce3e7d4f180915e8ec9e4746011ae494a451ebc844e4ee26bd"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/run_manager/__init__.py",
+      "bytes": 299,
+      "sha256": "8edbcfadbb87610e84d63f2aeca94ace6caf1d3cb2716feed71842b519f62d3e"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/run_manager/distributed_run_manager.py",
+      "bytes": 13653,
+      "sha256": "7eba1ed92809af04ae25f7d34c416ccf5772507d2522e3d8166b5a56f8debe3d"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/run_manager/run_config.py",
+      "bytes": 6113,
+      "sha256": "4650cf8538dbdb2f3b19a4e9efbd795cd1dafa55e1cb82cf0ca0d7c64d83bcc3"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/imagenet_classification/run_manager/run_manager.py",
+      "bytes": 16011,
+      "sha256": "6f11288c05146575df0d4e7ce3938acf3a8f57cd74a6c851a52c6e9d2b947f2d"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/model_zoo.py",
+      "bytes": 3030,
+      "sha256": "fd93393f3dc875e69b6e9c92dc2a8a5692ca6bf4ac5254dd623ff8b53e28babf"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/accuracy_predictor/__init__.py",
+      "bytes": 291,
+      "sha256": "8222f2245570ec1aae83b6a67b5f4209d638176ae3c9d634ec9745bbf0f1bc1f"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/accuracy_predictor/acc_dataset.py",
+      "bytes": 5682,
+      "sha256": "9843e343b426f2321156275e3dfcb7980d60226f5ab1bde33d23e5b947cc28d2"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/accuracy_predictor/acc_predictor.py",
+      "bytes": 1663,
+      "sha256": "678229aafef76cd6811210355cf129511cc3f9d651bc6c2a694e79f56ad0b2e8"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/accuracy_predictor/arch_encoder.py",
+      "bytes": 10431,
+      "sha256": "a50568a91ccea5e5a60cdd24ec57495c2a05b16571db2d07585a9288c04af7fa"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/efficiency_predictor/__init__.py",
+      "bytes": 2698,
+      "sha256": "da67b4a0fe44e5e6dedcdb6720102c96240d35bbec08ce7b28e2d1ddf873f0ad"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/efficiency_predictor/latency_lookup_table.py",
+      "bytes": 14634,
+      "sha256": "ca144462adc7108a02336b8cd84224c97c3375f8d5960bfa884607e5441eef12"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/search_algorithm/__init__.py",
+      "bytes": 232,
+      "sha256": "558e88f6ebbfeca6b7e0bf95ef1ac1b82e94eb85b78571a2acf677380a111963"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/nas/search_algorithm/evolution.py",
+      "bytes": 4718,
+      "sha256": "c4f536e551c72b7652fca80356e55fb2cd7f3ae766f377f2f9e27439e3699a4f"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/tutorial/__init__.py",
+      "bytes": 252,
+      "sha256": "51ac572f3cd22500d72935da20d35466a56d62f2ee76527b6b7814e3ee3b3de8"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/tutorial/accuracy_predictor.py",
+      "bytes": 2570,
+      "sha256": "c48ed1f1309925d19008ede2cafc185a61d75ec1262b996739e4cdf12c75807e"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/tutorial/evolution_finder.py",
+      "bytes": 7282,
+      "sha256": "72d379623e29bba31961f472005d51c5ea6d2e6b7cc784cc58242505d1048c1b"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/tutorial/flops_table.py",
+      "bytes": 8825,
+      "sha256": "5ad349c890f663319a6a27dc3902da736afd4c3dbe8ada1b615e275bf692790b"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/tutorial/imagenet_eval_helper.py",
+      "bytes": 9639,
+      "sha256": "0c98868114d6aabe5461259973308fbe27398877aade320ae0b0be06137a700d"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/tutorial/latency_table.py",
+      "bytes": 6281,
+      "sha256": "edd511570a1bd384b37061c1d50d4dfc519342afd61a9e21d3fc2f18da536d6a"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/__init__.py",
+      "bytes": 379,
+      "sha256": "c408c4bd2dfe4c77c89f3c8bd9362fd13f0cfaa3bab85d476109029460480453"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/common_tools.py",
+      "bytes": 7425,
+      "sha256": "3c983183166b52f850837913bc0b10a134a77819133eaeb4d87349b0d37bc2cd"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/flops_counter.py",
+      "bytes": 2276,
+      "sha256": "d335b50ad6c374a9bc115d2fb8496564b6878f69b449698813e64ba5fe4e511c"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/layers.py",
+      "bytes": 17846,
+      "sha256": "e011f54db7f4fa8e6cdfe218fe76b47afd759dc27ab8920d46094cfbb3516071"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/my_dataloader/__init__.py",
+      "bytes": 196,
+      "sha256": "6a0c010485b3c9d65550008907e53f4591da1baea598d9f891e7d6439e61eaeb"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/my_dataloader/my_data_loader.py",
+      "bytes": 42739,
+      "sha256": "20605184e3ab0e5a54042a5607d382e32f68c053a78a4f72ffb92b6ec707bffb"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/my_dataloader/my_data_worker.py",
+      "bytes": 7361,
+      "sha256": "84c0e94e749c7160bd9bb4c4e5bb78040088e20165443b84d8053ed73c3fcdbc"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/my_dataloader/my_distributed_sampler.py",
+      "bytes": 2498,
+      "sha256": "527aa037a0f3c083709a5fc04669cf3ee66ff0222731678d767eb36593bd48a0"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/my_dataloader/my_random_resize_crop.py",
+      "bytes": 4537,
+      "sha256": "ca7e73a96046ac34ec7847481cf9428f161a43176a9c6f3c352103ca091ca58e"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/my_modules.py",
+      "bytes": 6753,
+      "sha256": "7c3862ca70b91ac0462f852f05d7fa4296de0345691d6a06f31ee89ef178b136"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/pytorch_modules.py",
+      "bytes": 4088,
+      "sha256": "8ff854008b07d689cdf0894a68167130f76d572870c1df285acbd4f53963a802"
+    },
+    {
+      "path": "upstream/once-for-all/ofa/utils/pytorch_utils.py",
+      "bytes": 6127,
+      "sha256": "6781eb7bbccb159831ec27d36571da48ee265a2acffcb5012c7afd13361fc22e"
+    },
+    {
+      "path": "upstream/once-for-all/requirements.txt",
+      "bytes": 26,
+      "sha256": "4e043009779afcdd15f73b7570f52d5686d03ac078e22a049978e18affedfde3"
+    },
+    {
+      "path": "upstream/once-for-all/setup.py",
+      "bytes": 2085,
+      "sha256": "36e7ce9de5c2e9b2ccb9673cadcd9ffb331ef71fe24bf7cafb7adc5962aeb47a"
+    },
+    {
+      "path": "upstream/once-for-all/train_ofa_net.py",
+      "bytes": 9740,
+      "sha256": "5281d49e4ed49f475447e7b470b5f6587c50117f838fec5c1d3e6e08886fc0ae"
+    },
+    {
+      "path": "upstream/once-for-all/tutorial/README.md",
+      "bytes": 1847,
+      "sha256": "aa18e29c54d546713bf72cd91bf3deb4f698a979e3a89d6ed727133361e404aa"
+    },
+    {
+      "path": "upstream/once-for-all/tutorial/ofa.ipynb",
+      "bytes": 117314,
+      "sha256": "45a6b65e62f33e9c55a3a411f16bfe5e6c3c1c8440e5dbb2a1abf2fd34342e74"
+    },
+    {
+      "path": "upstream/once-for-all/tutorial/ofa_resnet50_example.ipynb",
+      "bytes": 4741,
+      "sha256": "4fb0f58999c0b4f83d6112ebb8799d92f3e7b9cc90bacb785e7525263819ff7a"
+    },
+    {
+      "path": "upstream/tinytl/README.md",
+      "bytes": 2448,
+      "sha256": "6d49223daf10b58c4184f3bfc52ae404be5a7d1e41c8cfa94d4601bc94d3ba9e"
+    },
+    {
+      "path": "upstream/tinytl/dataset_setup_scripts/make_aircraft.py",
+      "bytes": 2612,
+      "sha256": "10f148d7034795761d6bf50f19314795ad317f676dbf9a6a6752525e07b7beee"
+    },
+    {
+      "path": "upstream/tinytl/dataset_setup_scripts/make_all_datasets.sh",
+      "bytes": 161,
+      "sha256": "9b5de2b738197a858c1ee2ed7f04c38a4cbf8ec139be73eca39a2a93814ba956"
+    },
+    {
+      "path": "upstream/tinytl/dataset_setup_scripts/make_cub200.py",
+      "bytes": 5878,
+      "sha256": "1e01912f35f42de2b500e275f95e0b2b8ea5c41faf7f46d4bccf3e37f465c834"
+    },
+    {
+      "path": "upstream/tinytl/dataset_setup_scripts/make_flowers102.py",
+      "bytes": 2916,
+      "sha256": "7f8e9e0b61a6d575f5d72437f93e3df8b08e14b749c462b6994ba3d321928761"
+    },
+    {
+      "path": "upstream/tinytl/dataset_setup_scripts/make_food.py",
+      "bytes": 2596,
+      "sha256": "7fbcab2a0ce654c4c64850485eccc8192bea78efbb961eb370261b9137cf0b63"
+    },
+    {
+      "path": "upstream/tinytl/dataset_setup_scripts/make_pets.py",
+      "bytes": 2334,
+      "sha256": "d6ba22ac4096726cefb94fb9a23896b0944df5e322d600743aba7928ee9795db"
+    },
+    {
+      "path": "upstream/tinytl/dataset_setup_scripts/make_stanford_cars.py",
+      "bytes": 3152,
+      "sha256": "f54da2561653b566c635b65fa7f264b8e8fe39213fd3ed95216fdddd6d91eaa8"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch1/aircraft.sh",
+      "bytes": 314,
+      "sha256": "0f2720fa623a7c20f264ecc70b97145c37140ebe9e7fa8db00436981e9205100"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch1/car.sh",
+      "bytes": 304,
+      "sha256": "96157169412e0c08de716a8ba83a544426dd97654a42455aaf74c1fb07e4e5ab"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch1/flowers.sh",
+      "bytes": 317,
+      "sha256": "ee99f7ab6ecbc52d0eea47b67b7db944b2d7730980905c9fedcbbb9a0ac462f7"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch8/aircraft.sh",
+      "bytes": 315,
+      "sha256": "76f368a149632afe9ac0467b018d3435c27bdccf65c109cadca13f860de07478"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch8/car.sh",
+      "bytes": 303,
+      "sha256": "14166177c314a9a34b889f8d6c90b2d297d64aa627a3305989c2e1c52185237d"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch8/cifar10.sh",
+      "bytes": 310,
+      "sha256": "5b1d7bf06d404130479ed13580ddbf277508b291d37bf7a6ad2e645f168d826a"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch8/cifar100.sh",
+      "bytes": 312,
+      "sha256": "d92b1da2b6240dd948fd9b82169cb717042c895ec32121a4506394dd9c6b5b15"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch8/cub200.sh",
+      "bytes": 308,
+      "sha256": "0f24104da9999bdc3adf477c5c07c0e6b93eb61f1d9db1ac84aa95497741efc7"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch8/flowers.sh",
+      "bytes": 316,
+      "sha256": "8b9400833d84af0af07abdc3795ae9afc1698a39e72194655354632d10a4a5a0"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch8/food101.sh",
+      "bytes": 310,
+      "sha256": "a2c3f0a7669e2285b76fb0da4334d86c846b58511aa3d34c4847cb56bef71fe8"
+    },
+    {
+      "path": "upstream/tinytl/exp_scripts/batch8/pets.sh",
+      "bytes": 306,
+      "sha256": "ab1d527140d54e9ffaecbfff0165815b5e7acac919cf957bf3ebc83e0f6f9a33"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/data_providers/__init__.py",
+      "bytes": 66,
+      "sha256": "65b21da17bc023ebc0243b3567a7a83798778fe45cedf3c734dceb88310c373f"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/data_providers/fgvc_data_providers.py",
+      "bytes": 3015,
+      "sha256": "2dfefed52ed7ec3a5429edeca7240fa539d2e69b82a32bfcb510ee24ae51756e"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/data_providers/fgvc_run_config.py",
+      "bytes": 4143,
+      "sha256": "ec6b11c8d74a6a39b0503e380b26dd93823122762c0e9d44f35b0a967b4ae992"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/model/__init__.py",
+      "bytes": 46,
+      "sha256": "7c12a779d4d9fc2755b23c6714319362c62c91aa2ca20c9f71630f128c186e6a"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/model/modules.py",
+      "bytes": 7810,
+      "sha256": "11a9b71e906b3db05fcd9b13dabc97c13308ac5c2cdbdc5755fafeb375485783"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/model/network.py",
+      "bytes": 1056,
+      "sha256": "142e9cf30f14697a0b2c72ff05a3a230b5e2b1067356267566857fcd36639b62"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/utils/__init__.py",
+      "bytes": 64,
+      "sha256": "6845233a177788b24cce95305dd7123f07149da59c91b369bc8ccf14abd746dc"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/utils/common_utils.py",
+      "bytes": 2502,
+      "sha256": "de6e9eb3e5ae6af6652ad8c499e2e75a50bb26bc29f7454c7ccfb0817e071430"
+    },
+    {
+      "path": "upstream/tinytl/tinytl/utils/memory_cost_profiler.py",
+      "bytes": 5911,
+      "sha256": "04330cdcbd7e0ee953c686f78a99666fcf3228b4ffa6bbad8791c26b5534f685"
+    },
+    {
+      "path": "upstream/tinytl/tinytl_fgvc_train.py",
+      "bytes": 10061,
+      "sha256": "4b03ce1601214801a86120aa7a4db292fd944a52b26cd7f335057121450a1db1"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 249,
+      "sha256": "5c7c253a8599f6ba9652a6ef7d1e7628214bb3294ab09f61596e00c4928161a8"
+    }
+  ],
+  "total_payload_bytes": 303487911,
+  "omitted": [
+    "data/ (official downloadable datasets and quarantined failed download)",
+    ".venv/ (recreated from provenance/pip-freeze.txt and server-prep/bootstrap.sh)",
+    "publish-repo/ (aborted GitHub upload clone; no unique experimental data)",
+    ".git/, __pycache__/, empty locks, temporary files, duplicate compressed downloads"
+  ]
+}

@@ -1,0 +1,40 @@
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 0 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s0-r43 38.01380138013801
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 0 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s0-imp-r43 37.743774377437745
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 1 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s1-r43 37.44374437443744
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 1 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s1-imp-r43 37.95379537953795
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 2 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s2-r43 38.133813381338136
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 2 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s2-imp-r43 36.99369936993699
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 3 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s3-r43 36.81368136813681
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 3 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s3-imp-r43 37.32373237323733
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 4 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s4-r43 36.51365136513651
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 4 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s4-imp-r43 36.60366036603661
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 0 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s0-r43 85.28215970076435
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 0 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s0-imp-r43 85.49357619125061
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 1 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43 85.39599934948772
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 1 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s1-imp-r43 85.63994145389495
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 2 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s2-r43 84.94064075459424
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 2 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s2-imp-r43 85.55862741909253
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 3 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s3-r43 85.33094812164579
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 3 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s3-imp-r43 85.63994145389495
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 4 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s4-r43 85.11953163115953
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm S16-21 --batch 8 --lr 0.0008 --seed 4 --epochs 50 --val_every 5 --head_init imprint --tag r43
+DONE depth-flowers102-k5-S16-21-b8-lr8e-4-s4-imp-r43 85.44478777036916

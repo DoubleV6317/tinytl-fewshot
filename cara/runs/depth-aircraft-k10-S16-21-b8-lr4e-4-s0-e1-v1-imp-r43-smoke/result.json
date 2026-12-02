@@ -1,0 +1,69 @@
+{
+  "name": "depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke",
+  "dataset": "aircraft",
+  "k": 10,
+  "arm": "S16-21",
+  "batch": 8,
+  "lr": 0.0004,
+  "seed": 0,
+  "epochs": 1,
+  "val_every": 1,
+  "steps": 125,
+  "n_train_images": 1000,
+  "tag": "r43-smoke",
+  "head_init": "imprint",
+  "imprint": {
+    "tau": 69.18309709189363,
+    "tau_at_grid_edge": false,
+    "support_loss": 4.480030184735137,
+    "support_top1": 58.599999999999994,
+    "loo_top1": 18.3,
+    "loo_tau": 15.13561248436208,
+    "loo_tau_at_grid_edge": false,
+    "val_top1_random_head": 0.7000000000000001,
+    "val_top1_imprinted_head": 20.8,
+    "row_norm_random": 0.5775828374439056,
+    "row_norm_imprinted": 0.46240904685435025
+  },
+  "imprint_sha1": "3d7f8ffab26010f4473bc836381c8db8e4895f1f",
+  "test_top1": 19.29192919291929,
+  "test_top5": 43.834383438343835,
+  "test_loss": 4.009823550914738,
+  "final_val_top1": 19.7,
+  "final_train_top1": 17.8,
+  "val_curve": [
+    [
+      1,
+      19.7,
+      17.8
+    ]
+  ],
+  "loss_curve": [
+    [
+      1,
+      4.017,
+      4.501
+    ]
+  ],
+  "diverged": false,
+  "trainable_params": 1235940,
+  "profiler_MB": 34.944776,
+  "profiler_act_MB": 3.311616,
+  "run_peak_incl_eval_MiB": 430.3642578125,
+  "quantized_layers": 87,
+  "quantized_layers_computed": 0,
+  "subset_sha1": "25f015759c9c38c04ac6ff1326526f5acabba009",
+  "head_init_sha1": "01fe011ea574e27d9e239c0a40f3b566c0512f22",
+  "frozen_sha1": "b63561d0be9ab9b277c35f19c6f83942d5b4dbb1",
+  "code_sha1": "06fbf6eeea5d5a804db72036103851f645d0b5b0",
+  "setup_seconds": 22.46948528289795,
+  "train_seconds": 16.45483136177063,
+  "test_seconds": 24.314106941223145,
+  "gpu_util_at_start": "89 %, 16745 MiB\n0 %, 264 MiB\n0 %, 11 MiB\n0 %, 11 MiB",
+  "cudnn_benchmark": true,
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "sklearn": "1.5.2"
+  }
+}

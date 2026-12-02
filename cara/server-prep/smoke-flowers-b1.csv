@@ -1,0 +1,2 @@
+block,dataset,k,arm,batch,lr,seed,epochs,val_every,tag,name,head_init
+batch,flowers102,5,LB,1,0.0003,0,1,1,r43-smoke,depth-flowers102-k5-LB-b1-lr3e-4-s0-e1-v1-r43-smoke,random

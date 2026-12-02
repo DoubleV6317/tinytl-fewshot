@@ -1,0 +1,10 @@
+block,dataset,k,arm,batch,lr,seed,epochs,val_every,tag,name,head_init
+main,aircraft,10,LB,8,0.0004,5,50,5,r43,depth-aircraft-k10-LB-b8-lr4e-4-s5-r43,random
+main,aircraft,10,T3,8,0.0004,5,50,5,r43,depth-aircraft-k10-T3-b8-lr4e-4-s5-r43,random
+main,aircraft,10,T4,8,0.0004,5,50,5,r43,depth-aircraft-k10-T4-b8-lr4e-4-s5-r43,random
+main,aircraft,10,LB,8,0.0004,7,50,5,r43,depth-aircraft-k10-LB-b8-lr4e-4-s7-r43,random
+main,aircraft,10,T3,8,0.0004,7,50,5,r43,depth-aircraft-k10-T3-b8-lr4e-4-s7-r43,random
+main,aircraft,10,T4,8,0.0004,7,50,5,r43,depth-aircraft-k10-T4-b8-lr4e-4-s7-r43,random
+main,aircraft,10,LB,8,0.0004,9,50,5,r43,depth-aircraft-k10-LB-b8-lr4e-4-s9-r43,random
+main,aircraft,10,T3,8,0.0004,9,50,5,r43,depth-aircraft-k10-T3-b8-lr4e-4-s9-r43,random
+main,aircraft,10,T4,8,0.0004,9,50,5,r43,depth-aircraft-k10-T4-b8-lr4e-4-s9-r43,random

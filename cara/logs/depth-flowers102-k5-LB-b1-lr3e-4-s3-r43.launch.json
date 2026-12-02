@@ -1,0 +1,30 @@
+{
+  "command": [
+    "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python",
+    "-u",
+    "fewshot_depth.py",
+    "--dataset",
+    "flowers102",
+    "--k",
+    "5",
+    "--arm",
+    "LB",
+    "--batch",
+    "1",
+    "--lr",
+    "0.0003",
+    "--seed",
+    "3",
+    "--epochs",
+    "50",
+    "--val_every",
+    "5",
+    "--head_init",
+    "random",
+    "--tag",
+    "r43"
+  ],
+  "gpu": "GPU-9f389ea7-c4af-5cbf-e9f9-64a774c5919b, NVIDIA RTX A5500, 24231, 6",
+  "manifest": "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/server-prep/lane-B-batch-paired.csv",
+  "started_utc": "2026-12-02T00:56:51.257131+00:00"
+}
