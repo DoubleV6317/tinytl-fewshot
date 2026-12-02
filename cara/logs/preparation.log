@@ -1,0 +1,339 @@
+Tue Dec  1 23:13:09 UTC 2026
+Preparing isolated test11 environment (no training).
+Looking in indexes: https://download.pytorch.org/whl/cu124
+Collecting torch==2.5.1
+  Downloading https://download-r2.pytorch.org/whl/cu124/torch-2.5.1%2Bcu124-cp311-cp311-linux_x86_64.whl (908.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 908.3/908.3 MB 802.7 kB/s eta 0:00:00
+Collecting torchvision==0.20.1
+  Downloading https://download-r2.pytorch.org/whl/cu124/torchvision-0.20.1%2Bcu124-cp311-cp311-linux_x86_64.whl (7.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.3/7.3 MB 15.2 MB/s eta 0:00:00
+Collecting filelock (from torch==2.5.1)
+  Obtaining dependency information for filelock from https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl.metadata
+  Using cached filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.8.0 (from torch==2.5.1)
+  Obtaining dependency information for typing-extensions>=4.8.0 from https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting networkx (from torch==2.5.1)
+  Obtaining dependency information for networkx from https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl.metadata
+  Using cached networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting jinja2 (from torch==2.5.1)
+  Obtaining dependency information for jinja2 from https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata
+  Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch==2.5.1)
+  Obtaining dependency information for fsspec from https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl.metadata
+  Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting nvidia-cuda-nvrtc-cu12==12.4.127 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-cuda-nvrtc-cu12/nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (24.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.6/24.6 MB 46.9 MB/s eta 0:00:00
+Collecting nvidia-cuda-runtime-cu12==12.4.127 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-cuda-runtime-cu12/nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (883 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 883.7/883.7 kB 73.5 MB/s eta 0:00:00
+Collecting nvidia-cuda-cupti-cu12==12.4.127 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-cuda-cupti-cu12/nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (13.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.8/13.8 MB 81.0 MB/s eta 0:00:00
+Collecting nvidia-cudnn-cu12==9.1.0.70 (from torch==2.5.1)
+  Using cached https://download.pytorch.org/whl/cu124/nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl (664.8 MB)
+Collecting nvidia-cublas-cu12==12.4.5.8 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-cublas-cu12/nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl (363.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 363.4/363.4 MB 61.4 MB/s eta 0:00:00
+Collecting nvidia-cufft-cu12==11.2.1.3 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-cufft-cu12/nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl (211.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 211.5/211.5 MB 66.8 MB/s eta 0:00:00
+Collecting nvidia-curand-cu12==10.3.5.147 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-curand-cu12/nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl (56.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.3/56.3 MB 91.2 MB/s eta 0:00:00
+Collecting nvidia-cusolver-cu12==11.6.1.9 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-cusolver-cu12/nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl (127.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 MB 78.7 MB/s eta 0:00:00
+Collecting nvidia-cusparse-cu12==12.3.1.170 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-cusparse-cu12/nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl (207.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 207.5/207.5 MB 73.8 MB/s eta 0:00:00
+Collecting nvidia-nccl-cu12==2.21.5 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-nccl-cu12/nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl (188.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 188.7/188.7 MB 66.7 MB/s eta 0:00:00
+Collecting nvidia-nvtx-cu12==12.4.127 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-nvtx-cu12/nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (99 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 99.1/99.1 kB 100.8 MB/s eta 0:00:00
+Collecting nvidia-nvjitlink-cu12==12.4.127 (from torch==2.5.1)
+  Downloading https://pypi.nvidia.com/nvidia-nvjitlink-cu12/nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (21.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21.1/21.1 MB 95.4 MB/s eta 0:00:00
+Collecting triton==3.1.0 (from torch==2.5.1)
+  Using cached https://download-r2.pytorch.org/whl/triton-3.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (209.5 MB)
+Collecting sympy==1.13.1 (from torch==2.5.1)
+  Obtaining dependency information for sympy==1.13.1 from https://files.pythonhosted.org/packages/b2/fe/81695a1aa331a842b582453b605175f419fe8540355886031328089d840a/sympy-1.13.1-py3-none-any.whl.metadata
+  Using cached sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+Collecting numpy (from torchvision==0.20.1)
+  Obtaining dependency information for numpy from https://files.pythonhosted.org/packages/02/03/74fe2a4cb3817d94d86402f2506554130a2f01414e299b5a843e5a8a957f/numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Using cached numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pillow!=8.3.*,>=5.3.0 (from torchvision==0.20.1)
+  Obtaining dependency information for pillow!=8.3.*,>=5.3.0 from https://files.pythonhosted.org/packages/36/46/f509b74787f40ce0627501089d630b2c741b63b244c1f40b640b3b01e181/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->torch==2.5.1)
+  Obtaining dependency information for mpmath<1.4,>=1.1.0 from https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl.metadata
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.5.1)
+  Obtaining dependency information for MarkupSafe>=2.0 from https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata
+  Using cached https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Using cached sympy-1.13.1-py3-none-any.whl (6.2 MB)
+Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 9.0 MB/s eta 0:00:00
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Using cached filelock-4.2.4-py3-none-any.whl (162 kB)
+Using cached fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached networkx-3.6.1-py3-none-any.whl (2.1 MB)
+Using cached numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+Using cached https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Installing collected packages: mpmath, typing-extensions, sympy, pillow, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufft-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, numpy, networkx, MarkupSafe, fsspec, filelock, triton, nvidia-cusparse-cu12, nvidia-cudnn-cu12, jinja2, nvidia-cusolver-cu12, torch, torchvision
+Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 numpy-2.4.6 nvidia-cublas-cu12-12.4.5.8 nvidia-cuda-cupti-cu12-12.4.127 nvidia-cuda-nvrtc-cu12-12.4.127 nvidia-cuda-runtime-cu12-12.4.127 nvidia-cudnn-cu12-9.1.0.70 nvidia-cufft-cu12-11.2.1.3 nvidia-curand-cu12-10.3.5.147 nvidia-cusolver-cu12-11.6.1.9 nvidia-cusparse-cu12-12.3.1.170 nvidia-nccl-cu12-2.21.5 nvidia-nvjitlink-cu12-12.4.127 nvidia-nvtx-cu12-12.4.127 pillow-13.0.0 sympy-1.13.1 torch-2.5.1+cu124 torchvision-0.20.1+cu124 triton-3.1.0 typing-extensions-4.16.0
+Collecting numpy==1.26.4
+  Obtaining dependency information for numpy==1.26.4 from https://files.pythonhosted.org/packages/3a/d0/edc009c27b406c4f9cbc79274d6e46d634d139075492ad055e3d68445925/numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata
+  Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.0/61.0 kB 840.9 kB/s eta 0:00:00
+Collecting scipy==1.14.1
+  Obtaining dependency information for scipy==1.14.1 from https://files.pythonhosted.org/packages/93/6b/701776d4bd6bdd9b629c387b5140f006185bd8ddea16788a44434376b98f/scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata
+  Downloading scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (60 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.8/60.8 kB 2.4 MB/s eta 0:00:00
+Collecting scikit-learn==1.5.2
+  Obtaining dependency information for scikit-learn==1.5.2 from https://files.pythonhosted.org/packages/49/21/3723de321531c9745e40f1badafd821e029d346155b6c79704e0b7197552/scikit_learn-1.5.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata
+  Downloading scikit_learn-1.5.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (13 kB)
+Collecting pillow==11.0.0
+  Obtaining dependency information for pillow==11.0.0 from https://files.pythonhosted.org/packages/39/63/b3fc299528d7df1f678b0666002b37affe6b8751225c3d9c12cf530e73ed/pillow-11.0.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata
+  Downloading pillow-11.0.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting tqdm
+  Obtaining dependency information for tqdm from https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl.metadata
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57.4/57.4 kB 3.2 MB/s eta 0:00:00
+Collecting requests
+  Obtaining dependency information for requests from https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl.metadata
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting gdown
+  Obtaining dependency information for gdown from https://files.pythonhosted.org/packages/42/34/a433d8029a0a48b940446fe16fba93c1119886063baaa95c231e18d611f1/gdown-6.5.2-py3-none-any.whl.metadata
+  Downloading gdown-6.5.2-py3-none-any.whl.metadata (11 kB)
+Collecting joblib>=1.2.0 (from scikit-learn==1.5.2)
+  Obtaining dependency information for joblib>=1.2.0 from https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl.metadata
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting threadpoolctl>=3.1.0 (from scikit-learn==1.5.2)
+  Obtaining dependency information for threadpoolctl>=3.1.0 from https://files.pythonhosted.org/packages/54/1b/831f2de4840a25db1dd7b1afea433ccafe6bb10aca07e13264f2079462d0/threadpoolctl-3.8.0-py3-none-any.whl.metadata
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting charset_normalizer<4,>=2 (from requests)
+  Obtaining dependency information for charset_normalizer<4,>=2 from https://files.pythonhosted.org/packages/98/ff/6b85c4ee2809f4dbfcee89d128f64d2e5141f2d4c3191cb00048bb93b150/charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata
+  Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.3/43.3 kB 601.1 kB/s eta 0:00:00
+Collecting idna<4,>=2.5 (from requests)
+  Obtaining dependency information for idna<4,>=2.5 from https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl.metadata
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests)
+  Obtaining dependency information for urllib3<3,>=1.26 from https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl.metadata
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests)
+  Obtaining dependency information for certifi>=2023.5.7 from https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl.metadata
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting beautifulsoup4 (from gdown)
+  Obtaining dependency information for beautifulsoup4 from https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl.metadata
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: filelock in ./.venv/lib/python3.11/site-packages (from gdown) (4.2.4)
+Requirement already satisfied: typing-extensions>=4.0 in ./.venv/lib/python3.11/site-packages (from gdown) (4.16.0)
+Collecting cloudpickle>=3.0 (from joblib>=1.2.0->scikit-learn==1.5.2)
+  Obtaining dependency information for cloudpickle>=3.0 from https://files.pythonhosted.org/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl.metadata
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4->gdown)
+  Obtaining dependency information for soupsieve>=1.6.1 from https://files.pythonhosted.org/packages/e6/50/3ff53ec2d16bac3a7b21def7c2773a32a5aebe45d01c6adf96b685cb6504/soupsieve-4.1.4-py3-none-any.whl.metadata
+  Downloading soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+Collecting PySocks!=1.5.7,>=1.5.6 (from requests)
+  Obtaining dependency information for PySocks!=1.5.7,>=1.5.6 from https://files.pythonhosted.org/packages/8d/59/b4572118e098ac8e46e399a1dd0f2d85403ce8bbaad9ec79373ed6badaf9/PySocks-1.7.1-py3-none-any.whl.metadata
+  Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 24.3 MB/s eta 0:00:00
+Downloading scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (41.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.2/41.2 MB 10.0 MB/s eta 0:00:00
+Downloading scikit_learn-1.5.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.3/13.3 MB 26.3 MB/s eta 0:00:00
+Downloading pillow-11.0.0-cp311-cp311-manylinux_2_28_x86_64.whl (4.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 25.3 MB/s eta 0:00:00
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.2/80.2 kB 8.1 MB/s eta 0:00:00
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 1.8 MB/s eta 0:00:00
+Downloading gdown-6.5.2-py3-none-any.whl (51 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 51.3/51.3 kB 564.8 kB/s eta 0:00:00
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 1.8 MB/s eta 0:00:00
+Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 263.4/263.4 kB 9.1 MB/s eta 0:00:00
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 828.2 kB/s eta 0:00:00
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 306.1/306.1 kB 369.0 kB/s eta 0:00:00
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 kB 769.0 kB/s eta 0:00:00
+Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 109.9/109.9 kB 5.8 MB/s eta 0:00:00
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Using cached PySocks-1.7.1-py3-none-any.whl (16 kB)
+Downloading soupsieve-4.1.4-py3-none-any.whl (62 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.1/62.1 kB 1.6 MB/s eta 0:00:00
+Installing collected packages: urllib3, tqdm, threadpoolctl, soupsieve, PySocks, pillow, numpy, idna, cloudpickle, charset_normalizer, certifi, scipy, requests, joblib, beautifulsoup4, scikit-learn, gdown
+  Attempting uninstall: pillow
+    Found existing installation: pillow 13.0.0
+    Uninstalling pillow-13.0.0:
+      Successfully uninstalled pillow-13.0.0
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.4.6
+    Uninstalling numpy-2.4.6:
+      Successfully uninstalled numpy-2.4.6
+Successfully installed PySocks-1.7.1 beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 cloudpickle-3.1.3 gdown-6.5.2 idna-3.20 joblib-1.6.0 numpy-1.26.4 pillow-11.0.0 requests-2.34.2 scikit-learn-1.5.2 scipy-1.14.1 soupsieve-4.1.4 threadpoolctl-3.8.0 tqdm-4.70.1 urllib3-2.8.0
+Cloning into 'upstream'...
+Note: switching to '0e58f314dfe12967d6165f45238b1ea77b0f7a14'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 0e58f31 Update README.md
+Submodule 'once-for-all' (https://github.com/mit-han-lab/once-for-all) registered for path 'once-for-all'
+Cloning into '/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/upstream/once-for-all'...
+Submodule path 'once-for-all': checked out 'cfa0722d57e3a2391eb36b8cf613dd17ff7a32ae'
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100   361  100   361    0     0   1758      0 --:--:-- --:--:-- --:--:--  1758
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+ 72 27.5M   72 20.0M    0     0  28.0M      0 --:--:-- --:--:-- --:--:-- 28.0M100 27.5M  100 27.5M    0     0  31.6M      0 --:--:-- --:--:-- --:--:-- 48.0M
+Verified: pretrained-cache.tar.gz
+Verified: proxyless_mobile.config
+Verified: proxylessnas_mobile+lite_residual@imagenet@ws+gn
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0 2625M    0  242k    0     0   255k      0  2:55:18 --:--:--  2:55:18  255k  0 2625M    0 11.1M    0     0  5960k      0  0:07:31  0:00:01  0:07:30 5959k  0 2625M    0 24.3M    0     0  8513k      0  0:05:15  0:00:02  0:05:13 8512k  1 2625M    1 37.5M    0     0  9800k      0  0:04:34  0:00:03  0:04:31 9798k  1 2625M    1 50.6M    0     0  10.2M      0  0:04:15  0:00:04  0:04:11 10.2M  2 2625M    2 64.1M    0     0  10.8M      0  0:04:02  0:00:05  0:03:57 12.8M  2 2625M    2 78.0M    0     0  11.2M      0  0:03:52  0:00:06  0:03:46 13.3M  3 2625M    3 92.6M    0     0  11.6M      0  0:03:44  0:00:07  0:03:37 13.6M  4 2625M    4  108M    0     0  12.1M      0  0:03:36  0:00:08  0:03:28 14.1M  4 2625M    4  124M    0     0  12.5M      0  0:03:29  0:00:09  0:03:20 14.8M  5 2625M    5  142M    0     0  13.0M      0  0:03:20  0:00:10  0:03:10 15.7M  6 2625M    6  162M    0     0  13.6M      0  0:03:12  0:00:11  0:03:01 16.9M  7 2625M    7  184M    0     0  14.2M      0  0:03:03  0:00:12  0:02:51 18.3M  7 2625M    7  209M    0     0  15.0M      0  0:02:54  0:00:13  0:02:41 20.2M  9 2625M    9  236M    0     0  15.8M      0  0:02:45  0:00:14  0:02:31 22.4M 10 2625M   10  267M    0     0  16.7M      0  0:02:36  0:00:15  0:02:21 24.8M 11 2625M   11  298M    0     0  17.6M      0  0:02:29  0:00:16  0:02:13 27.0M 12 2625M   12  329M    0     0  18.3M      0  0:02:22  0:00:17  0:02:05 28.9M 13 2625M   13  360M    0     0  19.0M      0  0:02:17  0:00:18  0:01:59 30.1M 14 2625M   14  390M    0     0  19.6M      0  0:02:13  0:00:19  0:01:54 30.7M 16 2625M   16  421M    0     0  20.0M      0  0:02:10  0:00:20  0:01:50 30.5M 17 2625M   17  450M    0     0  20.5M      0  0:02:07  0:00:21  0:01:46 30.4M 18 2625M   18  481M    0     0  20.9M      0  0:02:05  0:00:22  0:01:43 30.3M 19 2625M   19  511M    0     0  21.3M      0  0:02:02  0:00:23  0:01:39 30.3M 20 2625M   20  541M    0     0  21.7M      0  0:02:00  0:00:24  0:01:36 30.2M 21 2625M   21  572M    0     0  22.0M      0  0:01:58  0:00:25  0:01:33 30.3M 22 2625M   22  600M    0     0  22.3M      0  0:01:57  0:00:26  0:01:31 30.0M 24 2625M   24  630M    0     0  22.5M      0  0:01:56  0:00:27  0:01:29 30.0M 25 2625M   25  662M    0     0  22.9M      0  0:01:54  0:00:28  0:01:26 30.1M 26 2625M   26  693M    0     0  23.1M      0  0:01:53  0:00:29  0:01:24 30.2M 27 2625M   27  723M    0     0  23.4M      0  0:01:52  0:00:30  0:01:22 30.3M 28 2625M   28  752M    0     0  23.5M      0  0:01:51  0:00:31  0:01:20 30.4M 29 2625M   29  780M    0     0  23.7M      0  0:01:50  0:00:32  0:01:18 29.9M 30 2625M   30  811M    0     0  23.9M      0  0:01:49  0:00:33  0:01:16 29.6M 31 2625M   31  840M    0     0  24.0M      0  0:01:49  0:00:34  0:01:15 29.4M 33 2625M   33  869M    0     0  24.2M      0  0:01:48  0:00:35  0:01:13 29.2M 34 2625M   34  899M    0     0  24.3M      0  0:01:47  0:00:36  0:01:11 29.2M 35 2625M   35  926M    0     0  24.4M      0  0:01:47  0:00:37  0:01:10 29.1M 36 2625M   36  954M    0     0  24.5M      0  0:01:47  0:00:38  0:01:09 28.6M 37 2625M   37  982M    0     0  24.6M      0  0:01:46  0:00:39  0:01:07 28.5M 38 2625M   38 1012M    0     0  24.7M      0  0:01:46  0:00:40  0:01:06 28.5M 39 2625M   39 1042M    0     0  24.8M      0  0:01:45  0:00:41  0:01:04 28.5M 40 2625M   40 1056M    0     0  22.0M      0  0:01:59  0:00:47  0:01:12 12.9M 40 2625M   40 1068M    0     0  21.8M      0  0:02:00  0:00:48  0:01:12 11.4M 41 2625M   41 1097M    0     0  21.9M      0  0:01:59  0:00:49  0:01:10 11.4M 42 2625M   42 1127M    0     0  22.1M      0  0:01:58  0:00:50  0:01:08 11.5M 44 2625M   44 1157M    0     0  22.2M      0  0:01:57  0:00:51  0:01:06 11.5M 45 2625M   45 1188M    0     0  21.9M      0  0:01:59  0:00:54  0:01:05 21.7M 46 2625M   46 1216M    0     0  22.1M      0  0:01:58  0:00:54  0:01:04 24.7M 47 2625M   47 1246M    0     0  22.2M      0  0:01:57  0:00:55  0:01:02 24.7M 48 2625M   48 1276M    0     0  22.4M      0  0:01:57  0:00:56  0:01:01 24.7M 49 2625M   49 1306M    0     0  22.5M      0  0:01:56  0:00:57  0:00:59 24.8M 50 2625M   50 1338M    0     0  22.7M      0  0:01:55  0:00:58  0:00:57 30.7M 52 2625M   52 1370M    0     0  22.8M      0  0:01:54  0:00:59  0:00:55 30.6M 53 2625M   53 1400M    0     0  22.9M      0  0:01:54  0:01:00  0:00:54 30.8M 54 2625M   54 1430M    0     0  23.1M      0  0:01:53  0:01:01  0:00:52 30.8M 55 2625M   55 1461M    0     0  23.2M      0  0:01:53  0:01:02  0:00:51 30.7M 56 2625M   56 1491M    0     0  23.3M      0  0:01:52  0:01:03  0:00:49 30.4M 57 2625M   57 1522M    0     0  23.4M      0  0:01:51  0:01:04  0:00:47 30.5M 59 2625M   59 1554M    0     0  23.5M      0  0:01:51  0:01:05  0:00:46 30.7M 60 2625M   60 1585M    0     0  23.6M      0  0:01:50  0:01:06  0:00:44 31.0M 61 2625M   61 1617M    0     0  23.8M      0  0:01:50  0:01:07  0:00:43 31.3M 62 2625M   62 1647M    0     0  23.8M      0  0:01:49  0:01:08  0:00:41 31.0M 63 2625M   63 1677M    0     0  23.9M      0  0:01:49  0:01:09  0:00:40 30.9M 65 2625M   65 1708M    0     0  24.0M      0  0:01:49  0:01:10  0:00:39 30.8M 66 2625M   66 1738M    0     0  24.1M      0  0:01:48  0:01:11  0:00:37 30.6M 67 2625M   67 1769M    0     0  24.2M      0  0:01:48  0:01:12  0:00:36 30.4M 68 2625M   68 1799M    0     0  24.3M      0  0:01:47  0:01:13  0:00:34 30.5M 69 2625M   69 1828M    0     0  24.4M      0  0:01:47  0:01:14  0:00:33 30.2M 70 2625M   70 1859M    0     0  24.4M      0  0:01:47  0:01:15  0:00:32 30.0M 71 2625M   71 1889M    0     0  24.5M      0  0:01:46  0:01:16  0:00:30 30.0M 73 2625M   73 1920M    0     0  24.6M      0  0:01:46  0:01:17  0:00:29 30.1M 74 2625M   74 1950M    0     0  24.7M      0  0:01:46  0:01:18  0:00:28 30.3M 75 2625M   75 1981M    0     0  24.7M      0  0:01:45  0:01:19  0:00:26 30.3M 76 2625M   76 2011M    0     0  24.8M      0  0:01:45  0:01:20  0:00:25 30.5M 77 2625M   77 2042M    0     0  24.9M      0  0:01:45  0:01:21  0:00:24 30.7M 78 2625M   78 2074M    0     0  25.0M      0  0:01:44  0:01:22  0:00:22 30.8M 80 2625M   80 2104M    0     0  25.0M      0  0:01:44  0:01:23  0:00:21 30.5M 81 2625M   81 2134M    0     0  25.1M      0  0:01:44  0:01:24  0:00:20 30.8M 82 2625M   82 2166M    0     0  25.2M      0  0:01:44  0:01:25  0:00:19 30.9M 83 2625M   83 2196M    0     0  25.2M      0  0:01:43  0:01:26  0:00:17 30.5M 84 2625M   84 2226M    0     0  25.3M      0  0:01:43  0:01:27  0:00:16 30.2M 85 2625M   85 2255M    0     0  25.3M      0  0:01:43  0:01:28  0:00:15 30.4M 87 2625M   87 2286M    0     0  25.4M      0  0:01:43  0:01:29  0:00:14 30.3M 88 2625M   88 2317M    0     0  25.4M      0  0:01:43  0:01:30  0:00:13 30.3M 89 2625M   89 2348M    0     0  25.5M      0  0:01:42  0:01:31  0:00:11 30.5M 90 2625M   90 2378M    0     0  25.5M      0  0:01:42  0:01:32  0:00:10 30.5M 91 2625M   91 2410M    0     0  25.6M      0  0:01:42  0:01:33  0:00:09 30.9M 92 2625M   92 2441M    0     0  25.7M      0  0:01:42  0:01:34  0:00:08 30.9M 94 2625M   94 2471M    0     0  25.7M      0  0:01:41  0:01:35  0:00:06 30.8M 95 2625M   95 2502M    0     0  25.8M      0  0:01:41  0:01:36  0:00:05 30.7M 96 2625M   96 2533M    0     0  25.8M      0  0:01:41  0:01:37  0:00:04 31.0M 97 2625M   97 2564M    0     0  25.9M      0  0:01:41  0:01:38  0:00:03 30.8M 98 2625M   98 2595M    0     0  25.9M      0  0:01:41  0:01:39  0:00:02 30.7M100 2625M  100 2625M    0     0  26.0M      0  0:01:40  0:01:40 --:--:-- 30.8M
+Traceback (most recent call last):
+  File "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/server-prep/prepare_assets.py", line 54, in <module>
+    if __name__ == '__main__':
+        ^^^^^^
+  File "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/server-prep/prepare_assets.py", line 50, in main
+    aircraft = ROOT/'data'/'aircraft_raw'/'fgvc-aircraft-2013b.tar.gz'
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/server-prep/prepare_assets.py", line 18, in download
+    '--continue-at', '-', '--output', str(part), url], check=True)
+^^^^^^
+  File "/cis/home/xhan56/anaconda3/lib/python3.11/pathlib.py", line 1188, in replace
+    os.replace(self, target)
+FileNotFoundError: [Errno 2] No such file or directory: '/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/data/aircraft_raw/fgvc-aircraft-2013b.tar.gz.part' -> '/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/data/aircraft_raw/fgvc-aircraft-2013b.tar.gz'
+Tue Dec  1 23:24:58 UTC 2026
+Preparing isolated test11 environment (no training).
+Looking in indexes: https://download.pytorch.org/whl/cu124
+Requirement already satisfied: torch==2.5.1 in ./.venv/lib/python3.11/site-packages (2.5.1+cu124)
+Requirement already satisfied: torchvision==0.20.1 in ./.venv/lib/python3.11/site-packages (0.20.1+cu124)
+Requirement already satisfied: filelock in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (4.2.4)
+Requirement already satisfied: typing-extensions>=4.8.0 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (4.16.0)
+Requirement already satisfied: networkx in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (3.6.1)
+Requirement already satisfied: jinja2 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (3.1.6)
+Requirement already satisfied: fsspec in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (2026.9.0)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.4.127 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (12.4.127)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.4.127 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (12.4.127)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.4.127 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (12.4.127)
+Requirement already satisfied: nvidia-cudnn-cu12==9.1.0.70 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (9.1.0.70)
+Requirement already satisfied: nvidia-cublas-cu12==12.4.5.8 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (12.4.5.8)
+Requirement already satisfied: nvidia-cufft-cu12==11.2.1.3 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (11.2.1.3)
+Requirement already satisfied: nvidia-curand-cu12==10.3.5.147 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (10.3.5.147)
+Requirement already satisfied: nvidia-cusolver-cu12==11.6.1.9 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (11.6.1.9)
+Requirement already satisfied: nvidia-cusparse-cu12==12.3.1.170 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (12.3.1.170)
+Requirement already satisfied: nvidia-nccl-cu12==2.21.5 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (2.21.5)
+Requirement already satisfied: nvidia-nvtx-cu12==12.4.127 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (12.4.127)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.4.127 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (12.4.127)
+Requirement already satisfied: triton==3.1.0 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (3.1.0)
+Requirement already satisfied: sympy==1.13.1 in ./.venv/lib/python3.11/site-packages (from torch==2.5.1) (1.13.1)
+Requirement already satisfied: numpy in ./.venv/lib/python3.11/site-packages (from torchvision==0.20.1) (1.26.4)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in ./.venv/lib/python3.11/site-packages (from torchvision==0.20.1) (11.0.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./.venv/lib/python3.11/site-packages (from sympy==1.13.1->torch==2.5.1) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./.venv/lib/python3.11/site-packages (from jinja2->torch==2.5.1) (3.0.3)
+Requirement already satisfied: numpy==1.26.4 in ./.venv/lib/python3.11/site-packages (1.26.4)
+Requirement already satisfied: scipy==1.14.1 in ./.venv/lib/python3.11/site-packages (1.14.1)
+Requirement already satisfied: scikit-learn==1.5.2 in ./.venv/lib/python3.11/site-packages (1.5.2)
+Requirement already satisfied: pillow==11.0.0 in ./.venv/lib/python3.11/site-packages (11.0.0)
+Requirement already satisfied: tqdm in ./.venv/lib/python3.11/site-packages (4.70.1)
+Requirement already satisfied: requests in ./.venv/lib/python3.11/site-packages (2.34.2)
+Requirement already satisfied: gdown in ./.venv/lib/python3.11/site-packages (6.5.2)
+Requirement already satisfied: joblib>=1.2.0 in ./.venv/lib/python3.11/site-packages (from scikit-learn==1.5.2) (1.6.0)
+Requirement already satisfied: threadpoolctl>=3.1.0 in ./.venv/lib/python3.11/site-packages (from scikit-learn==1.5.2) (3.8.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in ./.venv/lib/python3.11/site-packages (from requests) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in ./.venv/lib/python3.11/site-packages (from requests) (3.20)
+Requirement already satisfied: urllib3<3,>=1.26 in ./.venv/lib/python3.11/site-packages (from requests) (2.8.0)
+Requirement already satisfied: certifi>=2023.5.7 in ./.venv/lib/python3.11/site-packages (from requests) (2026.11.20)
+Requirement already satisfied: beautifulsoup4 in ./.venv/lib/python3.11/site-packages (from gdown) (4.15.0)
+Requirement already satisfied: filelock in ./.venv/lib/python3.11/site-packages (from gdown) (4.2.4)
+Requirement already satisfied: typing-extensions>=4.0 in ./.venv/lib/python3.11/site-packages (from gdown) (4.16.0)
+Requirement already satisfied: cloudpickle>=3.0 in ./.venv/lib/python3.11/site-packages (from joblib>=1.2.0->scikit-learn==1.5.2) (3.1.3)
+Requirement already satisfied: soupsieve>=1.6.1 in ./.venv/lib/python3.11/site-packages (from beautifulsoup4->gdown) (4.1.4)
+Requirement already satisfied: PySocks!=1.5.7,>=1.5.6 in ./.venv/lib/python3.11/site-packages (from requests) (1.7.1)
+HEAD is now at 0e58f31 Update README.md
+M	once-for-all
+M	tinytl/tinytl/data_providers/fgvc_data_providers.py
+M	tinytl/tinytl/data_providers/fgvc_run_config.py
+M	tinytl/tinytl/utils/common_utils.py
+M	tinytl/tinytl/utils/memory_cost_profiler.py
+error: patch failed: tinytl/tinytl/data_providers/fgvc_data_providers.py:66
+error: tinytl/tinytl/data_providers/fgvc_data_providers.py: patch does not apply
+error: patch failed: tinytl/tinytl/data_providers/fgvc_run_config.py:13
+error: tinytl/tinytl/data_providers/fgvc_run_config.py: patch does not apply
+error: patch failed: tinytl/tinytl/utils/common_utils.py:43
+error: tinytl/tinytl/utils/common_utils.py: patch does not apply
+error: patch failed: tinytl/tinytl/utils/memory_cost_profiler.py:5
+error: tinytl/tinytl/utils/memory_cost_profiler.py: patch does not apply
+error: patch failed: ofa/utils/common_tools.py:97
+error: ofa/utils/common_tools.py: patch does not apply
+error: patch failed: ofa/utils/my_dataloader/__init__.py:1
+error: ofa/utils/my_dataloader/__init__.py: patch does not apply
+Verified: pretrained-cache.tar.gz
+Verified: proxyless_mobile.config
+Verified: proxylessnas_mobile+lite_residual@imagenet@ws+gn
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0 2625M    0  240k    0     0   341k      0  2:11:21 --:--:--  2:11:21  340k  0 2625M    0 13.1M    0     0  7902k      0  0:05:40  0:00:01  0:05:39 7900k  1 2625M    1 36.0M    0     0  13.3M      0  0:03:16  0:00:02  0:03:14 13.3M  2 2625M    2 67.2M    0     0  18.1M      0  0:02:24  0:00:03  0:02:21 18.1M  3 2625M    3 98.4M    0     0  20.9M      0  0:02:05  0:00:04  0:02:01 20.9M  4 2625M    4  129M    0     0  22.6M      0  0:01:56  0:00:05  0:01:51 25.7M  6 2625M    6  160M    0     0  23.8M      0  0:01:49  0:00:06  0:01:43 29.3M  7 2625M    7  191M    0     0  24.8M      0  0:01:45  0:00:07  0:01:38 31.1M  8 2625M    8  221M    0     0  25.4M      0  0:01:43  0:00:08  0:01:35 30.8M  9 2625M    9  253M    0     0  26.1M      0  0:01:40  0:00:09  0:01:31 30.9M 10 2625M   10  282M    0     0  26.4M      0  0:01:39  0:00:10  0:01:29 30.7M 11 2625M   11  312M    0     0  26.7M      0  0:01:38  0:00:11  0:01:27 30.5M 13 2625M   13  343M    0     0  27.0M      0  0:01:37  0:00:12  0:01:25 30.4M 14 2625M   14  374M    0     0  27.3M      0  0:01:35  0:00:13  0:01:22 30.6M 15 2625M   15  405M    0     0  27.5M      0  0:01:35  0:00:14  0:01:21 30.2M 16 2625M   16  435M    0     0  27.7M      0  0:01:34  0:00:15  0:01:19 30.6M 17 2625M   17  466M    0     0  27.9M      0  0:01:33  0:00:16  0:01:17 30.7M 18 2625M   18  497M    0     0  28.1M      0  0:01:33  0:00:17  0:01:16 30.7M 20 2625M   20  528M    0     0  28.2M      0  0:01:33  0:00:18  0:01:15 30.6M 21 2625M   21  558M    0     0  28.3M      0  0:01:32  0:00:19  0:01:13 30.8M 22 2625M   22  588M    0     0  28.4M      0  0:01:32  0:00:20  0:01:12 30.4M 23 2625M   23  618M    0     0  28.4M      0  0:01:32  0:00:21  0:01:11 30.2M 24 2625M   24  647M    0     0  28.4M      0  0:01:32  0:00:22  0:01:10 29.7M 25 2625M   25  676M    0     0  28.5M      0  0:01:32  0:00:23  0:01:09 29.5M 26 2625M   26  706M    0     0  28.5M      0  0:01:31  0:00:24  0:01:07 29.4M 28 2625M   28  735M    0     0  28.6M      0  0:01:31  0:00:25  0:01:06 29.4M 29 2625M   29  765M    0     0  28.6M      0  0:01:31  0:00:26  0:01:05 29.2M 30 2625M   30  795M    0     0  28.6M      0  0:01:31  0:00:27  0:01:04 29.6M 31 2625M   31  824M    0     0  28.7M      0  0:01:31  0:00:28  0:01:03 29.6M 32 2625M   32  854M    0     0  28.7M      0  0:01:31  0:00:29  0:01:02 29.7M 33 2625M   33  884M    0     0  28.8M      0  0:01:31  0:00:30  0:01:01 29.8M 34 2625M   34  914M    0     0  28.8M      0  0:01:31  0:00:31  0:01:00 29.9M 35 2625M   35  943M    0     0  28.8M      0  0:01:30  0:00:32  0:00:58 29.8M 37 2625M   37  974M    0     0  28.9M      0  0:01:30  0:00:33  0:00:57 30.1M 38 2625M   38 1006M    0     0  28.9M      0  0:01:30  0:00:34  0:00:56 30.2M 39 2625M   39 1036M    0     0  29.0M      0  0:01:30  0:00:35  0:00:55 30.1M 40 2625M   40 1067M    0     0  29.0M      0  0:01:30  0:00:36  0:00:54 30.6M 41 2625M   41 1098M    0     0  29.0M      0  0:01:30  0:00:37  0:00:53 30.6M 42 2625M   42 1128M    0     0  29.1M      0  0:01:30  0:00:38  0:00:52 30.7M 44 2625M   44 1159M    0     0  29.2M      0  0:01:29  0:00:39  0:00:50 30.7M 45 2625M   45 1190M    0     0  29.2M      0  0:01:29  0:00:40  0:00:49 30.9M 46 2625M   46 1221M    0     0  29.2M      0  0:01:29  0:00:41  0:00:48 30.7M 47 2625M   47 1251M    0     0  29.3M      0  0:01:29  0:00:42  0:00:47 30.9M 48 2625M   48 1282M    0     0  29.3M      0  0:01:29  0:00:43  0:00:46 30.8M 49 2625M   49 1312M    0     0  29.3M      0  0:01:29  0:00:44  0:00:45 30.5M 51 2625M   51 1342M    0     0  29.3M      0  0:01:29  0:00:45  0:00:44 30.3M 52 2625M   52 1373M    0     0  29.4M      0  0:01:29  0:00:46  0:00:43 30.4M 53 2625M   53 1404M    0     0  29.4M      0  0:01:29  0:00:47  0:00:42 30.5M 54 2625M   54 1435M    0     0  29.4M      0  0:01:29  0:00:48  0:00:41 30.5M 55 2625M   55 1465M    0     0  29.4M      0  0:01:29  0:00:49  0:00:40 30.7M 57 2625M   57 1497M    0     0  29.5M      0  0:01:28  0:00:50  0:00:38 30.8M 58 2625M   58 1526M    0     0  29.5M      0  0:01:28  0:00:51  0:00:37 30.6M 59 2625M   59 1558M    0     0  29.5M      0  0:01:28  0:00:52  0:00:36 30.7M 60 2625M   60 1589M    0     0  29.5M      0  0:01:28  0:00:53  0:00:35 30.8M 61 2625M   61 1619M    0     0  29.5M      0  0:01:28  0:00:54  0:00:34 30.5M 62 2625M   62 1649M    0     0  29.6M      0  0:01:28  0:00:55  0:00:33 30.3M 63 2625M   63 1679M    0     0  29.6M      0  0:01:28  0:00:56  0:00:32 30.6M 65 2625M   65 1710M    0     0  29.6M      0  0:01:28  0:00:57  0:00:31 30.4M 66 2625M   66 1742M    0     0  29.6M      0  0:01:28  0:00:58  0:00:30 30.5M 67 2625M   67 1772M    0     0  29.6M      0  0:01:28  0:00:59  0:00:29 30.6M 68 2625M   68 1803M    0     0  29.7M      0  0:01:28  0:01:00  0:00:28 30.8M 69 2625M   69 1834M    0     0  29.7M      0  0:01:28  0:01:01  0:00:27 30.9M 71 2625M   71 1864M    0     0  29.7M      0  0:01:28  0:01:02  0:00:26 30.8M 72 2625M   72 1895M    0     0  29.7M      0  0:01:28  0:01:03  0:00:25 30.7M 73 2625M   73 1927M    0     0  29.7M      0  0:01:28  0:01:04  0:00:24 31.1M 74 2625M   74 1957M    0     0  29.7M      0  0:01:28  0:01:05  0:00:23 30.7M 75 2625M   75 1987M    0     0  29.7M      0  0:01:28  0:01:06  0:00:22 30.5M 76 2625M   76 2019M    0     0  29.8M      0  0:01:28  0:01:07  0:00:21 30.9M 78 2625M   78 2050M    0     0  29.8M      0  0:01:28  0:01:08  0:00:20 30.7M 79 2625M   79 2080M    0     0  29.8M      0  0:01:27  0:01:09  0:00:18 30.5M 80 2625M   80 2112M    0     0  29.8M      0  0:01:27  0:01:10  0:00:17 31.0M 81 2625M   81 2143M    0     0  29.8M      0  0:01:27  0:01:11  0:00:16 31.2M 82 2625M   82 2173M    0     0  29.8M      0  0:01:27  0:01:12  0:00:15 30.8M 83 2625M   83 2204M    0     0  29.9M      0  0:01:27  0:01:13  0:00:14 31.0M 85 2625M   85 2235M    0     0  29.9M      0  0:01:27  0:01:14  0:00:13 30.9M 86 2625M   86 2265M    0     0  29.9M      0  0:01:27  0:01:15  0:00:12 30.6M 87 2625M   87 2296M    0     0  29.9M      0  0:01:27  0:01:16  0:00:11 30.3M 88 2625M   88 2325M    0     0  29.9M      0  0:01:27  0:01:17  0:00:10 30.4M 89 2625M   89 2356M    0     0  29.9M      0  0:01:27  0:01:18  0:00:09 30.3M 90 2625M   90 2386M    0     0  29.9M      0  0:01:27  0:01:19  0:00:08 30.3M 92 2625M   92 2417M    0     0  29.9M      0  0:01:27  0:01:20  0:00:07 30.4M 93 2625M   93 2447M    0     0  29.9M      0  0:01:27  0:01:21  0:00:06 30.4M 94 2625M   94 2479M    0     0  29.9M      0  0:01:27  0:01:22  0:00:05 30.7M 95 2625M   95 2509M    0     0  29.9M      0  0:01:27  0:01:23  0:00:04 30.5M 96 2625M   96 2539M    0     0  29.9M      0  0:01:27  0:01:24  0:00:03 30.4M 97 2625M   97 2569M    0     0  29.9M      0  0:01:27  0:01:25  0:00:02 30.4M 99 2625M   99 2599M    0     0  29.9M      0  0:01:27  0:01:26  0:00:01 30.3M100 2625M  100 2625M    0     0  29.9M      0  0:01:27  0:01:27 --:--:-- 30.1M
+Verified: fgvc-aircraft-2013b.tar.gz
+Downloading https://www.robots.ox.ac.uk/~vgg/data/flowers/102/102flowers.tgz
+Downloading https://www.robots.ox.ac.uk/~vgg/data/flowers/102/imagelabels.mat
+Downloading https://www.robots.ox.ac.uk/~vgg/data/flowers/102/setid.mat
+Ready: {'train': 2040, 'val': 6149}
+prepared 1000 / 10000
+prepared 2000 / 10000
+prepared 3000 / 10000
+prepared 4000 / 10000
+prepared 5000 / 10000
+prepared 6000 / 10000
+prepared 7000 / 10000
+prepared 8000 / 10000
+prepared 9000 / 10000
+prepared 10000 / 10000
+ok: 100 variants, train/val/test 3334/3333/3333, val subset 1000, prepared images in /cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/data/aircraft_prep/images
+T3 trainable parameters: 1575684
+{
+  "platform": "Linux-6.8.0-47-generic-x86_64-with-glibc2.35",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "sklearn": "1.5.2",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpus": [
+    "NVIDIA RTX A5500",
+    "NVIDIA RTX A5500",
+    "NVIDIA RTX A5500",
+    "NVIDIA RTX A5500"
+  ]
+}
+Preparation complete. No training was launched.

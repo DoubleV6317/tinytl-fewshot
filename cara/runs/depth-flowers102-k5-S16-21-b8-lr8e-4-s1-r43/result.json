@@ -1,0 +1,147 @@
+{
+  "name": "depth-flowers102-k5-S16-21-b8-lr8e-4-s1-r43",
+  "dataset": "flowers102",
+  "k": 5,
+  "arm": "S16-21",
+  "batch": 8,
+  "lr": 0.0008,
+  "seed": 1,
+  "epochs": 50,
+  "val_every": 5,
+  "steps": 3200,
+  "n_train_images": 510,
+  "tag": "r43",
+  "head_init": "random",
+  "imprint": null,
+  "imprint_sha1": null,
+  "test_top1": 85.39599934948772,
+  "test_top5": 94.90974142136933,
+  "test_loss": 2.4028248680686732,
+  "final_val_top1": 87.843,
+  "final_train_top1": 99.804,
+  "val_curve": [
+    [
+      5,
+      80.0,
+      96.863
+    ],
+    [
+      10,
+      83.529,
+      99.608
+    ],
+    [
+      15,
+      85.0,
+      99.02
+    ],
+    [
+      20,
+      86.569,
+      99.804
+    ],
+    [
+      25,
+      86.569,
+      100.0
+    ],
+    [
+      30,
+      86.863,
+      100.0
+    ],
+    [
+      35,
+      87.059,
+      100.0
+    ],
+    [
+      40,
+      87.647,
+      99.608
+    ],
+    [
+      45,
+      87.451,
+      100.0
+    ],
+    [
+      50,
+      87.843,
+      99.804
+    ]
+  ],
+  "loss_curve": [
+    [
+      5,
+      2.343,
+      3.992
+    ],
+    [
+      10,
+      2.338,
+      3.924
+    ],
+    [
+      15,
+      2.324,
+      3.908
+    ],
+    [
+      20,
+      2.26,
+      3.892
+    ],
+    [
+      25,
+      2.308,
+      3.879
+    ],
+    [
+      30,
+      2.299,
+      3.867
+    ],
+    [
+      35,
+      2.301,
+      3.864
+    ],
+    [
+      40,
+      2.305,
+      3.861
+    ],
+    [
+      45,
+      2.304,
+      3.857
+    ],
+    [
+      50,
+      2.308,
+      3.856
+    ]
+  ],
+  "diverged": false,
+  "trainable_params": 1238502,
+  "profiler_MB": 34.955024,
+  "profiler_act_MB": 3.311616,
+  "run_peak_incl_eval_MiB": 478.3583984375,
+  "quantized_layers": 87,
+  "quantized_layers_computed": 0,
+  "subset_sha1": "d1a3caa2b7f977e7062b6b0279d39d5fbbb3810a",
+  "head_init_sha1": "cae5083b93dc0567fc531fcc3c50858fdf719606",
+  "frozen_sha1": "b63561d0be9ab9b277c35f19c6f83942d5b4dbb1",
+  "code_sha1": "06fbf6eeea5d5a804db72036103851f645d0b5b0",
+  "setup_seconds": 4.4642088413238525,
+  "train_seconds": 208.57462453842163,
+  "test_seconds": 30.147589206695557,
+  "gpu_util_at_start": "74 %, 16745 MiB\n0 %, 264 MiB\n0 %, 11 MiB\n29 %, 955 MiB",
+  "cudnn_benchmark": true,
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "sklearn": "1.5.2"
+  }
+}

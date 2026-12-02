@@ -1,0 +1,30 @@
+{
+  "command": [
+    "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python",
+    "-u",
+    "fewshot_depth.py",
+    "--dataset",
+    "aircraft",
+    "--k",
+    "10",
+    "--arm",
+    "S16-21",
+    "--batch",
+    "8",
+    "--lr",
+    "0.0004",
+    "--seed",
+    "0",
+    "--epochs",
+    "1",
+    "--val_every",
+    "1",
+    "--head_init",
+    "imprint",
+    "--tag",
+    "r43-smoke"
+  ],
+  "gpu": "GPU-2f0d57c3-d64d-2dd2-07cb-f72246aa81dd, NVIDIA RTX A5500, 24231, 0",
+  "manifest": "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/server-prep/smoke-C-imprint.csv",
+  "started_utc": "2026-12-01T23:35:23.501977+00:00"
+}

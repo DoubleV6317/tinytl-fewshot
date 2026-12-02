@@ -1,0 +1,9 @@
+{
+  "fewshot_depth.py": "390fa7aa86ba09431d2e7a2585ba73d6780a01eef769f3df7c72ccf5d9d217a1",
+  "depth_common.py": "002f8aa7eea2f641b768d0cefe890354dd5c1a39e3e2e43b8aaf209ebd7d2d52",
+  "fewshot_resolution.py": "e2839f52a9ce62f30563f391e41e92dde08989a0ebfde9cafd7f5be3ae0e88fe",
+  "prepare_aircraft.py": "2cb03e40bbdb85b6f5d3e849449928b0331f5e88636caf0fbf65aa3bfbd095c1",
+  "assets.json": "1ee0b099479168fb237c0dbe533997223390b27ab3d41d7daa75f88d8bb4e60e",
+  "tinytl-compat.patch": "0c697157b6b9cdd9553d77573612e7159eb901cd51455502aae39c7bb8246e90",
+  "ofa-compat.patch": "e6101ab82cd429631f1a4ad11bac3828051d47d560902482ef33e9a826aac5b1"
+}

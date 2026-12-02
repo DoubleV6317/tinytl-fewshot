@@ -1,0 +1,147 @@
+{
+  "name": "depth-aircraft-k10-T4-b8-lr4e-4-s7-r43",
+  "dataset": "aircraft",
+  "k": 10,
+  "arm": "T4",
+  "batch": 8,
+  "lr": 0.0004,
+  "seed": 7,
+  "epochs": 50,
+  "val_every": 5,
+  "steps": 6250,
+  "n_train_images": 1000,
+  "tag": "r43",
+  "head_init": "random",
+  "imprint": null,
+  "imprint_sha1": null,
+  "test_top1": 37.413741374137416,
+  "test_top5": 64.35643564356435,
+  "test_loss": 3.37753263043456,
+  "final_val_top1": 39.1,
+  "final_train_top1": 96.8,
+  "val_curve": [
+    [
+      5,
+      26.6,
+      43.1
+    ],
+    [
+      10,
+      31.6,
+      72.6
+    ],
+    [
+      15,
+      35.2,
+      84.4
+    ],
+    [
+      20,
+      37.6,
+      89.4
+    ],
+    [
+      25,
+      36.0,
+      92.9
+    ],
+    [
+      30,
+      38.4,
+      97.2
+    ],
+    [
+      35,
+      38.4,
+      95.5
+    ],
+    [
+      40,
+      38.4,
+      96.1
+    ],
+    [
+      45,
+      39.1,
+      97.4
+    ],
+    [
+      50,
+      39.1,
+      96.8
+    ]
+  ],
+  "loss_curve": [
+    [
+      5,
+      3.589,
+      4.348
+    ],
+    [
+      10,
+      3.389,
+      4.178
+    ],
+    [
+      15,
+      3.316,
+      4.097
+    ],
+    [
+      20,
+      3.336,
+      4.042
+    ],
+    [
+      25,
+      3.345,
+      4.014
+    ],
+    [
+      30,
+      3.332,
+      3.984
+    ],
+    [
+      35,
+      3.347,
+      3.975
+    ],
+    [
+      40,
+      3.35,
+      3.964
+    ],
+    [
+      45,
+      3.348,
+      3.96
+    ],
+    [
+      50,
+      3.351,
+      3.961
+    ]
+  ],
+  "diverged": false,
+  "trainable_params": 1110564,
+  "profiler_MB": 34.568648,
+  "profiler_act_MB": 3.311616,
+  "run_peak_incl_eval_MiB": 476.880859375,
+  "quantized_layers": 89,
+  "quantized_layers_computed": 0,
+  "subset_sha1": "65c339d865d6505763a0377c1d20f71f3085f3ef",
+  "head_init_sha1": "2804ce70145caf0da06b37b5d716364af7ec8cdb",
+  "frozen_sha1": "d42ec08e5b4db89e99b4004aed38d26061e7ab4b",
+  "code_sha1": "06fbf6eeea5d5a804db72036103851f645d0b5b0",
+  "setup_seconds": 5.831103324890137,
+  "train_seconds": 525.4245555400848,
+  "test_seconds": 18.647172451019287,
+  "gpu_util_at_start": "0 %, 11 MiB\n0 %, 264 MiB\n0 %, 11 MiB\n0 %, 11 MiB",
+  "cudnn_benchmark": true,
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "sklearn": "1.5.2"
+  }
+}

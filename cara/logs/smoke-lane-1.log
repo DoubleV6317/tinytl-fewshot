@@ -1,0 +1,2 @@
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset aircraft --k 10 --arm S16-21 --batch 8 --lr 0.0004 --seed 0 --epochs 1 --val_every 1 --head_init imprint --tag r43-smoke
+DONE depth-aircraft-k10-S16-21-b8-lr4e-4-s0-e1-v1-imp-r43-smoke 19.29192919291929

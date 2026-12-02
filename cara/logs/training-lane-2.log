@@ -1,0 +1,20 @@
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 8 --lr 0.0008 --seed 0 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b8-lr8e-4-s0-r43 85.36347373556676
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 1 --lr 0.0003 --seed 0 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b1-lr3e-4-s0-r43 85.73751829565784
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 8 --lr 0.0008 --seed 1 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b8-lr8e-4-s1-r43 85.41226215644821
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 1 --lr 0.0003 --seed 1 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b1-lr3e-4-s1-r43 85.73751829565784
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 8 --lr 0.0008 --seed 2 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b8-lr8e-4-s2-r43 84.02992356480729
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 1 --lr 0.0003 --seed 2 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b1-lr3e-4-s2-r43 85.00569198243616
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 8 --lr 0.0008 --seed 3 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b8-lr8e-4-s3-r43 84.6316474223451
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 1 --lr 0.0003 --seed 3 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b1-lr3e-4-s3-r43 85.02195478939664
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 8 --lr 0.0008 --seed 4 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b8-lr8e-4-s4-r43 84.59912180842413
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_depth.py --dataset flowers102 --k 5 --arm LB --batch 1 --lr 0.0003 --seed 4 --epochs 50 --val_every 5 --head_init random --tag r43
+DONE depth-flowers102-k5-LB-b1-lr3e-4-s4-r43 84.74548707106847

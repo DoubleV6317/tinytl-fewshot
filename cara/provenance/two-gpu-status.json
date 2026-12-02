@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-12-01T23:24:58.447614+00:00",
+  "stage": "complete",
+  "max_gpus": 2,
+  "gpu_a": "GPU-2f0d57c3-d64d-2dd2-07cb-f72246aa81dd",
+  "gpu_b": "GPU-9f389ea7-c4af-5cbf-e9f9-64a774c5919b",
+  "excluded": "Aircraft k10 LB/T3/T4 depth comparison is handled by classmate",
+  "updated_utc": "2026-12-02T01:50:59.487357+00:00",
+  "formal_runs": 30,
+  "smoke_runs": 2
+}

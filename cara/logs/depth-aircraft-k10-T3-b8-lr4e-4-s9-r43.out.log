@@ -1,0 +1,402 @@
+Total: 9471080 	Trainable: 6302736 (data bits 32) 	Frozen: 3168344 (data bits 8)
+Color jitter: torch, resize_scale: 0.22, img_size: 224
+ProxylessNASNets(
+  (first_conv): ConvLayer(
+    (conv): MyConv2d(3, 32, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False, ws_eps=1e-05)
+    (bn): GroupNorm(4, 32, eps=0.001, affine=True)
+    (act): ReLU6(inplace=True)
+  )
+  (blocks): ModuleList(
+    (0): ResidualBlock(
+      (conv): MBConvLayer(
+        (depth_conv): Sequential(
+          (conv): MyConv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=32, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(4, 32, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(32, 16, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(2, 16, eps=0.001, affine=True)
+        )
+      )
+    )
+    (1): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(16, 48, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(6, 48, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(48, 48, kernel_size=(5, 5), stride=(2, 2), padding=(2, 2), groups=48, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(6, 48, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(48, 32, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(4, 32, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(16, 16, kernel_size=(5, 5), stride=(2, 2), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(2, 16, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(16, 32, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(4, 32, eps=0.001, affine=True)
+      )}
+    )
+    (2): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(32, 96, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(12, 96, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(96, 96, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=96, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(12, 96, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(96, 32, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(4, 32, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(32, 32, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(4, 32, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(4, 32, eps=0.001, affine=True)
+      )}
+      (shortcut): IdentityLayer()
+    )
+    (3-4): 2 x ResidualBlock(
+      (conv): ZeroLayer()
+      (shortcut): IdentityLayer()
+    )
+    (5): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(32, 96, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(12, 96, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(96, 96, kernel_size=(7, 7), stride=(2, 2), padding=(3, 3), groups=96, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(12, 96, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(96, 40, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(5, 40, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(32, 32, kernel_size=(5, 5), stride=(2, 2), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(4, 32, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(32, 40, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(5, 40, eps=0.001, affine=True)
+      )}
+    )
+    (6): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(40, 120, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(15, 120, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(120, 120, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=120, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(15, 120, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(120, 40, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(5, 40, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(40, 40, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(5, 40, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(40, 40, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(5, 40, eps=0.001, affine=True)
+      )}
+      (shortcut): IdentityLayer()
+    )
+    (7-8): 2 x ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(40, 120, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(15, 120, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(120, 120, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=120, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(15, 120, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(120, 40, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(5, 40, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(40, 40, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(5, 40, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(40, 40, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(5, 40, eps=0.001, affine=True)
+      )}
+      (shortcut): IdentityLayer()
+    )
+    (9): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(40, 240, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(30, 240, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(240, 240, kernel_size=(7, 7), stride=(2, 2), padding=(3, 3), groups=240, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(30, 240, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(240, 80, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(10, 80, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(40, 40, kernel_size=(5, 5), stride=(2, 2), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(5, 40, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(40, 80, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(10, 80, eps=0.001, affine=True)
+      )}
+    )
+    (10-12): 3 x ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(80, 240, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(30, 240, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(240, 240, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=240, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(30, 240, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(240, 80, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(10, 80, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(80, 80, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(10, 80, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(80, 80, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(10, 80, eps=0.001, affine=True)
+      )}
+      (shortcut): IdentityLayer()
+    )
+    (13): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(80, 480, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(60, 480, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(480, 480, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=480, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(60, 480, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(480, 96, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(12, 96, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(80, 80, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(10, 80, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(80, 96, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(12, 96, eps=0.001, affine=True)
+      )}
+    )
+    (14-16): 3 x ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(96, 288, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(36, 288, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(288, 288, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=288, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(36, 288, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(288, 96, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(12, 96, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(96, 96, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(12, 96, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(96, 96, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(12, 96, eps=0.001, affine=True)
+      )}
+      (shortcut): IdentityLayer()
+    )
+    (17): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(96, 576, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(72, 576, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(576, 576, kernel_size=(7, 7), stride=(2, 2), padding=(3, 3), groups=576, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(72, 576, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(576, 192, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(24, 192, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(96, 96, kernel_size=(5, 5), stride=(2, 2), padding=(2, 2), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(12, 96, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(96, 192, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(24, 192, eps=0.001, affine=True)
+      )}
+    )
+    (18): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(192, 1152, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(144, 1152, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(1152, 1152, kernel_size=(7, 7), stride=(1, 1), padding=(3, 3), groups=1152, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(144, 1152, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(1152, 192, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(24, 192, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(24, 192, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(192, 192, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(24, 192, eps=0.001, affine=True)
+      )}
+      (shortcut): IdentityLayer()
+    )
+    (19-20): 2 x ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(192, 576, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(72, 576, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(576, 576, kernel_size=(7, 7), stride=(1, 1), padding=(3, 3), groups=576, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(72, 576, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(576, 192, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(24, 192, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(24, 192, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(192, 192, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(24, 192, eps=0.001, affine=True)
+      )}
+      (shortcut): IdentityLayer()
+    )
+    (21): ResidualBlock(
+      (conv): {
+       (main branch): MBConvLayer(
+        (inverted_bottleneck): Sequential(
+          (conv): MyConv2d(192, 1152, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(144, 1152, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (depth_conv): Sequential(
+          (conv): MyConv2d(1152, 1152, kernel_size=(7, 7), stride=(1, 1), padding=(3, 3), groups=1152, bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(144, 1152, eps=0.001, affine=True)
+          (act): ReLU6(inplace=True)
+        )
+        (point_linear): Sequential(
+          (conv): MyConv2d(1152, 320, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+          (bn): GroupNorm(40, 320, eps=0.001, affine=True)
+        )
+      ), 
+       (lite residual): Sequential(
+        (pooling): AvgPool2d(kernel_size=2, stride=2, padding=0)
+        (conv1): MyConv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=2, bias=False, ws_eps=1e-05)
+        (bn1): GroupNorm(24, 192, eps=0.001, affine=True)
+        (act): ReLU(inplace=True)
+        (conv2): MyConv2d(192, 320, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+        (final_bn): GroupNorm(40, 320, eps=0.001, affine=True)
+      )}
+    )
+  )
+  (feature_mix_layer): ConvLayer(
+    (conv): MyConv2d(320, 1280, kernel_size=(1, 1), stride=(1, 1), bias=False, ws_eps=1e-05)
+    (bn): GroupNorm(160, 1280, eps=0.001, affine=True)
+    (act): ReLU6(inplace=True)
+  )
+  (global_avg_pool): MyGlobalAvgPool2d(keep_dim=False)
+  (classifier): LinearLayer(
+    (dropout): Dropout(p=0.2, inplace=True)
+    (linear): Linear(in_features=1280, out_features=100, bias=True)
+  )
+)
+Total training params: 1.58M
+Total FLOPs: 394.57M
+Run configs dump to /cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/runs/depth-aircraft-k10-T3-b8-lr4e-4-s9-r43/run.config
+Network configs dump to /cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/runs/depth-aircraft-k10-T3-b8-lr4e-4-s9-r43/net.config
+Color jitter: torch, resize_scale: 0.22, img_size: 224
+RESULT {"name": "depth-aircraft-k10-T3-b8-lr4e-4-s9-r43", "dataset": "aircraft", "k": 10, "arm": "T3", "batch": 8, "lr": 0.0004, "seed": 9, "epochs": 50, "val_every": 5, "steps": 6250, "n_train_images": 1000, "tag": "r43", "head_init": "random", "imprint": null, "imprint_sha1": null, "test_top1": 39.15391539153915, "test_top5": 65.43654365436544, "test_loss": 3.351411410648473, "final_val_top1": 40.3, "final_train_top1": 97.6, "loss_curve": [[5, 3.567, 4.339], [10, 3.36, 4.174], [15, 3.273, 4.086], [20, 3.289, 4.024], [25, 3.319, 4.005], [30, 3.3, 3.98], [35, 3.317, 3.957], [40, 3.337, 3.949], [45, 3.341, 3.945], [50, 3.343, 3.939]], "diverged": false, "trainable_params": 1575684, "profiler_MB": 35.964008, "profiler_act_MB": 3.311616, "run_peak_incl_eval_MiB": 482.41259765625, "quantized_layers": 81, "quantized_layers_computed": 0, "subset_sha1": "634c9495f2c01da4042cc7b1ee1a1214ef847c04", "head_init_sha1": "896831ee49603be8f385b3508477c628cc0574ff", "frozen_sha1": "fc3f518bc1861ee5a668b02f0fd0d331e8210791", "code_sha1": "06fbf6eeea5d5a804db72036103851f645d0b5b0", "setup_seconds": 5.173581838607788, "train_seconds": 569.039381980896, "test_seconds": 20.396673440933228, "gpu_util_at_start": "0 %, 11 MiB\n0 %, 264 MiB\n4 %, 11 MiB\n0 %, 11 MiB", "cudnn_benchmark": true, "versions": {"torch": "2.5.1+cu124", "torchvision": "0.20.1+cu124", "sklearn": "1.5.2"}}

@@ -1,0 +1,14 @@
+{
+  "platform": "Linux-6.8.0-47-generic-x86_64-with-glibc2.35",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "sklearn": "1.5.2",
+  "cuda": "12.4",
+  "cuda_available": true,
+  "gpus": [
+    "NVIDIA RTX A5500",
+    "NVIDIA RTX A5500",
+    "NVIDIA RTX A5500",
+    "NVIDIA RTX A5500"
+  ]
+}

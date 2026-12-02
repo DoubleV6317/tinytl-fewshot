@@ -1,0 +1,10 @@
+/.analysis-venv/
+/.venv/
+/data/
+/fewshot/
+/fewshot_aircraft/
+/cara-local-backup.tar.gz
+__pycache__/
+*.pyc
+!cache/quant8_rs0.pth
+!runs/**/final_trainable.pth
