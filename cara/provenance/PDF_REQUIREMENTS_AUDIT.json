@@ -2,11 +2,11 @@
   "purpose": "project.pdf section 6: Proposed Experiments and Expected Outcomes",
   "completed": [
     "C imprint/random paired study, aircraft k10 and flowers k5, 20 runs",
-    "Flowers k5 LB batch1/batch8 paired recipes, 10 runs"
+    "Flowers k5 LB batch1/batch8 paired recipes, 10 runs",
+    "Aircraft k10 LB/T3/T4 seeds 5-9, 15 paired runs, downloaded and verified"
   ],
   "pending": [
-    "Receive and validate classmate aircraft k10 LB/T3/T4 new-seed results",
-    "Newly initialized versus released pretrained lite residuals at batch 1 and 8; explicit PDF commitment"
+    "Initialization-by-batch 20-run study prepared; not yet completed"
   ],
   "conditional": [
     "Aircraft k5 and Flowers k10 N7 C/T4 comparisons need matched environments for clean method-effect claims; existing C uses torch 2.7.1, T4 2.5.1"

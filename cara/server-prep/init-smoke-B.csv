@@ -1,0 +1,2 @@
+block,dataset,k,arm,batch,lr,seed,epochs,val_every,tag,name,head_init,lite_init
+init2x2,aircraft,5,LB,8,0.0003,0,1,1,r43-init-pretrained-smoke,depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke,random,pretrained

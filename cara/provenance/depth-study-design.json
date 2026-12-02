@@ -1,0 +1,30 @@
+{
+  "recorded_before_launch_utc": "2026-12-02T03:11:39.630015+00:00",
+  "dataset": "aircraft",
+  "k": 10,
+  "arms": [
+    "LB",
+    "T3",
+    "T4"
+  ],
+  "seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "batch": 8,
+  "lr": 0.0004,
+  "epochs": 50,
+  "val_every": 5,
+  "head_init": "random",
+  "evaluation": "final epoch",
+  "primary": "T3 - LB test top1 (pp), noninferiority margin -2 pp",
+  "secondary": "T3 - T4 test top1 (pp)",
+  "statistical_plan": "Report paired two-sided 93% t intervals over five new seeds; exploratory follow-up; no multiplicity correction; no automatic extra seeds.",
+  "cohort": "New r43 seeds 5-9 only; older seed results remain separate.",
+  "gpu_assignment": "All three arms for each seed stay on one GPU; GPU A seeds 5/7/9, GPU B seeds 6/8.",
+  "master_sha256": "f2b395b6d19beee4dae48fde67a93c032b3c96b790e8628b4f17a431b49b4ae9",
+  "existing_completed": []
+}

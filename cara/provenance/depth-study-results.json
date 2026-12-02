@@ -1,0 +1,90 @@
+{
+  "formal_runs": 15,
+  "seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "pairing_checks": "passed",
+  "arms": {
+    "LB": {
+      "test_top1_mean": 38.86588658865887,
+      "test_top1_sd": 1.0762674661756864,
+      "mean_train_minutes": 10.690893369515736
+    },
+    "T3": {
+      "test_top1_mean": 37.995799579957996,
+      "test_top1_sd": 0.8994897488414396,
+      "mean_train_minutes": 9.366362046400706
+    },
+    "T4": {
+      "test_top1_mean": 35.97959795979598,
+      "test_top1_sd": 1.1380197734881765,
+      "mean_train_minutes": 8.724401219685873
+    }
+  },
+  "contrasts": [
+    {
+      "comparison": "T3 - LB",
+      "n": 5,
+      "mean_difference_pp": -0.870087008700871,
+      "paired_t_93pct_interval_pp": [
+        -2.0758979931045034,
+        0.33572397570276147
+      ],
+      "per_seed_difference_pp": [
+        -2.2802280228022767,
+        -1.0801080108010837,
+        0.6900690069006927,
+        -1.260126012601262,
+        -0.42004200420042537
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false,
+      "loss_less_than_2pp_supported": false,
+      "loss_greater_than_2pp_supported": false
+    },
+    {
+      "comparison": "T3 - T4",
+      "n": 5,
+      "mean_difference_pp": 2.0162016201620134,
+      "paired_t_93pct_interval_pp": [
+        1.3779082079508183,
+        2.654495032373209
+      ],
+      "per_seed_difference_pp": [
+        2.0102010201020093,
+        2.1002100210020984,
+        1.0501050105010492,
+        2.3702370237023658,
+        2.550255025502544
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false,
+      "positive_gain_supported": true
+    },
+    {
+      "comparison": "T4 - LB",
+      "n": 5,
+      "mean_difference_pp": -2.8862886288628844,
+      "paired_t_93pct_interval_pp": [
+        -4.533816963238552,
+        -1.2387602944872174
+      ],
+      "per_seed_difference_pp": [
+        -4.290429042904286,
+        -3.180318031803182,
+        -0.3600360036003565,
+        -3.6303630363036277,
+        -2.9702970297029694
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false,
+      "loss_less_than_2pp_supported": false,
+      "loss_greater_than_2pp_supported": false
+    }
+  ],
+  "note": "New r43 cohort only. Do not automatically pool old software/hardware cohorts. No automatic additional seeds."
+}
