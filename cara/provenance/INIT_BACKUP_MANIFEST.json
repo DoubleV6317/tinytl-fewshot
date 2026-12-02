@@ -1,0 +1,1202 @@
+{
+  "exported_utc": "2026-12-02T22:18:56.821776+00:00",
+  "formal_runs": 20,
+  "smoke_runs": 2,
+  "files": [
+    {
+      "path": "fewshot_init.py",
+      "bytes": 15721,
+      "sha256": "ad64b3063896f8ce8a005c61bb0a0da3d8f89a514882702e1f10c8af2b074027"
+    },
+    {
+      "path": "init_common.py",
+      "bytes": 2338,
+      "sha256": "997d33938db943956bc689d3584b20f3b219cf5583b573e4130280ea1cd18741"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke.err.log",
+      "bytes": 145754,
+      "sha256": "718ebd2e22251953e4a627223a4bd44b019a0488a2b322a4485c3662380fe67e"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke.launch.json",
+      "bytes": 634,
+      "sha256": "a3c516a24a78984fdbc25b943e8aa55ece3ff966527803adaf73c4641a2d23ba"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke.out.log",
+      "bytes": 20553,
+      "sha256": "6939f51c4bbc9994cabd0380790c2eaae1383a85cd1a6b4541532ea423b170f7"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained.err.log",
+      "bytes": 5999217,
+      "sha256": "1a5eb421640b5bbe6327a82dd002068962fdc467fc80f6e025d7794da012a01a"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "c0df4a0785078d8fb6edeca9991bbe40756f67002b3adb951154a7bcf2e8cd08"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained.out.log",
+      "bytes": 20719,
+      "sha256": "98e3f5181bba00fcb68e053df2ecfa90337a4c7547dad1eb2fee9a84b65384bc"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit.err.log",
+      "bytes": 6023170,
+      "sha256": "c475d7295cd3a1f995a985840530a983da07c741e903454089bfd589526cc9ad"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "3909a88e930651caa24e229b86a52d2c8b839d25d98844e8e2bcc922319f940d"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit.out.log",
+      "bytes": 20698,
+      "sha256": "805d4d0032658ac4cc73084a0a219aacb623c860e3fedca8767020d7fd690a8a"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained.err.log",
+      "bytes": 6092220,
+      "sha256": "1ed84291703323e63c08d595e2ed1bdaa79eb79d4c78d9663950e8b3bc9978ea"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "60b0c4525bfe226911a99f9c04f0e0112f39911a09801fc4b2f97d334579b37d"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained.out.log",
+      "bytes": 20722,
+      "sha256": "90d30e3405308121a56d97142584b9f77bcb9703ee6ca12830a0031e87416763"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit.err.log",
+      "bytes": 6073580,
+      "sha256": "e0263b5ee7d19f1eca8719bb9e21dac3ebe9e42ebcb2eaee9476dbd52c90a663"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "b3675fc3f3c17ba9f4a1df153b2064882d2d647cb3ac6609f2dfc07b380121f1"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit.out.log",
+      "bytes": 20694,
+      "sha256": "80475f81a5b8e3a2b35c94c70945f36392b7dcb9689ee146f25fc5263decf563"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained.err.log",
+      "bytes": 6010834,
+      "sha256": "7157b3123a15c285aa05c6dcab9f722cc92037fc97dd93772c1a8d902b6687e4"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "c533f801be56c102076f4033c3f1f076eeca4ea025622f2da127cfe5d30d213b"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained.out.log",
+      "bytes": 20717,
+      "sha256": "a2697160419aa1a00963651f68a9e28a9bce0d430d0500e66ea1a738dbdd10f6"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit.err.log",
+      "bytes": 6140880,
+      "sha256": "912dec38f2697bbe19691be00a561a0dd65aa941ada67d961101e788f2c1f31c"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "dec8a354c43b72007ae2825d11a8c9b6572bce9c7be3bca6d989010ad09c5d1b"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit.out.log",
+      "bytes": 20694,
+      "sha256": "f425622415bdb748981745604f4e2ca630972096312118831ca64c5ddcd0865b"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained.err.log",
+      "bytes": 6003351,
+      "sha256": "d193bcdb132fcaa7a37d262017ef9665516891c8bc9dcd360ea4f26e5ba1d6b0"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "399726e8efde037426eaaa661f5f8609cd6e7b782d8a0a47ae3387e5d161bbfe"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained.out.log",
+      "bytes": 20717,
+      "sha256": "ec216b2065301272daaaa15c678b652e62937a1f5980e8a4119d676908172e62"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit.err.log",
+      "bytes": 6251896,
+      "sha256": "ff5f666e3284e4dd549f90dd4bd49b369449518a599d4466e5bbb0b318617d7b"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "018730f15f372aa01a8b7536ada0ce877aff497860d58de88f231f623655d5e6"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit.out.log",
+      "bytes": 20696,
+      "sha256": "3e67803c78ff49c04d864a96545be265fa54c225fcdbb56da99fb623e4ab04c2"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained.err.log",
+      "bytes": 5989509,
+      "sha256": "4b6e010e04d2ff9ef97fb7e6eb1db2e5f3638bce16e048df4db3055f5b2b0dc0"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "49fcf7c5922625c29e64e7139a6867ad049692ccd14f5bd0d47e54bbdd5d1163"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained.out.log",
+      "bytes": 20719,
+      "sha256": "b16bfea9d69f1d8e8cad2f5a72b47e30cdb57320be455918ef1140dcf2d2376a"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit.err.log",
+      "bytes": 6003854,
+      "sha256": "028116678461056eb3de3ff123d8ba332331596af366caf06ce4ca701de6a941"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "c44f0b73e7421d83e96aab66d14e2279b8d781fcd9d2d4de926e00b1ef6430c4"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit.out.log",
+      "bytes": 20694,
+      "sha256": "598233c1b293dea90cc6db7c60f0dfa2e8f6ba83b5a7c4e704362473e02a9d81"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke.err.log",
+      "bytes": 40163,
+      "sha256": "f2abc268a673ef97061e58ee329f1fb506b6de5d4f45df72525e8e8badeef3c4"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke.launch.json",
+      "bytes": 642,
+      "sha256": "5ef02752fb299650ecd5c0b38fc687dbb80a01a6033baedc854d0492a4e18fea"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke.out.log",
+      "bytes": 20569,
+      "sha256": "e7a6fdb394beedcd339cbe710fadec238738c5aa38ac1d503571e4e1718dc0f3"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained.err.log",
+      "bytes": 891128,
+      "sha256": "9d6854c1773de9ee8cac8f340fc2ae2f79bc6ffca1dc934f6db07e60be92ac11"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "90d8dfcb4d55a35b908925eae6f4f503e2aae7bf6e6979fc7a40a12123ab7117"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained.out.log",
+      "bytes": 20709,
+      "sha256": "ac0a61f65f0017c254446d9ec192593665676c588dbfdda030ade3e4972ecf84"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit.err.log",
+      "bytes": 894092,
+      "sha256": "a914d5f8a5c9996cb632be502a922d1e43356fc6473ef4885b6dd68ca47f044c"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "981b1d1c0ade77164ea902d3aeb4ff3058ee1dedb0530801e08da88970288630"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit.out.log",
+      "bytes": 20696,
+      "sha256": "fc092715adf80cad7ff319f9ed32f082e5e7e0922bb687dd2c4605fc3a9ebb25"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained.err.log",
+      "bytes": 896729,
+      "sha256": "f75615f627a136f62278dea0dce02d9c3f7cbec07e4ad7dc48ec4159d33b580c"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "f358871b165392e973b995242f24a4f2c8c7799f838f044a0daea1731fdaa739"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained.out.log",
+      "bytes": 20712,
+      "sha256": "dbab9ca87adc6ed60683a80813576087f239ce520d3921acb9cdb9e9f95ac913"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit.err.log",
+      "bytes": 892522,
+      "sha256": "08e776112a39fa0cb68b432eea4935784afe7d32a42dc8f9a3a831b50fa77472"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "b375bbdbe660dbe30eaa2dc2580f92484a8f309a1e2d9ddc214b513e5a0a9dd4"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit.out.log",
+      "bytes": 20688,
+      "sha256": "db9f8861506cd0661fd76fd45aa3d418b9b5a4a921dd60419f49045782d0289b"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained.err.log",
+      "bytes": 896657,
+      "sha256": "f33af173871628cc4fc40e3e45a57fa0cfc3eed60b4203abde33aee79907b140"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "ffccaa4ad875a404c469d9ddf5a750502a89f0d0d75dd16eaac0cbf75ea73498"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained.out.log",
+      "bytes": 20714,
+      "sha256": "a3163b454c9f22f623b855bc32a6c77db2f53b8a6443ef8f61ac7279fec6e05f"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit.err.log",
+      "bytes": 893345,
+      "sha256": "9ed1b654ed9f2e6c44512f85f6f14d34b672fa825f1e1cda93ad7d87b1fd553d"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "83f332aa49d9768c0718ed53e9622dcddd49003f8b83f76727d9e1a9a985f927"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit.out.log",
+      "bytes": 20693,
+      "sha256": "e441144b74be5d43ecedf26b24aea37e2d444b5f543e0c879d4be68dd7f91ef3"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained.err.log",
+      "bytes": 896409,
+      "sha256": "98a18585ae6e714870c152f30195af1ae38ea7c94519fb6f9e9abc66d3c84011"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "7969cb4923874e42a5fce9c65cf99951621ba799c185e27dadbd239459248ca7"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained.out.log",
+      "bytes": 20716,
+      "sha256": "280b3c9fa19f2a5303f9176d1921791a4a6f1fbaa6d64a72a737ccb0fea5c932"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit.err.log",
+      "bytes": 892596,
+      "sha256": "ac83e8260346e325b4f16c2e1ba443d0c5ce9b6bff705d5f8c685d9fd493e74e"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "8df54caf8d7ef2b9a7b33584120475a58031aefb6b1e7db52562894031f5b6ac"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit.out.log",
+      "bytes": 20686,
+      "sha256": "2ee265e5e5d060436ca955e0c5a02305f0945b772461b79b977809947c6fec15"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained.err.log",
+      "bytes": 895986,
+      "sha256": "fac7552b48721927d4147ce34c16b249bd4a7cc0b9ebc5ecb4f8920c173dc535"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained.launch.json",
+      "bytes": 636,
+      "sha256": "0cbe51e889bbe3ffa3122b0cd97458763e88a4b1d0d7c72078a34d2a5a782cfb"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained.out.log",
+      "bytes": 20715,
+      "sha256": "4fa6b8d5076183da73c8ea6a93a240f3de39305ef2f6c91f3267ea3079280d43"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit.err.log",
+      "bytes": 892414,
+      "sha256": "71ad01818a03cf6cf37013df7764924edff4e5498adf8f49fa385cb8ac81b410"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit.launch.json",
+      "bytes": 628,
+      "sha256": "1804b9e43d624b5edce3f8f1ec0b009caa4993b96d7dc6372475925627dd47f8"
+    },
+    {
+      "path": "logs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit.out.log",
+      "bytes": 20692,
+      "sha256": "bc7986cc6f831a0fa636926a78d2e10546154112f98f80ef1b9b400e441c32f6"
+    },
+    {
+      "path": "logs/init-study-controller.log",
+      "bytes": 5778,
+      "sha256": "3617021f74af525f919c448775af4552969634de17b17cb3dfe6f32027086116"
+    },
+    {
+      "path": "logs/init-study-formal-lane-1.log",
+      "bytes": 3990,
+      "sha256": "fceebfc6abcafd90b58e0408ce522485737b39fdf89ef05740226ee3e1c1a390"
+    },
+    {
+      "path": "logs/init-study-formal-lane-2.log",
+      "bytes": 2661,
+      "sha256": "cb203fd85c72054bb4160acc0ecab0bc59cc65b0554fedcce4967a5d92c11b80"
+    },
+    {
+      "path": "logs/init-study-smoke-lane-1.log",
+      "bytes": 344,
+      "sha256": "dcf8e936ad2ed101f68a68a7823bdbe889e1a1abc3680f48da0b40b0187dc069"
+    },
+    {
+      "path": "logs/init-study-smoke-lane-2.log",
+      "bytes": 354,
+      "sha256": "94ec0f7d2b7a6b24e86b6d9edeb8964b7c89b5b70b3a6a07f62a6a544ca2aac2"
+    },
+    {
+      "path": "provenance/init-study-cpu-checks.json",
+      "bytes": 1154,
+      "sha256": "88851632a2e7be327b30ace128e714c494de8738fa71162a9206761a94fe3578"
+    },
+    {
+      "path": "provenance/init-study-design.json",
+      "bytes": 1160,
+      "sha256": "f030a1901aa1fe64877b6a6917683e9d74bf9315e1df59c7727526aa65923b5e"
+    },
+    {
+      "path": "provenance/init-study-results.json",
+      "bytes": 3288,
+      "sha256": "f6eecad16e826dca6ca2c20fae26d4ee8a6debce398e6b601265e086f325583d"
+    },
+    {
+      "path": "provenance/init-study-status.json",
+      "bytes": 337,
+      "sha256": "c882d4773b3bb605adab5b3c6854dd9ab6840aa51fb3f33e3d53df8b0bdaf41c"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "5b75600356e2855648648bf3afbb2c03812fa2a763ce33a39eb094ccb4eb7472"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke/logs/train_console.txt",
+      "bytes": 106,
+      "sha256": "5bd2d07aa81803150847a3be28d1aa885ccea2d23ed3b766669d11765325978c"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke/logs/valid_console.txt",
+      "bytes": 96,
+      "sha256": "b885bd9b9b15e9c3e742246fc3b33f8a06547d84f2373505e42b82e3ee89bc9a"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke/result.json",
+      "bytes": 1938,
+      "sha256": "4bd6c365bd653db804a5f73fe854bbbee43745a6c1f41b35a082c39a4f6cb79a"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke/run.config",
+      "bytes": 637,
+      "sha256": "b2556c3b3695587393fc3bd56fcb8d3ea3a2e0ad589e2da380f5338e89f0175d"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "aa99a907480569588dbe58367ebb9ddf657195c5d1f90f1c601d67dea3deffa2"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "0cbab136083608b921db4c5aefbbdf22f7083733c2dedd8eac272c22a8b96e75"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "8310bc7c1b581d4dbdb4c2f2c433629e5a0056f3727b4fe518ed454b611ba9ad"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained/result.json",
+      "bytes": 2787,
+      "sha256": "3832fed920d0c8a99a7efce8e9e6d6bcc3ea8aba046ce902845b288eae7d3b26"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "3391c559b3be5901fe4284b272af40cc3954c7554b6f52bd0bdc6cde58576271"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "ec796c3107c8d7cba3a2cfd9a92098cc10ff8427b5772ebbe473b101cef6c694"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "a7b4db0573abc0242848205684f5141f98c401d32b2f482cbf6a11da6695f2a5"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit/result.json",
+      "bytes": 2774,
+      "sha256": "c5aeff4392ab99e938d31efc52b3ee63f05a0f413f6b8acfd30822a309496b0e"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s0-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "86b8966f890f43d9ce986c14ada818437490319345601daccdc4505147389573"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "2f73f66234f6bfaf4679d231d05e90d546dcb415326edc4b6d719a3ce2041965"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "b75590146a45b0db64fb579166353b92bf8ee50af73b0952c45575d5d5d5d0ee"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained/result.json",
+      "bytes": 2791,
+      "sha256": "b4f5b27201d3cb308b692dd9b632fac56e51a03958b4253e304f1ca3722b393c"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "1e7658ad3d65ac5bea01bc8a28291d9cb7edd3ba7bdab44702606ee50cc555cd"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "5fcf080776084e8fbb2480f518edf7d424926322d5979e5c0fcc692d59f5d2c3"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "abf2da1522bfe65053415779a27cfe7d15b6a4aaf559b1f95d4459d72963f3aa"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit/result.json",
+      "bytes": 2770,
+      "sha256": "7da19f30d8cea33a30e04d66e7d159720c749e8ee904bcf0a92513fe369c5b35"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "6a077eae1c37797c979e75ed4fbfa1117f2aa7e52ae1bb98927888b7e85fb338"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "f3fdbe67ea25f4c289a4608ea7c6c4b97ef437524c359e3737adcf7fe32dd111"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "f0113500ebc5cc2d99d4e34c7420b20ef57d45d8582632d40c6462a02cee0778"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained/result.json",
+      "bytes": 2786,
+      "sha256": "8c3ece8fb9f871ac6ebca62a7c02e3a9682b67a0b29760e52bfc2478f0aece44"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "7d0fea37449734bb1dd0b684424b11b96c478ef7caa0c1042e66f8427c1a4db1"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "84c44e69631aaf56eb1e454c1df22470fafabaa74a0b16218bcc4bb0508b875f"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "3c000d7e58e5ee85378f35ade5cf26958a6e34bc7db3a042c85d4142747d1dc0"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit/result.json",
+      "bytes": 2770,
+      "sha256": "54807a8da5d9a58dd695e4fd32bb22231adcde3e37427b168da35fc1255ed3c7"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s2-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "140531bcbc0efa19b961a7474183bfe0fcc3aed60ed0804c4d86e53afbe5f492"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "55731312dce80211a2dcbd7e5ddf0754a32e290e7fc9a7df5d9f0135994c67aa"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "967e979f0aa90331ded1e73d262b1b192c858e46af43739faa95970029250353"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained/result.json",
+      "bytes": 2786,
+      "sha256": "cad190fac6b6dba554f801291e5d285da4c070ca6801342dd4efe9db8f9cbb1d"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "51681777cf08d4c9cd5fa74e9bc7b8ded22f7ababb649734d891d4ee523cd911"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "044fe009495a047016b1f53c165c2bc6de3f22a3c4ec8d51c4104750212cc759"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "38b0df1fddbde45f6c4fa0fd7e3329c0badcad0fcb5818fe8052c5c33be66868"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit/result.json",
+      "bytes": 2772,
+      "sha256": "787e1593980abcdf49167ea266ce13a652bee3cbbed5b1f35116c24045497c00"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "82a7c76784da11fa3a1e938cad07fc79bfde5f92cba222603c66efa9722a8186"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1130,
+      "sha256": "4b50191529f9c6226847fe972990c880eab49e4b23b84c1bef5ea092772dd0b6"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1030,
+      "sha256": "43b243edc22886d74c17f3ef81732264852f59ad5130675fd103a7ef949e3fce"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained/result.json",
+      "bytes": 2789,
+      "sha256": "65a88170dde0448455926f9f0f1de36026c8e88bd7eb0533eabcc01395885493"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "48dec65064af85d7b30a45ca9ed7c86b4ad2bb1562fa90d9e6e79e11d5fbb2f2"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "748eb164a2e271b84f099c43cc2164986ecc040dde3ca79e04936e94324d6102"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "c56cb257ae6c97cd787093d894ac45f74fcf536924be36c1331cfcc2c8d26ce0"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit/result.json",
+      "bytes": 2770,
+      "sha256": "19957642d588356928920a784944a72a97051724d2a60afda4c59907d926d9a3"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b1-lr3e-4-s4-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "be594501ede8c0e12789677d3c11f0e30d8ce74f8ccda898e53080a055029095"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "e1174bfa23bef99e815c1f13c9f91686ea0236fc56490ad26dcd1051009ed1f0"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke/logs/train_console.txt",
+      "bytes": 106,
+      "sha256": "32659fe65ea347136590b393111829688245c78657f5946b0f0dd54a54e18281"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke/logs/valid_console.txt",
+      "bytes": 96,
+      "sha256": "f49bbc45f88d06a5c481194d0f20ec46f10bf39922b9f4147f0e317bab6b0d63"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke/result.json",
+      "bytes": 1946,
+      "sha256": "61416509ce8139b0bc247e34aafd088fb2b4a842232e4e40a3860a29af0f61b6"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke/run.config",
+      "bytes": 637,
+      "sha256": "db01941840faf72bdd04eb9de8c5e9f9356825e448aa277cd4cfe24b0a0b1492"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "698094e9d857e71096adea1e35e961a62a3f741a5d0f01167d98370874c6132e"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "c71dbeeeb4ba7105ada2876bfe7619c92d8f1e77069acd840cf3964bbede7f46"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "06171a73d8cf5b2dbd2faa2cfa89b38f9ea21dc24e70223b17c6001d83754a4f"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained/result.json",
+      "bytes": 2778,
+      "sha256": "d08afe5bd6134f15b8b5158622fad7f1177e8af93a3387d2ac4d6c38429dfbf9"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "59e3d54098ffa1211c73b29edfebf02844a6ad64af1c23a7b679c9526b956d86"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "d382fdd0e8c6ccbfc4556fb22bb289aec37027943f10398b809ca5ba65e54f2f"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "a50d7f53eca263da1fd316172634843d41a7695be5f2cc7fdb2875721acafae8"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit/result.json",
+      "bytes": 2772,
+      "sha256": "7c40cec931c6ef990bb23774a52d0868fd996d148c9f07bcb3fac774b1e86eb7"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s0-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "ea8e6fc81b458f689c86fd25260751308e9da2235b69fd75407f2cdb18bd40dc"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "20fffe25a62958b19224aaddf5aecfc7a791a9a6bf9f2950fc043f668e11cdcc"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "469067d395b72955842b05a6c290b1679a33eab7af3e642f542155df91bc9899"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained/result.json",
+      "bytes": 2781,
+      "sha256": "6aafc0d1e4962530a0f22636ec1cbf126ba12f24f167ba735397386e06de4b04"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "3d9deb07720c09fcf541cd37d59d72a2451d5f0d6146b5496a89d96e71546792"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "a3274d878cf7304153b4832d1d9abcf6a47b1c26ae2bff12c599f0144f2e3d03"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "0a914c1a62631f5415c80958b1374355762b6b22625c1d72b3ffb8d86fd81e1e"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit/result.json",
+      "bytes": 2764,
+      "sha256": "443333794a057dd104133bf7a996496b4d269550af559edfde97040f967223a3"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "8e9baa13059881e50926c16d0eaeee6155cf73a7b5e5096bd62f303660b4b163"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "c0909759289ba0727a2f6499ddb39aedf746fcd6083afe92be7792788a222670"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "0d9184cbc3972429262ee56bb4d084f8365d623d82eb18a5bbd9e2afb4490a57"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained/result.json",
+      "bytes": 2783,
+      "sha256": "b4be3f3ea92ba7f5535acd808987723fbdb215abb37503e40bf0b4937f7484e1"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "b118f6a62de208a436b2c4ca13dc457f9c88c887ad686d517bbfb98c078ea99f"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1122,
+      "sha256": "04459d12b5728790b63e2bd0b78a4729114e96843db56c1f6beb9d0ab43ea79f"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1022,
+      "sha256": "8d012e9abe029052f4deafbf5f909626c1802ad0fdf20c8517feddd278ec8e22"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit/result.json",
+      "bytes": 2767,
+      "sha256": "794667f2baa401254031cd5456e60b2a5c0f54a956eb88f1d406ab13f92063b4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s2-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "a83deb997e77327543d3fd7c8360d45e13784e4eb987a789b969f71c5c8eaaa4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "cff841f3f9152707f8ef42d481079389e4908436fddc5e9db3ec39ae7f420b14"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "d17eb1db2290dd330181ba478761ca441ee48f0abd32be724a6b26357163261e"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained/result.json",
+      "bytes": 2785,
+      "sha256": "aef4d4579f64ac1db953f0a05e77c2054c89617137d02e6367516d3e9b673cbb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "dd2e294b24b421265a9c19d0f3a9c9a76ce4c99344a221fb5ff49002d3ad863d"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1126,
+      "sha256": "9736dc10a0032227002214869eb231bbf6bd6fb8317ddeda38445c600d1df1b9"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1026,
+      "sha256": "ce1bd9370a0ea3cd446c382e553e30069c0d3e163fc015d243b44507a12d35d0"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit/result.json",
+      "bytes": 2762,
+      "sha256": "963c70189c1a384220aa300e263641f97bda29a4d86a9931cfc1cd810ac396df"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "9b73654be28bff54422069a632cc256e5f418920a869e89fe550f26a7fafc179"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained/logs/train_console.txt",
+      "bytes": 1129,
+      "sha256": "453cd966b8d7f06579a34c4fb067973ebaefd5060af4bd8da974b3614175ab8a"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained/logs/valid_console.txt",
+      "bytes": 1029,
+      "sha256": "a7694e39ab5817718c8094bb20c74b095f49942bd697edb486c87bd30bf80883"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained/result.json",
+      "bytes": 2784,
+      "sha256": "e15eb2152cc060368a0dbed8b93389237fecf2d8e4212ca48e4beaaf96a42fb9"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-pretrained/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit/final_trainable.pth",
+      "bytes": 7889926,
+      "sha256": "7bf16e0e8b5733884c1ea78739e00756dd1688e7b1d67e666ee9ebabc70077ef"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit/logs/train_console.txt",
+      "bytes": 1125,
+      "sha256": "4c7b9c84d7d8a796006891d325616fc62fde76b3e7a901ea5b213194ba2dd890"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit/logs/valid_console.txt",
+      "bytes": 1025,
+      "sha256": "30e38c22be93a59759f880a55ed29b2569127ebf1714544bbeec61ded270040d"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit/net.config",
+      "bytes": 25219,
+      "sha256": "ada3fd3ceaea89b6553b9c01a72b945118d788632d01ffab4e230c70a1b147a4"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit/net_info.txt",
+      "bytes": 20872,
+      "sha256": "f3164c8bb1f7a2faaee67ce2ac3772b6b12099c08d57eb3d4f33706aeeaa1edb"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit/result.json",
+      "bytes": 2767,
+      "sha256": "637d894848990b3bdf52a44f5664b7dea28117d7bb02f46566be12f91a22f931"
+    },
+    {
+      "path": "runs/depth-aircraft-k5-LB-b8-lr3e-4-s4-r43-init-reinit/run.config",
+      "bytes": 638,
+      "sha256": "89f3ee2b15ddab6218bc81398dace9354f8ba501a2cbb86bd623fcb9d9446cae"
+    },
+    {
+      "path": "server-prep/analyze_init_study.py",
+      "bytes": 3249,
+      "sha256": "0851205e58a44cb047fbe2526e41379dbded36323fa7434f143d5fa33ef5a50a"
+    },
+    {
+      "path": "server-prep/init-lane-A.csv",
+      "bytes": 1568,
+      "sha256": "5dd241c8c0c90869ccdc70f9117682e74c1afc78f865f55a18dd359b3b8b8264"
+    },
+    {
+      "path": "server-prep/init-lane-B.csv",
+      "bytes": 1072,
+      "sha256": "3ff1d64a5b543deb4f68718db66f67d41e33de05fdb46f2742394dfeb47ee0a9"
+    },
+    {
+      "path": "server-prep/init-smoke-A.csv",
+      "bytes": 215,
+      "sha256": "2384235b6bd9e9868ed912314a6c114b19d51f5346b8c19361a07a5c4861dfb9"
+    },
+    {
+      "path": "server-prep/init-smoke-B.csv",
+      "bytes": 227,
+      "sha256": "088cae9450643219cc0b696cfb901887f34c63eb54a5bece6898dd88b11a6f6f"
+    },
+    {
+      "path": "server-prep/init-study.csv",
+      "bytes": 2560,
+      "sha256": "af36f1b839482070e282c177b55824b5107d0a3da2f3f2dd763af009e002e4ee"
+    },
+    {
+      "path": "server-prep/launch_init_study.py",
+      "bytes": 5805,
+      "sha256": "84f798e698b2c3ecf5c8fd2387ce83f659ac64aa2ed07fa5c7a7d6a9f436ae81"
+    },
+    {
+      "path": "server-prep/run_init_manifest.py",
+      "bytes": 3308,
+      "sha256": "546ed2495d9fa8a55ed02422400780045c3ce044e22c10e5bd4d3933d64008f4"
+    }
+  ]
+}

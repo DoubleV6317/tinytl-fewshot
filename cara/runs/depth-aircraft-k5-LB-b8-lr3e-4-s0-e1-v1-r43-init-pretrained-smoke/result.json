@@ -1,0 +1,69 @@
+{
+  "name": "depth-aircraft-k5-LB-b8-lr3e-4-s0-e1-v1-r43-init-pretrained-smoke",
+  "dataset": "aircraft",
+  "k": 5,
+  "arm": "LB",
+  "batch": 8,
+  "lr": 0.0003,
+  "seed": 0,
+  "epochs": 1,
+  "val_every": 1,
+  "steps": 63,
+  "n_train_images": 500,
+  "tag": "r43-init-pretrained-smoke",
+  "head_init": "random",
+  "imprint": null,
+  "imprint_sha1": null,
+  "lite_init": "pretrained",
+  "lite_init_record": {
+    "mode": "pretrained",
+    "reset_seed": null,
+    "lite_module_count": 19,
+    "lite_init_sha1": "6f73d86a8b8ef1f19b835a7b9e94ab1affe4703a",
+    "backbone_init_sha1": "a7065e2e7f10c78ba0d6f504f8bc7adfba0db683",
+    "head_init_sha1": "01fe011ea574e27d9e239c0a40f3b566c0512f22",
+    "official_reset": "init_models(lite_residual); final_bn.weight.zero_()",
+    "global_cpu_rng_preserved": true
+  },
+  "backbone_frozen_sha1": "e782e8671709d15c3117d50c1d77f619008096bc",
+  "test_top1": 2.16021602160216,
+  "test_top5": 8.88088808880888,
+  "test_loss": 4.5716221896943265,
+  "final_val_top1": 1.9,
+  "final_train_top1": 0.6,
+  "val_curve": [
+    [
+      1,
+      1.9,
+      0.6
+    ]
+  ],
+  "loss_curve": [
+    [
+      1,
+      4.568,
+      4.646
+    ]
+  ],
+  "diverged": false,
+  "trainable_params": 1959748,
+  "profiler_MB": 37.1162,
+  "profiler_act_MB": 3.311616,
+  "run_peak_incl_eval_MiB": 686.40771484375,
+  "quantized_layers": 61,
+  "quantized_layers_computed": 0,
+  "subset_sha1": "2d88f61385c1d9cded27ae248ca74742ff167300",
+  "head_init_sha1": "01fe011ea574e27d9e239c0a40f3b566c0512f22",
+  "frozen_sha1": "a7f079f00b0be7dbe339071146b686d416175e64",
+  "code_sha1": "6dfa4773e279b9cfc6c5529a0e6400d65d7d2146",
+  "setup_seconds": 10.09884762763977,
+  "train_seconds": 34.20436215400696,
+  "test_seconds": 67.89886927604675,
+  "gpu_util_at_start": "0 %, 11 MiB\n0 %, 264 MiB\n0 %, 11 MiB\n0 %, 11 MiB",
+  "cudnn_benchmark": true,
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "sklearn": "1.5.2"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "name": "depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit",
+  "dataset": "aircraft",
+  "k": 5,
+  "arm": "LB",
+  "batch": 1,
+  "lr": 0.0003,
+  "seed": 3,
+  "epochs": 50,
+  "val_every": 5,
+  "steps": 25000,
+  "n_train_images": 500,
+  "tag": "r43-init-reinit",
+  "head_init": "random",
+  "imprint": null,
+  "imprint_sha1": null,
+  "lite_init": "reinit",
+  "lite_init_record": {
+    "mode": "reinit",
+    "reset_seed": 170003,
+    "lite_module_count": 19,
+    "lite_init_sha1": "f87d694e6666638f1bf711be3765a0e375caca4a",
+    "backbone_init_sha1": "a7065e2e7f10c78ba0d6f504f8bc7adfba0db683",
+    "head_init_sha1": "ca3eef6b6532945f127b59287c38a95c09311f9a",
+    "official_reset": "init_models(lite_residual); final_bn.weight.zero_()",
+    "global_cpu_rng_preserved": true
+  },
+  "backbone_frozen_sha1": "e782e8671709d15c3117d50c1d77f619008096bc",
+  "test_top1": 21.032103210321033,
+  "test_top5": 42.484248424842484,
+  "test_loss": 3.833384865581399,
+  "final_val_top1": 20.3,
+  "final_train_top1": 89.6,
+  "val_curve": [
+    [
+      5,
+      8.2,
+      16.2
+    ],
+    [
+      10,
+      12.5,
+      41.0
+    ],
+    [
+      15,
+      14.6,
+      56.8
+    ],
+    [
+      20,
+      18.1,
+      72.2
+    ],
+    [
+      25,
+      17.0,
+      78.4
+    ],
+    [
+      30,
+      19.6,
+      84.2
+    ],
+    [
+      35,
+      19.6,
+      88.2
+    ],
+    [
+      40,
+      20.6,
+      90.4
+    ],
+    [
+      45,
+      20.8,
+      90.0
+    ],
+    [
+      50,
+      20.3,
+      89.6
+    ]
+  ],
+  "loss_curve": [
+    [
+      5,
+      4.261,
+      4.502
+    ],
+    [
+      10,
+      4.069,
+      4.368
+    ],
+    [
+      15,
+      3.988,
+      4.282
+    ],
+    [
+      20,
+      3.897,
+      4.214
+    ],
+    [
+      25,
+      3.89,
+      4.163
+    ],
+    [
+      30,
+      3.866,
+      4.131
+    ],
+    [
+      35,
+      3.862,
+      4.11
+    ],
+    [
+      40,
+      3.837,
+      4.088
+    ],
+    [
+      45,
+      3.84,
+      4.083
+    ],
+    [
+      50,
+      3.841,
+      4.079
+    ]
+  ],
+  "diverged": false,
+  "trainable_params": 1959748,
+  "profiler_MB": 13.934888,
+  "profiler_act_MB": 3.311616,
+  "run_peak_incl_eval_MiB": 486.6630859375,
+  "quantized_layers": 61,
+  "quantized_layers_computed": 0,
+  "subset_sha1": "c9db53699a24151bf54ca1154bf7ef3aac1996e6",
+  "head_init_sha1": "ca3eef6b6532945f127b59287c38a95c09311f9a",
+  "frozen_sha1": "a7f079f00b0be7dbe339071146b686d416175e64",
+  "code_sha1": "6dfa4773e279b9cfc6c5529a0e6400d65d7d2146",
+  "setup_seconds": 5.128897190093994,
+  "train_seconds": 1291.9015438556671,
+  "test_seconds": 17.034931659698486,
+  "gpu_util_at_start": "0 %, 11 MiB\n0 %, 264 MiB\n0 %, 1559 MiB\n0 %, 11 MiB",
+  "cudnn_benchmark": true,
+  "versions": {
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "sklearn": "1.5.2"
+  }
+}

@@ -1,0 +1,2 @@
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 1 --lr 0.0003 --seed 0 --epochs 1 --val_every 1 --head_init random --tag r43-init-reinit-smoke --lite_init reinit
+DONE depth-aircraft-k5-LB-b1-lr3e-4-s0-e1-v1-r43-init-reinit-smoke 2.6102610261026102

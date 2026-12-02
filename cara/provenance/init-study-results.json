@@ -1,0 +1,119 @@
+{
+  "formal_runs": 20,
+  "pairing_checks": "passed",
+  "groups": {
+    "pretrained-b1": {
+      "test_top1_mean": 24.980498049804982,
+      "test_top1_sd": 2.5784781642362593,
+      "mean_train_minutes": 20.863465997378032
+    },
+    "pretrained-b8": {
+      "test_top1_mean": 25.43054305430543,
+      "test_top1_sd": 0.5991592399095882,
+      "mean_train_minutes": 5.674251831372579
+    },
+    "reinit-b1": {
+      "test_top1_mean": 19.285928592859285,
+      "test_top1_sd": 1.2858307258723887,
+      "mean_train_minutes": 21.015362838109333
+    },
+    "reinit-b8": {
+      "test_top1_mean": 16.813681368136812,
+      "test_top1_sd": 0.9728099826733296,
+      "mean_train_minutes": 5.513014567693075
+    }
+  },
+  "contrasts": [
+    {
+      "comparison": "pretrained: b1 - b8",
+      "n": 5,
+      "mean_difference_pp": -0.45004500450044843,
+      "paired_t_93pct_interval_pp": [
+        -3.1592772343363418,
+        2.2591872253354452
+      ],
+      "per_seed_difference_pp": [
+        -4.710471047104708,
+        1.2901290129012928,
+        -0.30003000300029825,
+        0.3300330033003327,
+        1.1401140114011383
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "comparison": "reinit: b1 - b8",
+      "n": 5,
+      "mean_difference_pp": 2.472247224722473,
+      "paired_t_93pct_interval_pp": [
+        1.8117151467372457,
+        3.1327793027077
+      ],
+      "per_seed_difference_pp": [
+        2.070207020702071,
+        3.2403240324032403,
+        1.7701770177017693,
+        2.910291029102911,
+        2.370237023702373
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "comparison": "interaction: (reinit b1 - b8) - (pretrained b1 - b8)",
+      "n": 5,
+      "mean_difference_pp": 2.922292229222921,
+      "paired_t_93pct_interval_pp": [
+        0.4948950239967358,
+        5.349689434449107
+      ],
+      "per_seed_difference_pp": [
+        6.780678067806779,
+        1.9501950195019475,
+        2.0702070207020675,
+        2.5802580258025785,
+        1.2301230123012346
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "comparison": "b1: reinit - pretrained",
+      "n": 5,
+      "mean_difference_pp": -5.694569456945695,
+      "paired_t_93pct_interval_pp": [
+        -8.51537265711704,
+        -2.873766256774351
+      ],
+      "per_seed_difference_pp": [
+        -1.230123012301231,
+        -7.080708070807081,
+        -7.3807380738073824,
+        -5.790579057905791,
+        -6.990699069906988
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "comparison": "b8: reinit - pretrained",
+      "n": 5,
+      "mean_difference_pp": -8.616861686168615,
+      "paired_t_93pct_interval_pp": [
+        -9.278543516247623,
+        -7.955179856089607
+      ],
+      "per_seed_difference_pp": [
+        -8.01080108010801,
+        -9.030903090309028,
+        -9.45094509450945,
+        -8.37083708370837,
+        -8.220822082208223
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    }
+  ],
+  "note": "Same LR 3e-4 and 50 epochs in all four groups. Batch changes optimizer-step count; the interaction describes this fixed-epoch protocol. No pooling with previous different-LR cohorts."
+}

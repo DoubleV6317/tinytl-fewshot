@@ -1,0 +1,144 @@
+2026-12-02T16:38:51.960322+00:00 preflight {}
+2026-12-02T16:39:46.297335+00:00 validating_initializer_and_data {}
+CPU initialization check pretrained 61 0 {'mode': 'pretrained', 'reset_seed': None, 'lite_module_count': 19, 'lite_init_sha1': '6f73d86a8b8ef1f19b835a7b9e94ab1affe4703a', 'backbone_init_sha1': 'a7065e2e7f10c78ba0d6f504f8bc7adfba0db683', 'head_init_sha1': '01fe011ea574e27d9e239c0a40f3b566c0512f22', 'official_reset': 'init_models(lite_residual); final_bn.weight.zero_()', 'global_cpu_rng_preserved': True}
+CPU initialization check reinit 61 0 {'mode': 'reinit', 'reset_seed': 170000, 'lite_module_count': 19, 'lite_init_sha1': 'b1cb33dc10efa404b79eac0d55099a159fbad7f9', 'backbone_init_sha1': 'a7065e2e7f10c78ba0d6f504f8bc7adfba0db683', 'head_init_sha1': '01fe011ea574e27d9e239c0a40f3b566c0512f22', 'official_reset': 'init_models(lite_residual); final_bn.weight.zero_()', 'global_cpu_rng_preserved': True}
+2026-12-02T16:40:01.946816+00:00 smoke_tests {}
+2026-12-02T16:42:01.958188+00:00 training {'completed': 0, 'remaining': 20}
+2026-12-02T16:48:11.989959+00:00 training {'completed': 1, 'remaining': 19}
+2026-12-02T16:48:21.992625+00:00 training {'completed': 2, 'remaining': 18}
+2026-12-02T17:09:32.110448+00:00 training {'completed': 3, 'remaining': 17}
+2026-12-02T17:09:42.113363+00:00 training {'completed': 4, 'remaining': 16}
+2026-12-02T17:15:32.147791+00:00 training {'completed': 6, 'remaining': 14}
+2026-12-02T17:36:52.303546+00:00 training {'completed': 7, 'remaining': 13}
+2026-12-02T17:37:02.306207+00:00 training {'completed': 8, 'remaining': 12}
+2026-12-02T17:42:52.480480+00:00 training {'completed': 9, 'remaining': 11}
+2026-12-02T17:43:12.485621+00:00 training {'completed': 10, 'remaining': 10}
+2026-12-02T18:04:12.700713+00:00 training {'completed': 11, 'remaining': 9}
+2026-12-02T18:04:22.704468+00:00 training {'completed': 12, 'remaining': 8}
+2026-12-02T18:10:12.759811+00:00 training {'completed': 13, 'remaining': 7}
+2026-12-02T18:10:22.762932+00:00 training {'completed': 14, 'remaining': 6}
+2026-12-02T18:31:52.995453+00:00 training {'completed': 15, 'remaining': 5}
+2026-12-02T18:32:02.999664+00:00 training {'completed': 16, 'remaining': 4}
+2026-12-02T18:37:43.071091+00:00 training {'completed': 17, 'remaining': 3}
+2026-12-02T18:58:43.355696+00:00 training {'completed': 18, 'remaining': 2}
+2026-12-02T19:04:33.429257+00:00 training {'completed': 19, 'remaining': 1}
+{
+  "formal_runs": 20,
+  "pairing_checks": "passed",
+  "groups": {
+    "pretrained-b1": {
+      "test_top1_mean": 24.980498049804982,
+      "test_top1_sd": 2.5784781642362593,
+      "mean_train_minutes": 20.863465997378032
+    },
+    "pretrained-b8": {
+      "test_top1_mean": 25.43054305430543,
+      "test_top1_sd": 0.5991592399095882,
+      "mean_train_minutes": 5.674251831372579
+    },
+    "reinit-b1": {
+      "test_top1_mean": 19.285928592859285,
+      "test_top1_sd": 1.2858307258723887,
+      "mean_train_minutes": 21.015362838109333
+    },
+    "reinit-b8": {
+      "test_top1_mean": 16.813681368136812,
+      "test_top1_sd": 0.9728099826733296,
+      "mean_train_minutes": 5.513014567693075
+    }
+  },
+  "contrasts": [
+    {
+      "comparison": "pretrained: b1 - b8",
+      "n": 5,
+      "mean_difference_pp": -0.45004500450044843,
+      "paired_t_93pct_interval_pp": [
+        -3.1592772343363418,
+        2.2591872253354452
+      ],
+      "per_seed_difference_pp": [
+        -4.710471047104708,
+        1.2901290129012928,
+        -0.30003000300029825,
+        0.3300330033003327,
+        1.1401140114011383
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "comparison": "reinit: b1 - b8",
+      "n": 5,
+      "mean_difference_pp": 2.472247224722473,
+      "paired_t_93pct_interval_pp": [
+        1.8117151467372457,
+        3.1327793027077
+      ],
+      "per_seed_difference_pp": [
+        2.070207020702071,
+        3.2403240324032403,
+        1.7701770177017693,
+        2.910291029102911,
+        2.370237023702373
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "comparison": "interaction: (reinit b1 - b8) - (pretrained b1 - b8)",
+      "n": 5,
+      "mean_difference_pp": 2.922292229222921,
+      "paired_t_93pct_interval_pp": [
+        0.4948950239967358,
+        5.349689434449107
+      ],
+      "per_seed_difference_pp": [
+        6.780678067806779,
+        1.9501950195019475,
+        2.0702070207020675,
+        2.5802580258025785,
+        1.2301230123012346
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "comparison": "b1: reinit - pretrained",
+      "n": 5,
+      "mean_difference_pp": -5.694569456945695,
+      "paired_t_93pct_interval_pp": [
+        -8.51537265711704,
+        -2.873766256774351
+      ],
+      "per_seed_difference_pp": [
+        -1.230123012301231,
+        -7.080708070807081,
+        -7.3807380738073824,
+        -5.790579057905791,
+        -6.990699069906988
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    },
+    {
+      "comparison": "b8: reinit - pretrained",
+      "n": 5,
+      "mean_difference_pp": -8.616861686168615,
+      "paired_t_93pct_interval_pp": [
+        -9.278543516247623,
+        -7.955179856089607
+      ],
+      "per_seed_difference_pp": [
+        -8.01080108010801,
+        -9.030903090309028,
+        -9.45094509450945,
+        -8.37083708370837,
+        -8.220822082208223
+      ],
+      "exploratory": true,
+      "multiplicity_adjusted": false
+    }
+  ],
+  "note": "Same LR 3e-4 and 50 epochs in all four groups. Batch changes optimizer-step count; the interaction describes this fixed-epoch protocol. No pooling with previous different-LR cohorts."
+}
+2026-12-02T19:25:14.453089+00:00 complete {'completed': 20, 'remaining': 0}

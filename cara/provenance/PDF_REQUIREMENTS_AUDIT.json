@@ -3,14 +3,13 @@
   "completed": [
     "C imprint/random paired study, aircraft k10 and flowers k5, 20 runs",
     "Flowers k5 LB batch1/batch8 paired recipes, 10 runs",
-    "Aircraft k10 LB/T3/T4 seeds 5-9, 15 paired runs, downloaded and verified"
+    "Aircraft k10 LB/T3/T4 seeds 5-9, 15 paired runs, downloaded and verified",
+    "Aircraft k5 initialization x batch, 20 formal paired runs, downloaded and verified"
   ],
-  "pending": [
-    "Initialization-by-batch 20-run study prepared; not yet completed"
-  ],
+  "pending": [],
   "conditional": [
     "Aircraft k5 and Flowers k10 N7 C/T4 comparisons need matched environments for clean method-effect claims; existing C uses torch 2.7.1, T4 2.5.1"
   ],
-  "interpretation": "Aircraft k10 T4 loss is a reproducible limitation, not evidence that a run failed. Do not rerun merely to remove the loss.",
+  "interpretation": "Adapter pretraining improves final accuracy; under the common-LR fixed-epoch protocol reinitialized b1 outperforms b8, so no new-init-specific small-batch collapse was reproduced.",
   "note": "This audit and project.pdf were added locally after verifying the server payload; they are not part of the server export checksum manifest."
 }

@@ -1,0 +1,16 @@
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 8 --lr 0.0003 --seed 1 --epochs 50 --val_every 5 --head_init random --tag r43-init-pretrained --lite_init pretrained
+DONE depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-pretrained 25.17251725172517
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 1 --lr 0.0003 --seed 1 --epochs 50 --val_every 5 --head_init random --tag r43-init-pretrained --lite_init pretrained
+DONE depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-pretrained 26.462646264626464
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 8 --lr 0.0003 --seed 1 --epochs 50 --val_every 5 --head_init random --tag r43-init-reinit --lite_init reinit
+DONE depth-aircraft-k5-LB-b8-lr3e-4-s1-r43-init-reinit 16.141614161416143
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 1 --lr 0.0003 --seed 1 --epochs 50 --val_every 5 --head_init random --tag r43-init-reinit --lite_init reinit
+DONE depth-aircraft-k5-LB-b1-lr3e-4-s1-r43-init-reinit 19.381938193819384
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 8 --lr 0.0003 --seed 3 --epochs 50 --val_every 5 --head_init random --tag r43-init-pretrained --lite_init pretrained
+DONE depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-pretrained 26.49264926492649
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 1 --lr 0.0003 --seed 3 --epochs 50 --val_every 5 --head_init random --tag r43-init-pretrained --lite_init pretrained
+DONE depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-pretrained 26.822682268226824
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 8 --lr 0.0003 --seed 3 --epochs 50 --val_every 5 --head_init random --tag r43-init-reinit --lite_init reinit
+DONE depth-aircraft-k5-LB-b8-lr3e-4-s3-r43-init-reinit 18.12181218121812
+/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python -u fewshot_init.py --dataset aircraft --k 5 --arm LB --batch 1 --lr 0.0003 --seed 3 --epochs 50 --val_every 5 --head_init random --tag r43-init-reinit --lite_init reinit
+DONE depth-aircraft-k5-LB-b1-lr3e-4-s3-r43-init-reinit 21.032103210321033

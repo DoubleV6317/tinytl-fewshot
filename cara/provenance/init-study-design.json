@@ -1,0 +1,43 @@
+{
+  "recorded_before_launch_utc": "2026-12-02T16:38:51.961596+00:00",
+  "dataset": "aircraft",
+  "k": 5,
+  "arm": "LB",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "lite_init": [
+    "pretrained",
+    "reinit"
+  ],
+  "batch": [
+    1,
+    8
+  ],
+  "lr": 0.0003,
+  "epochs": 50,
+  "head_init": "random",
+  "primary": "(reinit b1-b8) - (pretrained b1-b8) paired test-accuracy difference",
+  "note": "Exploratory fixed-epoch 2x2; 93% paired t intervals, no multiplicity correction, no automatic extra seeds. Batch changes step count. Only lite residual modules are reset using the official initializer and zero final normalization scale.",
+  "seed_assignment": {
+    "gpu_a": [
+      0,
+      2,
+      4
+    ],
+    "gpu_b": [
+      1,
+      3
+    ]
+  },
+  "source_sha256": {
+    "fewshot_init.py": "ad64b3063896f8ce8a005c61bb0a0da3d8f89a514882702e1f10c8af2b074027",
+    "init_common.py": "997d33938db943956bc689d3584b20f3b219cf5583b573e4130280ea1cd18741",
+    "depth_common.py": "002f8aa7eea2f641b768d0cefe890354dd5c1a39e3e2e43b8aaf209ebd7d2d52",
+    "server-prep/init-study.csv": "af36f1b839482070e282c177b55824b5107d0a3da2f3f2dd763af009e002e4ee"
+  }
+}

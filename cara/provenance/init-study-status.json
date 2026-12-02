@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-12-02T16:38:51.945165+00:00",
+  "formal_runs": 20,
+  "smoke_runs": 2,
+  "max_gpus": 2,
+  "gpus": [
+    "GPU-2f0d57c3-d64d-2dd2-07cb-f72246aa81dd",
+    "GPU-9f389ea7-c4af-5cbf-e9f9-64a774c5919b"
+  ],
+  "stage": "complete",
+  "updated_utc": "2026-12-02T19:25:14.438873+00:00",
+  "completed": 20,
+  "remaining": 0
+}

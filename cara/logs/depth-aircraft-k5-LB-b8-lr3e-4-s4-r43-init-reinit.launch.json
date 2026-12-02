@@ -1,0 +1,32 @@
+{
+  "command": [
+    "/cis/home/xhan56/code/EvoMed-Agent/cara/evo-med-agent-main/test11/.venv/bin/python",
+    "-u",
+    "fewshot_init.py",
+    "--dataset",
+    "aircraft",
+    "--k",
+    "5",
+    "--arm",
+    "LB",
+    "--batch",
+    "8",
+    "--lr",
+    "0.0003",
+    "--seed",
+    "4",
+    "--epochs",
+    "50",
+    "--val_every",
+    "5",
+    "--head_init",
+    "random",
+    "--tag",
+    "r43-init-reinit",
+    "--lite_init",
+    "reinit"
+  ],
+  "gpu": "GPU-2f0d57c3-d64d-2dd2-07cb-f72246aa81dd, NVIDIA RTX A5500, 24231, 6",
+  "manifest": "server-prep/init-lane-A.csv",
+  "started_utc": "2026-12-02T18:58:42.258983+00:00"
+}
